@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:30:21.823292+00:00",
+  "generated_at": "2026-11-28T17:45:26.920185+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 24.0,
-        "wind_direction_deg": 112.5,
+        "wind_speed_mph": 5,
+        "wind_direction_deg": 100,
         "snow_level_ft": 5722,
         "temp_f": 36
       },
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-11-28T06:00:00-08:00",
+          "startTime": "2026-11-28T09:00:00-08:00",
           "endTime": "2026-11-28T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 45,
@@ -1246,12 +1246,12 @@
             "value": 4
           },
           "windSpeed": "6 to 10 mph",
-          "windDirection": "SE",
+          "windDirection": "ESE",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. High near 45, with temperatures falling to around 43 in the afternoon. Southeast wind 6 to 10 mph.",
-          "precipitationAmountIn": 0.01,
-          "snowLevelFt": 6824
+          "detailedForecast": "Mostly cloudy. High near 45, with temperatures falling to around 43 in the afternoon. East southeast wind 6 to 10 mph.",
+          "precipitationAmountIn": 0.0,
+          "snowLevelFt": 6797
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 36,
-      "wind_speed_mph": 24.0,
-      "wind_direction_deg": 112.5,
+      "wind_speed_mph": 5,
+      "wind_direction_deg": 100,
       "snow_level_ft": 5722,
       "precip_chance_today": 3,
-      "snowfall_12h_in": -0.4,
-      "snowfall_24h_in": -0.1,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4622,25 +4622,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "31 &#176F",
-      "Wind": "ESE @ 24 MPH",
-      "Snow depth": "-0.2\"",
-      "Humidity": "100 %",
-      "Barometer": "30.08\" Hg",
-      "Rain Gauge": "3.18\""
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "1.2\"",
-        "Min": "-1.5\"",
-        "1 Hr": "0.0\"",
-        "3 Hr": "-0.2\"",
-        "6 Hr": "-0.4\"",
-        "12 Hr": "-0.4\"",
-        "24 Hr": "-0.1\""
-      },
-      "season_total_in": 13.1
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4680,8 +4665,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "November 28, 2026, 9:10 am",
-      "time": 1795885824000,
+      "date": "November 28, 2026, 9:34 am",
+      "time": 1795887260000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "39",
       "forecast": [
@@ -4762,7 +4747,12 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {}
+    "webcams": {
+      "Base Area": {
+        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+      }
+    }
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4773,20 +4763,23 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": null
+    "Willamette Pass (Base Area)": {
+      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+    }
   },
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sat, 28 Nov 2026 17:02:02 GMT"
+      "last_modified": "Sat, 28 Nov 2026 17:31:28 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sat, 28 Nov 2026 17:02:32 GMT"
+      "last_modified": "Sat, 28 Nov 2026 17:31:40 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sat, 28 Nov 2026 17:01:45 GMT"
+      "last_modified": "Sat, 28 Nov 2026 17:31:15 GMT"
     }
   },
   "gfs_snowfall": {
