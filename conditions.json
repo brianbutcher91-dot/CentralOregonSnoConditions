@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:30:18.839792+00:00",
+  "generated_at": "2026-11-28T20:45:22.853459+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -1848,8 +1848,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "startTime": "2026-11-28T11:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-11-28T12:00:00-08:00",
           "endTime": "2026-11-28T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 40,
@@ -2155,8 +2155,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "startTime": "2026-11-28T11:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-11-28T12:00:00-08:00",
           "endTime": "2026-11-28T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 51,
@@ -2497,8 +2497,8 @@
           "windSpeed": "0 mph",
           "windDirection": "",
           "icon": "https://api.weather.gov/icons/land/night/ovc/rain,20?size=medium",
-          "shortForecast": "Cloudy then Patchy Fog",
-          "detailedForecast": "Patchy fog between 1am and 4am, then patchy fog and a slight chance of rain. Cloudy. Low around 30, with temperatures rising to around 36 overnight. Wind around 0 mph. Chance of precipitation is 20%.",
+          "shortForecast": "Cloudy then Slight Chance Light Rain",
+          "detailedForecast": "A slight chance of rain after 4am. Cloudy. Low around 30, with temperatures rising to around 36 overnight. Wind around 0 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 7689
         },
@@ -2518,8 +2518,8 @@
           "windSpeed": "1 mph",
           "windDirection": "NE",
           "icon": "https://api.weather.gov/icons/land/day/rain,50/rain,80?size=medium",
-          "shortForecast": "Patchy Fog then Light Rain",
-          "detailedForecast": "Patchy fog and a slight chance of rain before 10am, then rain and patchy fog. Cloudy. High near 47, with temperatures falling to around 45 in the afternoon. Northeast wind around 1 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+          "shortForecast": "Light Rain",
+          "detailedForecast": "A slight chance of rain before 7am, then rain and patchy fog. Cloudy. High near 47, with temperatures falling to around 45 in the afternoon. Northeast wind around 1 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
           "precipitationAmountIn": 0.05,
           "snowLevelFt": 7926
         },
@@ -3091,8 +3091,8 @@
       "wind_direction_deg": 112.5,
       "snow_level_ft": 5958,
       "precip_chance_today": 2,
-      "snowfall_12h_in": -0.6,
-      "snowfall_24h_in": -0.4,
+      "snowfall_12h_in": -0.3,
+      "snowfall_24h_in": -0.2,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3300,14 +3300,6 @@
         "wind_direction_deg": 124.7,
         "precip_in": null,
         "period": "historical"
-      },
-      {
-        "time": "2026-11-28T13:00:00+00:00",
-        "temp_f": 29.0,
-        "wind_speed_mph": 4.6,
-        "wind_direction_deg": 270,
-        "precip_in": 0.0,
-        "period": "forecast"
       },
       {
         "time": "2026-11-28T14:00:00+00:00",
@@ -4186,6 +4178,10 @@
       {
         "time": "2026-11-28T19:30:21.120777+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-11-28T20:45:23.379991+00:00",
+        "precip_in": 0
       }
     ]
   },
@@ -4339,7 +4335,7 @@
           "weather_icon": "dor-snow",
           "id": 1795892400,
           "day": "Saturday",
-          "temperature_high": 37,
+          "temperature_high": 38,
           "temperature_low": 28,
           "precipitation_high": 92,
           "precipitation_low": 92,
@@ -4370,10 +4366,10 @@
           "id": 1796065200,
           "day": "Monday",
           "temperature_high": 34,
-          "temperature_low": 29,
+          "temperature_low": 28,
           "precipitation_high": 100,
           "precipitation_low": 100,
-          "wind_speed": 19,
+          "wind_speed": 18,
           "wind_direction": "SW"
         },
         {
@@ -4385,56 +4381,56 @@
           "id": 1796151600,
           "day": "Tuesday",
           "temperature_high": 29,
-          "temperature_low": 18,
-          "precipitation_high": 96,
-          "precipitation_low": 96,
-          "wind_speed": 6,
+          "temperature_low": 16,
+          "precipitation_high": 95,
+          "precipitation_low": 95,
+          "wind_speed": 8,
           "wind_direction": "WSW"
         },
         {
           "date": "2026-12-02",
-          "description_long": "scattered clouds",
-          "description_short": "scattered clouds",
-          "details": "Clouds",
-          "weather_icon": "dor-cloudy",
-          "id": 1796238000,
-          "day": "Wednesday",
-          "temperature_high": 37,
-          "temperature_low": 15,
-          "precipitation_high": 82,
-          "precipitation_low": 82,
-          "wind_speed": 3,
-          "wind_direction": "NE"
-        },
-        {
-          "date": "2026-12-03",
           "description_long": "overcast clouds",
           "description_short": "overcast clouds",
           "details": "Clouds",
           "weather_icon": "dor-mostlycloudy",
-          "id": 1796324400,
-          "day": "Thursday",
-          "temperature_high": 41,
-          "temperature_low": 26,
-          "precipitation_high": 68,
-          "precipitation_low": 68,
-          "wind_speed": 3,
-          "wind_direction": "ESE"
+          "id": 1796238000,
+          "day": "Wednesday",
+          "temperature_high": 38,
+          "temperature_low": 14,
+          "precipitation_high": 83,
+          "precipitation_low": 83,
+          "wind_speed": 2,
+          "wind_direction": "SSE"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-03",
           "description_long": "light snow",
           "description_short": "light snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
+          "id": 1796324400,
+          "day": "Thursday",
+          "temperature_high": 41,
+          "temperature_low": 25,
+          "precipitation_high": 70,
+          "precipitation_low": 70,
+          "wind_speed": 3,
+          "wind_direction": "SE"
+        },
+        {
+          "date": "2026-12-04",
+          "description_long": "broken clouds",
+          "description_short": "broken clouds",
+          "details": "Clouds",
+          "weather_icon": "dor-mostlycloudy",
           "id": 1796410800,
           "day": "Friday",
           "temperature_high": 32,
-          "temperature_low": 27,
-          "precipitation_high": 92,
-          "precipitation_low": 92,
+          "temperature_low": 24,
+          "precipitation_high": 98,
+          "precipitation_low": 98,
           "wind_speed": 6,
-          "wind_direction": "E"
+          "wind_direction": "ESE"
         },
         {
           "date": "2026-12-05",
@@ -4444,11 +4440,11 @@
           "weather_icon": "dor-snow",
           "id": 1796497200,
           "day": "Saturday",
-          "temperature_high": 31,
-          "temperature_low": 23,
-          "precipitation_high": 94,
-          "precipitation_low": 94,
-          "wind_speed": 5,
+          "temperature_high": 33,
+          "temperature_low": 22,
+          "precipitation_high": 80,
+          "precipitation_low": 80,
+          "wind_speed": 4,
           "wind_direction": "W"
         }
       ],
@@ -4621,20 +4617,20 @@
     "weather": {
       "Temperature": "32 &#176F",
       "Wind": "ESE @ 16 MPH",
-      "Snow depth": "-0.3\"",
+      "Snow depth": "-0.1\"",
       "Humidity": "100 %",
-      "Barometer": "30.04\" Hg",
+      "Barometer": "30.03\" Hg",
       "Rain Gauge": "2.64\""
     },
     "snow_totals": {
       "trend": {
         "Max": "0.8\"",
         "Min": "-1.5\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "0.1\"",
-        "6 Hr": "-0.1\"",
-        "12 Hr": "-0.6\"",
-        "24 Hr": "-0.4\""
+        "1 Hr": "0.3\"",
+        "3 Hr": "0.4\"",
+        "6 Hr": "0.1\"",
+        "12 Hr": "-0.3\"",
+        "24 Hr": "-0.2\""
       },
       "season_total_in": 13.1
     },
@@ -4782,15 +4778,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sat, 28 Nov 2026 20:01:34 GMT"
+      "last_modified": "Sat, 28 Nov 2026 20:31:38 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sat, 28 Nov 2026 20:02:22 GMT"
+      "last_modified": "Sat, 28 Nov 2026 20:31:52 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sat, 28 Nov 2026 20:01:32 GMT"
+      "last_modified": "Sat, 28 Nov 2026 20:31:16 GMT"
     }
   },
   "gfs_snowfall": {
