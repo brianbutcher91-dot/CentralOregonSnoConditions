@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:32:40.774814+00:00",
+  "generated_at": "2026-11-28T22:45:24.315505+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-11-28T12:00:00-08:00",
+          "startTime": "2026-11-28T14:00:00-08:00",
           "endTime": "2026-11-28T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -938,13 +938,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 4
           },
-          "windSpeed": "8 mph",
+          "windSpeed": "7 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy, with a high near 36. South wind around 8 mph.",
+          "detailedForecast": "Mostly cloudy, with a high near 36. South wind around 7 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 6955
+          "snowLevelFt": 7926
         },
         {
           "number": 2,
@@ -1849,7 +1849,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-11-28T12:00:00-08:00",
+          "startTime": "2026-11-28T14:00:00-08:00",
           "endTime": "2026-11-28T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 40,
@@ -1859,13 +1859,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 2
           },
-          "windSpeed": "3 mph",
+          "windSpeed": "2 mph",
           "windDirection": "SE",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-          "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny. High near 40, with temperatures falling to around 35 in the afternoon. Southeast wind around 3 mph.",
+          "shortForecast": "Mostly Cloudy",
+          "detailedForecast": "Mostly cloudy. High near 40, with temperatures falling to around 35 in the afternoon. Southeast wind around 2 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 5486
+          "snowLevelFt": 6036
         },
         {
           "number": 2,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-11-28T13:00:00-08:00",
+          "startTime": "2026-11-28T14:00:00-08:00",
           "endTime": "2026-11-28T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 51,
@@ -2167,10 +2167,10 @@
             "value": 3
           },
           "windSpeed": "2 mph",
-          "windDirection": "E",
+          "windDirection": "NE",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. High near 51, with temperatures falling to around 48 in the afternoon. East wind around 2 mph.",
+          "detailedForecast": "Mostly cloudy. High near 51, with temperatures falling to around 48 in the afternoon. Northeast wind around 2 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 7349
         },
@@ -4220,7 +4220,7 @@
       "swe_in": 0.5,
       "swe_in_date": "2026-11-27",
       "change_12h_in": 0,
-      "change_24h_in": -2
+      "change_24h_in": -1
     }
   },
   "odot_cams": {
@@ -4339,10 +4339,10 @@
           "weather_icon": "dor-snow",
           "id": 1795892400,
           "day": "Saturday",
-          "temperature_high": 38,
+          "temperature_high": 37,
           "temperature_low": 28,
-          "precipitation_high": 91,
-          "precipitation_low": 91,
+          "precipitation_high": 92,
+          "precipitation_low": 92,
           "wind_speed": 9,
           "wind_direction": "WNW"
         },
@@ -4618,7 +4618,45 @@
     }
   },
   "hoodoo": {
-    "error": "HTTPSConnectionPool(host='santiampsp.org', port=443): Max retries exceeded with url: /wx/weather.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='santiampsp.org', port=443) at 0x7af42ed8f0b0>, 'Connection to santiampsp.org timed out. (connect timeout=None)'))"
+    "weather": {},
+    "snow_totals": {
+      "trend": {},
+      "season_total_in": null
+    },
+    "webcams": {
+      "Base Area": {
+        "src": "https://santiampsp.org/wx/weather16.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Top of Manzanita": {
+        "src": "https://santiampsp.org/wx/weather3.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Top of Ed": {
+        "src": "https://santiampsp.org/wx/weather2.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Top of Easy Rider": {
+        "src": "https://santiampsp.org/wx/weather4.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hoodoo Parking Lot": {
+        "src": "https://santiampsp.org/wx/weather12.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hoodoo Summit": {
+        "src": "https://santiampsp.org/wx/weather1.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hayrick Butte & \"Gripper\" run from top of Ed chair": {
+        "src": "https://santiampsp.org/wx/weather2b.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hoodoo Parking Lot View #2": {
+        "src": "https://santiampsp.org/wx/weather10.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      }
+    }
   },
   "willamette_pass": {
     "forecast": {
@@ -4717,7 +4755,10 @@
       "src": "https://api.mtbachelor.com/api/v1/cams/mtn/14",
       "link": "https://www.mtbachelor.com/the-mountain/webcams/live-cam-14/"
     },
-    "Hoodoo (Base Area)": null,
+    "Hoodoo (Base Area)": {
+      "src": "https://santiampsp.org/wx/weather16.jpg",
+      "link": "https://hoodoo.com/the-mountain/webcams/"
+    },
     "Willamette Pass (Base Area)": {
       "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
       "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
