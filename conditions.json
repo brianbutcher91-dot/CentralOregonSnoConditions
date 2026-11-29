@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:30:23.011968+00:00",
+  "generated_at": "2026-11-29T23:45:21.162032+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 5,
-        "wind_direction_deg": 140,
+        "wind_speed_mph": 23.0,
+        "wind_direction_deg": 180,
         "snow_level_ft": 8320,
         "temp_f": 40
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 40,
-      "wind_speed_mph": 5,
-      "wind_direction_deg": 140,
+      "wind_speed_mph": 23.0,
+      "wind_direction_deg": 180,
       "snow_level_ft": 8320,
       "precip_chance_today": 96,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 0.2,
+      "snowfall_24h_in": 0.5,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4318,7 +4318,7 @@
     "weather": {
       "current": {
         "temperature": 37,
-        "weather_icon": "dor-rain"
+        "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
         {
@@ -4329,7 +4329,7 @@
           "weather_icon": "dor-snow",
           "id": 1795978800,
           "day": "Sunday",
-          "temperature_high": 38,
+          "temperature_high": 37,
           "temperature_low": 27,
           "precipitation_high": 93,
           "precipitation_low": 93,
@@ -4608,10 +4608,25 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "42 &#176F",
+      "Wind": "South @ 23 MPH",
+      "Snow depth": "0.0\"",
+      "Humidity": "100 %",
+      "Barometer": "29.53\" Hg",
+      "Rain Gauge": "1.17\""
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "0.7\"",
+        "Min": "-1.4\"",
+        "1 Hr": "0.2\"",
+        "3 Hr": "-0.2\"",
+        "6 Hr": "0.2\"",
+        "12 Hr": "0.2\"",
+        "24 Hr": "0.5\""
+      },
+      "season_total_in": 13.1
     },
     "webcams": {
       "Base Area": {
@@ -4651,8 +4666,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "November 29, 2026, 2:58 pm",
-      "time": 1795993099000,
+      "date": "November 29, 2026, 3:10 pm",
+      "time": 1795993817000,
       "current_weather": "Rain",
       "current_temperature": "42",
       "forecast": [
@@ -4757,15 +4772,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sun, 29 Nov 2026 23:02:04 GMT"
+      "last_modified": "Sun, 29 Nov 2026 23:31:55 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sun, 29 Nov 2026 23:02:14 GMT"
+      "last_modified": "Sun, 29 Nov 2026 23:32:16 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sun, 29 Nov 2026 23:01:39 GMT"
+      "last_modified": "Sun, 29 Nov 2026 23:31:19 GMT"
     }
   },
   "gfs_snowfall": {
