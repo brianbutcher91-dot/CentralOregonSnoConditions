@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:15:20.593399+00:00",
+  "generated_at": "2026-11-29T03:30:27.782966+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-11-28T19:00:00-08:00",
+          "startTime": "2026-11-28T18:00:00-08:00",
           "endTime": "2026-11-29T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 31,
@@ -17,13 +17,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 13
           },
-          "windSpeed": "7 to 12 mph",
+          "windSpeed": "5 to 12 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium",
           "shortForecast": "Cloudy",
-          "detailedForecast": "Cloudy. Low around 31, with temperatures rising to around 34 overnight. South wind 7 to 12 mph.",
+          "detailedForecast": "Cloudy. Low around 31, with temperatures rising to around 34 overnight. South wind 5 to 12 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 8373
+          "snowLevelFt": 8188
         },
         {
           "number": 2,
@@ -621,7 +621,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-11-28T18:00:00-08:00",
+          "startTime": "2026-11-28T19:00:00-08:00",
           "endTime": "2026-11-29T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 34,
@@ -631,13 +631,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 29
           },
-          "windSpeed": "5 to 8 mph",
+          "windSpeed": "8 mph",
           "windDirection": "ESE",
           "icon": "https://api.weather.gov/icons/land/night/ovc/rain,30?size=medium",
           "shortForecast": "Cloudy then Chance Light Rain",
-          "detailedForecast": "A chance of rain after 4am. Cloudy. Low around 34, with temperatures rising to around 36 overnight. East southeast wind 5 to 8 mph. Chance of precipitation is 30%.",
+          "detailedForecast": "A chance of rain after 4am. Cloudy. Low around 34, with temperatures rising to around 36 overnight. East southeast wind around 8 mph. Chance of precipitation is 30%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 7664
+          "snowLevelFt": 7847
         },
         {
           "number": 2,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-11-28T19:00:00-08:00",
+          "startTime": "2026-11-28T18:00:00-08:00",
           "endTime": "2026-11-29T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 37,
@@ -2172,7 +2172,7 @@
           "shortForecast": "Cloudy",
           "detailedForecast": "Cloudy. Low around 37, with temperatures rising to around 40 overnight. South wind around 2 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 8268
+          "snowLevelFt": 8109
         },
         {
           "number": 2,
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-11-28T18:00:00-08:00",
+          "startTime": "2026-11-28T19:00:00-08:00",
           "endTime": "2026-11-29T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 30,
@@ -2479,7 +2479,7 @@
           "shortForecast": "Cloudy then Slight Chance Light Rain",
           "detailedForecast": "A slight chance of rain after 4am. Cloudy. Low around 30, with temperatures rising to around 36 overnight. Wind around 0 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 7689
+          "snowLevelFt": 8031
         },
         {
           "number": 2,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-11-27T19:00:00.000Z",
-        "temp_f": 35.83,
-        "wind_speed_mph": 13.59,
-        "wind_direction_deg": 330.9,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-11-27T20:00:00.000Z",
         "temp_f": 35.19,
         "wind_speed_mph": 14.86,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-11-28T19:00:00+00:00",
-        "temp_f": 32.0,
-        "wind_speed_mph": 5.8,
-        "wind_direction_deg": 200,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-11-28T19:00:00.000Z",
+        "temp_f": 35.43,
+        "wind_speed_mph": 11.91,
+        "wind_direction_deg": 168.1,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-11-28T20:00:00+00:00",
@@ -4194,6 +4186,10 @@
       {
         "time": "2026-11-29T02:15:24.284851+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-11-29T03:30:28.094801+00:00",
+        "precip_in": 0
       }
     ]
   },
@@ -4335,7 +4331,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 38,
+        "temperature": 37,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4468,10 +4464,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "5.789",
-            "timestamp": "2026-11-28T18:00:00.000Z"
+            "depth": "5.822",
+            "timestamp": "2026-11-28T19:00:00.000Z"
           },
-          "temperature": "37.63",
+          "temperature": "37.17",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4535,15 +4531,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-11-28T18:00:00.000Z"
+            "timestamp": "2026-11-28T19:00:00.000Z"
           },
-          "temperature": "35.06",
+          "temperature": "35.43",
           "wind": {
-            "low": "12.4",
-            "high": "27.29",
+            "low": "11.91",
+            "high": "86.8",
             "current": null,
-            "average": "12.4",
-            "direction": "S"
+            "average": "11.91",
+            "direction": "SSE"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4557,15 +4553,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-11-28T18:00:00.000Z"
+            "timestamp": "2026-11-28T19:00:00.000Z"
           },
-          "temperature": "35.92",
+          "temperature": "38.09",
           "wind": {
-            "low": "14.25",
-            "high": "21.92",
+            "low": "10.86",
+            "high": "21.25",
             "current": null,
-            "average": "14.25",
-            "direction": "SSE"
+            "average": "10.86",
+            "direction": "S"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4669,14 +4665,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "November 28, 2026, 6:55 pm",
-      "time": 1795920921000,
+      "date": "November 28, 2026, 7:10 pm",
+      "time": 1795921822000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "42",
       "forecast": [
         {
           "day": "Saturday",
-          "night_forecast": "Mostly cloudy, with a low around 37. Southeast wind 3 to 7 mph. "
+          "night_forecast": "Mostly cloudy, with a low around 37. Southeast wind 5 to 7 mph. "
         },
         {
           "day": "Sunday",
@@ -4754,12 +4750,7 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {
-      "Base Area": {
-        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
-        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
-      }
-    }
+    "webcams": {}
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4770,10 +4761,7 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": {
-      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
-      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
-    }
+    "Willamette Pass (Base Area)": null
   },
   "satellite": {
     "Pacific Northwest": {
