@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:45:21.162032+00:00",
+  "generated_at": "2026-11-29T23:48:59.472804+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 23.0,
-        "wind_direction_deg": 180,
+        "wind_speed_mph": 5,
+        "wind_direction_deg": 140,
         "snow_level_ft": 8320,
         "temp_f": 40
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 40,
-      "wind_speed_mph": 23.0,
-      "wind_direction_deg": 180,
+      "wind_speed_mph": 5,
+      "wind_direction_deg": 140,
       "snow_level_ft": 8320,
       "precip_chance_today": 96,
-      "snowfall_12h_in": 0.2,
-      "snowfall_24h_in": 0.5,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4608,25 +4608,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "42 &#176F",
-      "Wind": "South @ 23 MPH",
-      "Snow depth": "0.0\"",
-      "Humidity": "100 %",
-      "Barometer": "29.53\" Hg",
-      "Rain Gauge": "1.17\""
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "0.7\"",
-        "Min": "-1.4\"",
-        "1 Hr": "0.2\"",
-        "3 Hr": "-0.2\"",
-        "6 Hr": "0.2\"",
-        "12 Hr": "0.2\"",
-        "24 Hr": "0.5\""
-      },
-      "season_total_in": 13.1
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4666,14 +4651,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "November 29, 2026, 3:10 pm",
-      "time": 1795993817000,
+      "date": "November 29, 2026, 3:22 pm",
+      "time": 1795994536000,
       "current_weather": "Rain",
-      "current_temperature": "42",
+      "current_temperature": "43",
       "forecast": [
         {
           "day": "Sunday",
-          "day_forecast": "Rain.  Snow level 8400 feet. High near 45. Southeast wind around 10 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible. ",
+          "day_forecast": "Rain.  Snow level 8300 feet. High near 45. Southeast wind around 10 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. ",
           "night_forecast": "Rain, mainly after midnight.  Snow level 7500 feet lowering to 6500 feet after midnight . Low around 35. South wind 9 to 11 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
         },
         {
@@ -4708,11 +4693,6 @@
       "min_temp": "35",
       "hourly": [
         {
-          "time": "2p",
-          "temp": "45",
-          "details": "rain "
-        },
-        {
           "time": "4p",
           "temp": "42",
           "details": "rain "
@@ -4731,6 +4711,11 @@
           "time": "10p",
           "temp": "40",
           "details": "chance of rain"
+        },
+        {
+          "time": "12a",
+          "temp": "40",
+          "details": "rain likely"
         }
       ],
       "attribution": "",
