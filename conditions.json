@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:30:27.300119+00:00",
+  "generated_at": "2026-11-29T08:45:21.903769+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -620,8 +620,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-11-28T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-11-29T00:00:00-08:00",
           "endTime": "2026-11-29T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 34,
@@ -637,7 +637,7 @@
           "shortForecast": "Cloudy",
           "detailedForecast": "Cloudy, with a low around 34. East southeast wind around 8 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 8006
+          "snowLevelFt": 8084
         },
         {
           "number": 2,
@@ -2769,8 +2769,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-11-28T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-11-29T00:00:00-08:00",
           "endTime": "2026-11-29T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 34,
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-11-26T08:45:21.801208+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-11-26T09:45:22.054799+00:00",
         "precip_in": 0
       },
@@ -4217,6 +4213,10 @@
       "change_24h_in": 0
     },
     "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-11-28",
+      "swe_in": 0.3,
+      "swe_in_date": "2026-11-28",
       "change_12h_in": 0,
       "change_24h_in": 0
     }
@@ -4361,17 +4361,17 @@
         },
         {
           "date": "2026-12-01",
-          "description_long": "light snow",
-          "description_short": "light snow",
+          "description_long": "snow",
+          "description_short": "snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1796151600,
           "day": "Tuesday",
-          "temperature_high": 30,
+          "temperature_high": 31,
           "temperature_low": 16,
-          "precipitation_high": 94,
-          "precipitation_low": 94,
-          "wind_speed": 9,
+          "precipitation_high": 93,
+          "precipitation_low": 93,
+          "wind_speed": 8,
           "wind_direction": "WSW"
         },
         {
@@ -4382,12 +4382,12 @@
           "weather_icon": "dor-mostlycloudy",
           "id": 1796238000,
           "day": "Wednesday",
-          "temperature_high": 39,
-          "temperature_low": 17,
-          "precipitation_high": 75,
-          "precipitation_low": 75,
+          "temperature_high": 38,
+          "temperature_low": 18,
+          "precipitation_high": 78,
+          "precipitation_low": 78,
           "wind_speed": 2,
-          "wind_direction": "SE"
+          "wind_direction": "SSE"
         },
         {
           "date": "2026-12-03",
@@ -4397,10 +4397,10 @@
           "weather_icon": "dor-snow",
           "id": 1796324400,
           "day": "Thursday",
-          "temperature_high": 38,
-          "temperature_low": 30,
-          "precipitation_high": 73,
-          "precipitation_low": 73,
+          "temperature_high": 37,
+          "temperature_low": 28,
+          "precipitation_high": 78,
+          "precipitation_low": 78,
           "wind_speed": 5,
           "wind_direction": "ESE"
         },
@@ -4413,26 +4413,26 @@
           "id": 1796410800,
           "day": "Friday",
           "temperature_high": 35,
-          "temperature_low": 27,
-          "precipitation_high": 90,
-          "precipitation_low": 90,
+          "temperature_low": 22,
+          "precipitation_high": 97,
+          "precipitation_low": 97,
           "wind_speed": 7,
-          "wind_direction": "SE"
+          "wind_direction": "SSE"
         },
         {
           "date": "2026-12-05",
-          "description_long": "snow",
-          "description_short": "snow",
-          "details": "Snow",
-          "weather_icon": "dor-snow",
+          "description_long": "clear sky",
+          "description_short": "clear sky",
+          "details": "Clear",
+          "weather_icon": "dor-sunny",
           "id": 1796497200,
           "day": "Saturday",
-          "temperature_high": 31,
-          "temperature_low": 28,
-          "precipitation_high": 97,
-          "precipitation_low": 97,
+          "temperature_high": 35,
+          "temperature_low": 21,
+          "precipitation_high": 76,
+          "precipitation_low": 76,
           "wind_speed": 5,
-          "wind_direction": "SSW"
+          "wind_direction": "SE"
         },
         {
           "date": "2026-12-06",
@@ -4659,15 +4659,11 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "November 29, 2026, 12:10 am",
-      "time": 1795939825000,
+      "date": "November 29, 2026, 12:25 am",
+      "time": 1795940724000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "44",
       "forecast": [
-        {
-          "day": "Saturday",
-          "night_forecast": "Mostly cloudy, with a low around 37. East southeast wind around 8 mph. "
-        },
         {
           "day": "Sunday",
           "day_forecast": "Rain, mainly after 1pm.  Snow level 7100 feet rising to 8300 feet in the afternoon. High near 43. South southeast wind 7 to 9 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible. ",
@@ -4768,15 +4764,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sun, 29 Nov 2026 08:01:45 GMT"
+      "last_modified": "Sun, 29 Nov 2026 08:31:44 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sun, 29 Nov 2026 08:02:05 GMT"
+      "last_modified": "Sun, 29 Nov 2026 08:32:17 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sun, 29 Nov 2026 08:01:29 GMT"
+      "last_modified": "Sun, 29 Nov 2026 08:31:34 GMT"
     }
   },
   "gfs_snowfall": {
