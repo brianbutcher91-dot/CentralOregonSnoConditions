@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:15:24.685792+00:00",
+  "generated_at": "2026-11-30T00:30:23.413399+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 23.0,
+        "wind_speed_mph": 15.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 8242,
         "temp_f": 41
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-11-29T16:00:00-08:00",
+          "startTime": "2026-11-29T15:00:00-08:00",
           "endTime": "2026-11-29T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 51,
@@ -2166,13 +2166,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 76
           },
-          "windSpeed": "3 mph",
+          "windSpeed": "5 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium",
           "shortForecast": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy. High near 51, with temperatures falling to around 49 in the afternoon. South wind around 3 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+          "detailedForecast": "Rain. Mostly cloudy. High near 51, with temperatures falling to around 49 in the afternoon. South wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
           "precipitationAmountIn": 0.02,
-          "snowLevelFt": 8215
+          "snowLevelFt": 8320
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 41,
-      "wind_speed_mph": 23.0,
+      "wind_speed_mph": 15.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 8242,
       "precip_chance_today": 96,
-      "snowfall_12h_in": 0.2,
-      "snowfall_24h_in": 0.3,
+      "snowfall_12h_in": 0.4,
+      "snowfall_24h_in": 0.0,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-11-28T16:00:00.000Z",
-        "temp_f": 35.06,
-        "wind_speed_mph": 9.35,
-        "wind_direction_deg": 171.5,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-11-28T17:00:00.000Z",
         "temp_f": 35.08,
@@ -3298,6 +3290,14 @@
         "temp_f": 31.99,
         "wind_speed_mph": 10.34,
         "wind_direction_deg": 54.14,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-11-29T16:00:00.000Z",
+        "temp_f": 31.99,
+        "wind_speed_mph": 8.32,
+        "wind_direction_deg": 80.2,
         "precip_in": null,
         "period": "historical"
       },
@@ -4458,10 +4458,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "5.383",
-            "timestamp": "2026-11-29T15:00:00.000Z"
+            "depth": "5.4",
+            "timestamp": "2026-11-29T16:00:00.000Z"
           },
-          "temperature": "36.88",
+          "temperature": "36.54",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4525,15 +4525,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-11-29T15:00:00.000Z"
+            "timestamp": "2026-11-29T16:00:00.000Z"
           },
           "temperature": "31.99",
           "wind": {
-            "low": "10.34",
-            "high": "21.48",
+            "low": "8.32",
+            "high": "21.7",
             "current": null,
-            "average": "10.34",
-            "direction": "NE"
+            "average": "8.32",
+            "direction": "E"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4547,14 +4547,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-11-29T15:00:00.000Z"
+            "timestamp": "2026-11-29T16:00:00.000Z"
           },
-          "temperature": "33.26",
+          "temperature": "32.44",
           "wind": {
-            "low": "19.84",
-            "high": "39.82",
+            "low": "14.93",
+            "high": "38.92",
             "current": null,
-            "average": "19.84",
+            "average": "14.93",
             "direction": "S"
           },
           "humidity": null,
@@ -4617,8 +4617,8 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "42 &#176F",
-      "Wind": "SSW @ 23 MPH",
+      "Temperature": "40 &#176F",
+      "Wind": "SSW @ 15 MPH",
       "Snow depth": "-0.2\"",
       "Humidity": "100 %",
       "Barometer": "29.52\" Hg",
@@ -4628,11 +4628,11 @@
       "trend": {
         "Max": "0.7\"",
         "Min": "-1.4\"",
-        "1 Hr": "0.0\"",
-        "3 Hr": "0.0\"",
-        "6 Hr": "-0.1\"",
-        "12 Hr": "0.2\"",
-        "24 Hr": "0.3\""
+        "1 Hr": "0.1\"",
+        "3 Hr": "0.2\"",
+        "6 Hr": "0.4\"",
+        "12 Hr": "0.4\"",
+        "24 Hr": "0.0\""
       },
       "season_total_in": 13.1
     },
@@ -4674,14 +4674,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "November 29, 2026, 3:58 pm",
-      "time": 1795996701000,
+      "date": "November 29, 2026, 4:09 pm",
+      "time": 1795997358000,
       "current_weather": "Rain",
       "current_temperature": "43",
       "forecast": [
         {
           "day": "Sunday",
-          "day_forecast": "Rain.  Snow level 8300 feet. High near 45. Southeast wind around 10 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. ",
+          "day_forecast": "Rain.  Snow level 8200 feet. High near 45. Southeast wind around 8 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. ",
           "night_forecast": "Rain, mainly after midnight.  Snow level 7500 feet lowering to 6500 feet after midnight . Low around 35. South wind 9 to 11 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
         },
         {
