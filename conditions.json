@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:15:33.629320+00:00",
+  "generated_at": "2026-12-01T12:30:32.445663+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15.0,
+        "wind_speed_mph": 10.0,
         "wind_direction_deg": 247.5,
         "snow_level_ft": 4541,
         "temp_f": 34
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-01T03:00:00-08:00",
+          "startTime": "2026-12-01T04:00:00-08:00",
           "endTime": "2026-12-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 33,
@@ -2164,7 +2164,7 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 6
+            "value": 4
           },
           "windSpeed": "3 mph",
           "windDirection": "S",
@@ -2172,7 +2172,7 @@
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy, with a low around 33. South wind around 3 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4908
+          "snowLevelFt": 4672
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 34,
-      "wind_speed_mph": 15.0,
+      "wind_speed_mph": 10.0,
       "wind_direction_deg": 247.5,
       "snow_level_ft": 4541,
       "precip_chance_today": 53,
-      "snowfall_12h_in": 0.1,
-      "snowfall_24h_in": 0.3,
+      "snowfall_12h_in": -1.1,
+      "snowfall_24h_in": -0.9,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3928,10 +3928,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-11-28T12:30:28.467312+00:00",
-        "precip_in": 2
-      },
-      {
         "time": "2026-11-28T13:45:27.315963+00:00",
         "precip_in": 2
       },
@@ -4452,10 +4448,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "7.263",
-            "timestamp": "2026-12-01T03:00:00.000Z"
+            "depth": "6.889",
+            "timestamp": "2026-12-01T04:00:00.000Z"
           },
-          "temperature": "28.82",
+          "temperature": "28.61",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4519,14 +4515,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-01T03:00:00.000Z"
+            "timestamp": "2026-12-01T04:00:00.000Z"
           },
-          "temperature": "23.63",
+          "temperature": "23.28",
           "wind": {
-            "low": "16.94",
-            "high": "29.98",
+            "low": "16.17",
+            "high": "25.95",
             "current": null,
-            "average": "16.94",
+            "average": "16.17",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4541,14 +4537,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-01T03:00:00.000Z"
+            "timestamp": "2026-12-01T04:00:00.000Z"
           },
-          "temperature": "22.72",
+          "temperature": "22.44",
           "wind": {
-            "low": "3.727",
-            "high": "7.158",
+            "low": "3.712",
+            "high": "7.606",
             "current": null,
-            "average": "3.727",
+            "average": "3.712",
             "direction": "S"
           },
           "humidity": null,
@@ -4612,8 +4608,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "30 &#176F",
-      "Wind": "WSW @ 15 MPH",
-      "Snow depth": "-0.2\"",
+      "Wind": "WSW @ 10 MPH",
+      "Snow depth": "-1.1\"",
       "Humidity": "100 %",
       "Barometer": "29.63\" Hg",
       "Rain Gauge": "1.30\""
@@ -4622,11 +4618,11 @@
       "trend": {
         "Max": "1.2\"",
         "Min": "-2.3\"",
-        "1 Hr": "1.0\"",
-        "3 Hr": "0.1\"",
-        "6 Hr": "0.2\"",
-        "12 Hr": "0.1\"",
-        "24 Hr": "0.3\""
+        "1 Hr": "-0.8\"",
+        "3 Hr": "-0.5\"",
+        "6 Hr": "-0.7\"",
+        "12 Hr": "-1.1\"",
+        "24 Hr": "-0.9\""
       },
       "season_total_in": 13.7
     },
@@ -4668,8 +4664,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 1, 2026, 4:04 am",
-      "time": 1796126660000,
+      "date": "December 1, 2026, 4:16 am",
+      "time": 1796127385000,
       "current_weather": "Slight Chance Snow",
       "current_temperature": "33",
       "forecast": [
