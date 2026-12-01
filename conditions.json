@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:15:19.252323+00:00",
+  "generated_at": "2026-12-01T13:30:39.204936+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-01T04:00:00-08:00",
+          "startTime": "2026-12-01T05:00:00-08:00",
           "endTime": "2026-12-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 21,
@@ -17,11 +17,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 15
           },
-          "windSpeed": "10 mph",
+          "windSpeed": "9 mph",
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
           "shortForecast": "Slight Chance Light Snow",
-          "detailedForecast": "A slight chance of snow. Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. West wind around 10 mph. Chance of precipitation is 20%.",
+          "detailedForecast": "A slight chance of snow. Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. West wind around 9 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 4646
         },
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-01T04:00:00-08:00",
+          "startTime": "2026-12-01T05:00:00-08:00",
           "endTime": "2026-12-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 23,
@@ -621,7 +621,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-01T04:00:00-08:00",
+          "startTime": "2026-12-01T05:00:00-08:00",
           "endTime": "2026-12-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 30,
@@ -629,15 +629,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 53
+            "value": 38
           },
-          "windSpeed": "8 mph",
-          "windDirection": "WSW",
-          "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium",
+          "windSpeed": "7 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium",
           "shortForecast": "Chance Light Snow",
-          "detailedForecast": "A chance of snow. Mostly cloudy. Low around 30, with temperatures rising to around 33 overnight. West southwest wind around 8 mph. Chance of precipitation is 50%.",
+          "detailedForecast": "A chance of snow. Mostly cloudy. Low around 30, with temperatures rising to around 33 overnight. West wind around 7 mph. Chance of precipitation is 40%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4541
+          "snowLevelFt": 4488
         },
         {
           "number": 2,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 11.0,
-        "wind_direction_deg": 247.5,
+        "wind_speed_mph": 10.0,
+        "wind_direction_deg": 270,
         "snow_level_ft": 4488,
         "temp_f": 33
       },
@@ -1542,7 +1542,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-01T04:00:00-08:00",
+          "startTime": "2026-12-01T05:00:00-08:00",
           "endTime": "2026-12-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 31,
@@ -1550,15 +1550,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 69
+            "value": 36
           },
-          "windSpeed": "8 mph",
-          "windDirection": "WSW",
-          "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium",
-          "shortForecast": "Light Snow Likely",
-          "detailedForecast": "Snow likely. Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. West southwest wind around 8 mph. Chance of precipitation is 70%.",
+          "windSpeed": "7 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium",
+          "shortForecast": "Chance Light Snow",
+          "detailedForecast": "A chance of snow. Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. West wind around 7 mph. Chance of precipitation is 40%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4461
+          "snowLevelFt": 4357
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 33,
-      "wind_speed_mph": 11.0,
-      "wind_direction_deg": 247.5,
+      "wind_speed_mph": 10.0,
+      "wind_direction_deg": 270,
       "snow_level_ft": 4488,
-      "precip_chance_today": 53,
-      "snowfall_12h_in": -1.2,
-      "snowfall_24h_in": -1.0,
+      "precip_chance_today": 38,
+      "snowfall_12h_in": -0.7,
+      "snowfall_24h_in": -0.3,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-11-30T05:00:00.000Z",
-        "temp_f": 30.0,
-        "wind_speed_mph": 10.1,
-        "wind_direction_deg": 85.4,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-11-30T06:00:00.000Z",
         "temp_f": 29.77,
@@ -3298,6 +3290,14 @@
         "temp_f": 23.28,
         "wind_speed_mph": 16.17,
         "wind_direction_deg": 242.5,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-01T05:00:00.000Z",
+        "temp_f": 21.79,
+        "wind_speed_mph": 26.43,
+        "wind_direction_deg": 219.8,
         "precip_in": null,
         "period": "historical"
       },
@@ -4327,7 +4327,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 29,
+        "temperature": 28,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4460,10 +4460,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "6.889",
-            "timestamp": "2026-12-01T04:00:00.000Z"
+            "depth": "7.074",
+            "timestamp": "2026-12-01T05:00:00.000Z"
           },
-          "temperature": "28.61",
+          "temperature": "27.63",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4549,15 +4549,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-01T04:00:00.000Z"
+            "timestamp": "2026-12-01T05:00:00.000Z"
           },
-          "temperature": "22.44",
+          "temperature": "21.67",
           "wind": {
-            "low": "3.712",
-            "high": "7.606",
+            "low": "4.145",
+            "high": "8.05",
             "current": null,
-            "average": "3.712",
-            "direction": "S"
+            "average": "4.145",
+            "direction": "E"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4620,8 +4620,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "30 &#176F",
-      "Wind": "WSW @ 11 MPH",
-      "Snow depth": "-1.3\"",
+      "Wind": "West @ 10 MPH",
+      "Snow depth": "-2.2\"",
       "Humidity": "100 %",
       "Barometer": "29.64\" Hg",
       "Rain Gauge": "1.31\""
@@ -4630,11 +4630,11 @@
       "trend": {
         "Max": "1.2\"",
         "Min": "-2.3\"",
-        "1 Hr": "-1.3\"",
-        "3 Hr": "-1.1\"",
-        "6 Hr": "-0.5\"",
-        "12 Hr": "-1.2\"",
-        "24 Hr": "-1.0\""
+        "1 Hr": "0.6\"",
+        "3 Hr": "-0.4\"",
+        "6 Hr": "0.4\"",
+        "12 Hr": "-0.7\"",
+        "24 Hr": "-0.3\""
       },
       "season_total_in": 13.7
     },
@@ -4676,8 +4676,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 1, 2026, 5:04 am",
-      "time": 1796130258000,
+      "date": "December 1, 2026, 5:28 am",
+      "time": 1796131718000,
       "current_weather": "Slight Chance Snow",
       "current_temperature": "33",
       "forecast": [
@@ -4714,13 +4714,8 @@
       "wind": "NA",
       "icon": "0499-snow.svg",
       "max_temp": "34",
-      "min_temp": "33",
+      "min_temp": "30",
       "hourly": [
-        {
-          "time": "4a",
-          "temp": "33",
-          "details": ""
-        },
         {
           "time": "5a",
           "temp": "32",
@@ -4738,6 +4733,11 @@
         },
         {
           "time": "12p",
+          "temp": "33",
+          "details": ""
+        },
+        {
+          "time": "2p",
           "temp": "33",
           "details": ""
         }
