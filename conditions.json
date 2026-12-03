@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:15:21.293896+00:00",
+  "generated_at": "2026-12-03T03:30:24.097214+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15.0,
+        "wind_speed_mph": 18.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 3989,
         "temp_f": 31
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 31,
-      "wind_speed_mph": 15.0,
+      "wind_speed_mph": 18.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 3989,
       "precip_chance_today": 90,
-      "snowfall_12h_in": 0.2,
-      "snowfall_24h_in": 0.5,
+      "snowfall_12h_in": -0.3,
+      "snowfall_24h_in": 0.8,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-01T19:00:00.000Z",
-        "temp_f": 17.98,
-        "wind_speed_mph": 11.03,
-        "wind_direction_deg": 268.0,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-01T20:00:00.000Z",
         "temp_f": 18.12,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-02T19:00:00+00:00",
-        "temp_f": 30.0,
-        "wind_speed_mph": 3.5,
-        "wind_direction_deg": 230,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-02T19:00:00.000Z",
+        "temp_f": 33.68,
+        "wind_speed_mph": 10.48,
+        "wind_direction_deg": 196.0,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-02T20:00:00+00:00",
@@ -4200,7 +4192,7 @@
       "swe_in": 0.0,
       "swe_in_date": "2026-12-01",
       "change_12h_in": 0,
-      "change_24h_in": 0
+      "change_24h_in": 1
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
       "snow_depth_in": 0,
@@ -4331,7 +4323,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 25,
+        "temperature": 24,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4465,10 +4457,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "6.799",
-            "timestamp": "2026-12-02T18:00:00.000Z"
+            "depth": "7.555",
+            "timestamp": "2026-12-02T19:00:00.000Z"
           },
-          "temperature": "25.47",
+          "temperature": "24.04",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4535,14 +4527,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-02T18:00:00.000Z"
+            "timestamp": "2026-12-02T19:00:00.000Z"
           },
-          "temperature": "34.6",
+          "temperature": "33.68",
           "wind": {
-            "low": "9.28",
-            "high": "14.09",
+            "low": "10.48",
+            "high": "15.21",
             "current": null,
-            "average": "9.28",
+            "average": "10.48",
             "direction": "SSW"
           },
           "humidity": null,
@@ -4558,14 +4550,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-02T18:00:00.000Z"
+            "timestamp": "2026-12-02T19:00:00.000Z"
           },
-          "temperature": "29.14",
+          "temperature": "28.41",
           "wind": {
-            "low": "9.82",
-            "high": "14.76",
+            "low": "8.76",
+            "high": "14.54",
             "current": null,
-            "average": "9.82",
+            "average": "8.76",
             "direction": "S"
           },
           "humidity": null,
@@ -4651,22 +4643,22 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "36 &#176F",
-      "Wind": "SSW @ 15 MPH",
-      "Snow depth": "-0.2\"",
-      "Humidity": "48 %",
-      "Barometer": "29.76\" Hg",
+      "Temperature": "37 &#176F",
+      "Wind": "SSW @ 18 MPH",
+      "Snow depth": "0.0\"",
+      "Humidity": "46 %",
+      "Barometer": "29.75\" Hg",
       "Rain Gauge": "0.26\""
     },
     "snow_totals": {
       "trend": {
-        "Max": "0.8\"",
+        "Max": "0.9\"",
         "Min": "-4.1\"",
-        "1 Hr": "0.0\"",
-        "3 Hr": "0.3\"",
-        "6 Hr": "1.9\"",
-        "12 Hr": "0.2\"",
-        "24 Hr": "0.5\""
+        "1 Hr": "-0.3\"",
+        "3 Hr": "-0.1\"",
+        "6 Hr": "0.6\"",
+        "12 Hr": "-0.3\"",
+        "24 Hr": "0.8\""
       },
       "season_total_in": 14.2
     },
@@ -4924,15 +4916,15 @@
   },
   "avalanche": {
     "Central Cascades": {
-      "id": 186360,
-      "published_time": "2026-12-02T03:38:00+00:00",
-      "expires_time": "2026-12-03T03:38:00+00:00",
-      "created_at": "2026-12-02T02:50:50+00:00",
-      "updated_at": "2026-12-02T03:38:47+00:00",
-      "author": "Gabriel Coler",
+      "id": 186411,
+      "published_time": "2026-12-03T03:30:00+00:00",
+      "expires_time": "2026-12-04T01:30:00+00:00",
+      "created_at": "2026-12-03T01:03:04+00:00",
+      "updated_at": "2026-12-03T02:14:16+00:00",
+      "author": "Aaron Hartz",
       "product_type": "forecast",
-      "bottom_line": "<p>Our snowpack is shallow!&nbsp; Rocks, logs and other submerged hazards likely pose a greater danger to snow riders than avalanches.&nbsp; Avalanches are unlikely throughout most of our terrain.&nbsp; Forecasters haven't visited the highest elevations in the Sisters and it is possible that there is more snow near the peaks.&nbsp; If you make it up high enough that you are finding deeper snow drifts, expect to find pockets of unstable snow.</p>",
-      "hazard_discussion": "<p>The view up into the forest above Dutchman Sno-park sure wasn't very promising today.&nbsp; Aside from the 2 inches we received overnight there didn't appear to be much snow at all.&nbsp; By 7,000 feet we were skinning over about a foot of snow and still dodging lots of rocks and logs.&nbsp; Even in the usually wind loaded start zone of Tumal bowl we could only find 16 inches of snow.</p>\n<p>We still had fun skiing (it was a little scary and we did a fair amount of walking)!&nbsp; Be careful out there.&nbsp; I'm excited for winter, and looking forward to more snow whenever it comes.</p>",
+      "bottom_line": "<p>For riders going into the mid and upper elevations, be aware there is a possiblity of triggering avalanches in wind drifted snow, especially as more snow accumulates throughout the day. This will primarily be on northerly and east facing slopes, but could have a wider distribution depending on how the wind shifts. You can minimize your exposure to these avalanches by sticking to wind scoured areas, or sheltered areas where the wind is not blowing snow around.</p>",
+      "hazard_discussion": "<p>Be cautious of early season riding hazards. We have a thin snowpack and there are many exposed rocks and logs and other terrain features that are not covered up yet. Thin snowpacks leave many of the creeks, ditches and other features&nbsp; exposed. For people venturing into the high country during this time of year, remember the glaciers can have very thin and fragile snow bridges covering crevasses.&nbsp;</p>",
       "weather_discussion": null,
       "announcement": null,
       "status": "published",
@@ -4940,32 +4932,32 @@
         {
           "id": 1,
           "url": {
-            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_193037936_6b0f87ae5dcd7-large.jpg",
-            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_193037936_6b0f87ae5dcd7-medium.jpg",
-            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_193037936_6b0f87ae5dcd7.jpg",
-            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_193037936_6b0f87ae5dcd7-thumbnail.jpg"
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261202_204135473_6b10cb4085c39-large.jpg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261202_204135473_6b10cb4085c39-medium.jpg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261202_204135473_6b10cb4085c39.jpg",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261202_204135473_6b10cb4085c39-thumbnail.jpg"
           },
           "type": "image",
-          "title": "Shallow snowpack!",
-          "caption": "(12/1/2026) <p>Approaching 7000 ft. on the West side of Tumalo Butte</p> Photo: Gabriel Coler",
+          "title": null,
+          "caption": "(12/2/2026) <p>My first snow profile of the year. The digging was easy. I measured 33 cm (13 inches) at 7300' on a northwest aspect. The top few inches were comprised of faceted snow over a rain crust.&nbsp;</p> Photo: Aaron Hartz",
           "favorite": false
         },
         {
           "id": 2,
           "url": {
-            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_202125208_6b0f87a9d007c-large.jpg",
-            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_202125208_6b0f87a9d007c-medium.jpg",
-            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_202125208_6b0f87a9d007c.jpg",
-            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20261201_202125208_6b0f87a9d007c-thumbnail.jpg"
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20260910_185203846_6b10cc18ac493-large.jpg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20260910_185203846_6b10cc18ac493-medium.jpg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20260910_185203846_6b10cc18ac493.jpg",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/PXL_20260910_185203846_6b10cc18ac493-thumbnail.jpg"
           },
           "type": "image",
-          "title": "Snowpack in Tumalo Bowl",
-          "caption": "(12/1/2026) <p>Looking beautiful, but still soooo shallow.&nbsp; 40 cm in Tumalo Bowl (East 7,700 ft.)</p> Photo: Gabriel Coler",
+          "title": null,
+          "caption": "<p>(9/8/2026)</p>\n<p>This picture was taken in early September. This is from the Hayden Glacier on Middle Sister. You can see the exposed crevasse. This one was about 30-40 feet deep. During the early season, thin fragile snow bridges cover the cracks and can easily be broken under the weight of a rider. Be cautious while travelling on the glaciers this time of year.&nbsp;</p>\n<p>Photo: Aaron Hartz</p>",
           "favorite": false
         }
       ],
       "weather_data": {
-        "weather_product_id": 186359
+        "weather_product_id": 186410
       },
       "json_data": null,
       "avalanche_center": {
@@ -4975,18 +4967,49 @@
         "city": "Bend",
         "state": "OR"
       },
-      "forecast_avalanche_problems": [],
+      "forecast_avalanche_problems": [
+        {
+          "id": 3087747,
+          "forecast_id": 186411,
+          "avalanche_problem_id": 3,
+          "rank": 1,
+          "likelihood": "possible",
+          "discussion": "<p>Most wind slab avalanches will be small. However, be on the lookout for features that can accumulate a lot of blowing snow. Certain terrain features can accumulate bigger slabs that can lead to bigger avalanches. If the mountains get more than the expected 2-4\", slabs can also become larger. On Wednesday, I observed loose faceted snow above the recent rain crust. Wind slabs building on top of faceted snow have the ability to propagate wider and run farther than normal.&nbsp;</p>\n<p>Getting caught in an avalanche during the early season can be problematic because of the abundance of exposed rocks, trees, sticks, etc.; i.e. tumbling over and through those obstacles would not be good.&nbsp;</p>\n<p>Look for blowing snow, pillowy features, fresh cornices, and wind sculpted snow as clues to tell you the wind has been moving snow.&nbsp; Cracking in the surface snow is always a good indicator of an unstable snow situation.&nbsp;</p>",
+          "media": {
+            "url": "",
+            "type": "",
+            "caption": ""
+          },
+          "location": [
+            "north middle",
+            "north upper",
+            "northeast upper",
+            "east upper",
+            "southeast upper",
+            "southeast middle",
+            "east middle",
+            "northeast middle"
+          ],
+          "size": [
+            "1",
+            "1.5"
+          ],
+          "name": "Wind Slab",
+          "problem_description": "Wind Slab avalanches are the release of a cohesive layer of snow (a slab) formed by the wind. Wind typically transports snow from the upwind sides of terrain features and deposits snow on the downwind side. Wind slabs are often smooth and rounded and sometimes sound hollow, and can range from soft to hard. Wind slabs that form over a persistent weak layer (surface hoar, depth hoar, or near-surface facets) may be termed Persistent Slabs or may develop into Persistent Slabs.",
+          "icon": "http://api.avalanche.org/img/avalanche_problems/WindSlab.png"
+        }
+      ],
       "danger": [
         {
           "lower": 1,
-          "upper": 1,
-          "middle": 1,
+          "upper": 2,
+          "middle": 2,
           "valid_day": "current"
         },
         {
           "lower": 1,
-          "upper": 1,
-          "middle": 1,
+          "upper": 2,
+          "middle": 2,
           "valid_day": "tomorrow"
         }
       ],
