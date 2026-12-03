@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:30:27.301360+00:00",
+  "generated_at": "2026-12-03T09:45:20.420551+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-03T01:00:00-08:00",
+          "startTime": "2026-12-03T00:00:00-08:00",
           "endTime": "2026-12-03T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 26,
@@ -330,7 +330,7 @@
           "shortForecast": "Light Snow",
           "detailedForecast": "Snow after 4am. Cloudy. Low around 26, with temperatures rising to around 28 overnight. Southwest wind around 9 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
           "precipitationAmountIn": 0.03,
-          "snowLevelFt": 3805
+          "snowLevelFt": 3517
         },
         {
           "number": 2,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 16.0,
+        "wind_speed_mph": 14.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 3438,
         "temp_f": 31
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-03T01:00:00-08:00",
+          "startTime": "2026-12-03T00:00:00-08:00",
           "endTime": "2026-12-03T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 29,
@@ -1251,7 +1251,7 @@
           "shortForecast": "Light Snow",
           "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 29, with temperatures rising to around 32 overnight. South southwest wind around 5 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
           "precipitationAmountIn": 0.04,
-          "snowLevelFt": 3937
+          "snowLevelFt": 3884
         },
         {
           "number": 2,
@@ -2462,8 +2462,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-02T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-03T01:00:00-08:00",
           "endTime": "2026-12-03T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 25,
@@ -2475,11 +2475,11 @@
           },
           "windSpeed": "0 mph",
           "windDirection": "",
-          "icon": "https://api.weather.gov/icons/land/night/bkn/snow,80?size=medium",
-          "shortForecast": "Mostly Cloudy then Light Snow",
-          "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 25, with temperatures rising to around 29 overnight. Wind around 0 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium",
+          "shortForecast": "Light Snow",
+          "detailedForecast": "Snow after 4am. Cloudy. Low around 25, with temperatures rising to around 29 overnight. Wind around 0 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3097
+          "snowLevelFt": 3177
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 31,
-      "wind_speed_mph": 16.0,
+      "wind_speed_mph": 14.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 3438,
       "precip_chance_today": 94,
-      "snowfall_12h_in": 1.5,
-      "snowfall_24h_in": 1.3,
+      "snowfall_12h_in": 1.2,
+      "snowfall_24h_in": 1.2,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4644,9 +4644,9 @@
   "hoodoo": {
     "weather": {
       "Temperature": "35 &#176F",
-      "Wind": "SSW @ 16 MPH",
-      "Snow depth": "0.9\"",
-      "Humidity": "38 %",
+      "Wind": "SSW @ 14 MPH",
+      "Snow depth": "0.6\"",
+      "Humidity": "40 %",
       "Barometer": "29.66\" Hg",
       "Rain Gauge": "0.13\""
     },
@@ -4654,11 +4654,11 @@
       "trend": {
         "Max": "1.3\"",
         "Min": "-4.1\"",
-        "1 Hr": "0.4\"",
-        "3 Hr": "0.4\"",
+        "1 Hr": "-0.3\"",
+        "3 Hr": "0.5\"",
         "6 Hr": "0.9\"",
-        "12 Hr": "1.5\"",
-        "24 Hr": "1.3\""
+        "12 Hr": "1.2\"",
+        "24 Hr": "1.2\""
       },
       "season_total_in": 15.3
     },
@@ -4700,8 +4700,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 3, 2026, 1:13 am",
-      "time": 1796289206000,
+      "date": "December 3, 2026, 1:25 am",
+      "time": 1796289932000,
       "current_weather": "Snow",
       "current_temperature": "31",
       "forecast": [
@@ -4868,15 +4868,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Thu, 03 Dec 2026 09:01:32 GMT"
+      "last_modified": "Thu, 03 Dec 2026 09:31:25 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Thu, 03 Dec 2026 09:01:58 GMT"
+      "last_modified": "Thu, 03 Dec 2026 09:31:48 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Thu, 03 Dec 2026 09:01:27 GMT"
+      "last_modified": "Thu, 03 Dec 2026 09:31:14 GMT"
     }
   },
   "gfs_snowfall": {
