@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:30:20.627991+00:00",
+  "generated_at": "2026-12-04T23:45:23.965559+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-04T13:00:00-08:00",
+          "startTime": "2026-12-04T15:00:00-08:00",
           "endTime": "2026-12-04T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 30,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 13.0,
+        "wind_speed_mph": 12.0,
         "wind_direction_deg": 292.5,
         "snow_level_ft": 4383,
         "temp_f": 33
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-04T13:00:00-08:00",
+          "startTime": "2026-12-04T15:00:00-08:00",
           "endTime": "2026-12-04T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 26,
@@ -940,9 +940,9 @@
           },
           "windSpeed": "10 mph",
           "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 26, with temperatures falling to around 23 in the afternoon. Northwest wind around 10 mph, with gusts as high as 21 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 26, with temperatures falling to around 23 in the afternoon. Northwest wind around 10 mph, with gusts as high as 21 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 4462
         },
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-04T14:00:00-08:00",
+          "startTime": "2026-12-04T15:00:00-08:00",
           "endTime": "2026-12-04T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 33,
@@ -1251,7 +1251,7 @@
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy. High near 33, with temperatures falling to around 31 in the afternoon. Northwest wind around 10 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4357
+          "snowLevelFt": 4383
         },
         {
           "number": 2,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-04T13:00:00-08:00",
+          "startTime": "2026-12-04T15:00:00-08:00",
           "endTime": "2026-12-04T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 42,
@@ -2168,9 +2168,9 @@
           },
           "windSpeed": "6 mph",
           "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 42, with temperatures falling to around 38 in the afternoon. North wind around 6 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 38 in the afternoon. North wind around 6 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 4383
         },
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-04T13:00:00-08:00",
+          "startTime": "2026-12-04T15:00:00-08:00",
           "endTime": "2026-12-04T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 42,
@@ -2475,9 +2475,9 @@
           },
           "windSpeed": "8 mph",
           "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 42, with temperatures falling to around 38 in the afternoon. Northwest wind around 8 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 38 in the afternoon. Northwest wind around 8 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 4383
         },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 33,
-      "wind_speed_mph": 13.0,
+      "wind_speed_mph": 12.0,
       "wind_direction_deg": 292.5,
       "snow_level_ft": 4383,
       "precip_chance_today": 16,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.3,
+      "snowfall_24h_in": 0.3,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3300,14 +3300,6 @@
         "wind_direction_deg": 290.8,
         "precip_in": null,
         "period": "historical"
-      },
-      {
-        "time": "2026-12-04T16:00:00+00:00",
-        "temp_f": 17.0,
-        "wind_speed_mph": 6.9,
-        "wind_direction_deg": 330,
-        "precip_in": 0.0,
-        "period": "forecast"
       },
       {
         "time": "2026-12-04T17:00:00+00:00",
@@ -3936,10 +3928,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-01T23:45:22.354048+00:00",
-        "precip_in": 2
-      },
-      {
         "time": "2026-12-02T00:45:25.718454+00:00",
         "precip_in": 2
       },
@@ -4182,6 +4170,10 @@
       {
         "time": "2026-12-04T22:30:21.843449+00:00",
         "precip_in": 1
+      },
+      {
+        "time": "2026-12-04T23:45:24.660675+00:00",
+        "precip_in": 1
       }
     ]
   },
@@ -4324,7 +4316,7 @@
     "weather": {
       "current": {
         "temperature": 27,
-        "weather_icon": "dor-mostlycloudy"
+        "weather_icon": "dor-snow"
       },
       "forecast": [
         {
@@ -4337,8 +4329,8 @@
           "day": "Friday",
           "temperature_high": 30,
           "temperature_low": 16,
-          "precipitation_high": 82,
-          "precipitation_low": 82,
+          "precipitation_high": 83,
+          "precipitation_low": 83,
           "wind_speed": 8,
           "wind_direction": "NW"
         },
@@ -4644,8 +4636,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "28 &#176F",
-      "Wind": "WNW @ 13 MPH",
-      "Snow depth": "2.0\"",
+      "Wind": "WNW @ 12 MPH",
+      "Snow depth": "3.2\"",
       "Humidity": "100 %",
       "Barometer": "30.07\" Hg",
       "Rain Gauge": "0.04\""
@@ -4653,7 +4645,12 @@
     "snow_totals": {
       "trend": {
         "Max": "3.7\"",
-        "Min": "-0.7\""
+        "Min": "-0.7\"",
+        "1 Hr": "1.7\"",
+        "3 Hr": "-0.1\"",
+        "6 Hr": "-0.4\"",
+        "12 Hr": "-0.3\"",
+        "24 Hr": "0.3\""
       },
       "season_total_in": 17.4
     },
@@ -4864,15 +4861,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Fri, 04 Dec 2026 23:01:35 GMT"
+      "last_modified": "Fri, 04 Dec 2026 23:31:35 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Fri, 04 Dec 2026 23:01:56 GMT"
+      "last_modified": "Fri, 04 Dec 2026 23:31:48 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Fri, 04 Dec 2026 23:01:20 GMT"
+      "last_modified": "Fri, 04 Dec 2026 23:31:17 GMT"
     }
   },
   "gfs_snowfall": {
