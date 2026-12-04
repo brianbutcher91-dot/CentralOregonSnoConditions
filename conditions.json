@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T09:00:40.182195+00:00",
+  "generated_at": "2026-12-04T09:15:17.290193+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2026-12-04T00:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2026-12-03T23:00:00-08:00",
           "endTime": "2026-12-04T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 17,
@@ -17,11 +17,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 7
           },
-          "windSpeed": "5 mph",
+          "windSpeed": "6 mph",
           "windDirection": "N",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. North wind around 5 mph.",
+          "detailedForecast": "Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. North wind around 6 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3254
         },
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 6.0,
+        "wind_speed_mph": 7.0,
         "wind_direction_deg": 90,
         "snow_level_ft": 3228,
         "temp_f": 28
@@ -3087,11 +3087,11 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 28,
-      "wind_speed_mph": 6.0,
+      "wind_speed_mph": 7.0,
       "wind_direction_deg": 90,
       "snow_level_ft": 3228,
       "precip_chance_today": 3,
-      "snowfall_12h_in": 0.1,
+      "snowfall_12h_in": 0.4,
       "snowfall_24h_in": 2.3,
       "snowfall_48h_in": null
     },
@@ -4194,38 +4194,7 @@
     ]
   },
   "snotel": {
-    "Mt Bachelor area (Irish Taylor)": {
-      "snow_depth_in": 3,
-      "snow_depth_in_date": "2026-12-03",
-      "swe_in": 0.8,
-      "swe_in_date": "2026-12-03",
-      "change_12h_in": 1,
-      "change_24h_in": 2
-    },
-    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
-      "snow_depth_in": 0,
-      "snow_depth_in_date": "2026-12-03",
-      "swe_in": 0.2,
-      "swe_in_date": "2026-12-03",
-      "change_12h_in": 0,
-      "change_24h_in": 0
-    },
-    "Santiam / Hoodoo (Hogg Pass)": {
-      "snow_depth_in": 1,
-      "snow_depth_in_date": "2026-12-03",
-      "swe_in": 0.5,
-      "swe_in_date": "2026-12-03",
-      "change_12h_in": 0,
-      "change_24h_in": 1
-    },
-    "Ochocos (Ochoco Meadows)": {
-      "snow_depth_in": 2,
-      "snow_depth_in_date": "2026-12-03",
-      "swe_in": 0.4,
-      "swe_in_date": "2026-12-03",
-      "change_12h_in": 0,
-      "change_24h_in": 2
-    }
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4489,14 +4458,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-04T00:00:00.000Z"
+            "timestamp": "2026-12-04T01:00:00.000Z"
           },
-          "temperature": "23.1",
+          "temperature": "22.52",
           "wind": {
-            "low": "10.61",
-            "high": "16.78",
+            "low": "6.281",
+            "high": "12.08",
             "current": null,
-            "average": "10.61",
+            "average": "6.281",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4581,15 +4550,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-04T00:00:00.000Z"
+            "timestamp": "2026-12-04T01:00:00.000Z"
           },
-          "temperature": "16.35",
+          "temperature": "15.97",
           "wind": {
-            "low": "7.393",
-            "high": "11.86",
+            "low": "9.42",
+            "high": "14.54",
             "current": null,
-            "average": "7.393",
-            "direction": "NNW"
+            "average": "9.42",
+            "direction": "NNE"
           },
           "humidity": null,
           "display_name": "Summit",
@@ -4651,9 +4620,9 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "27 &#176F",
-      "Wind": "East @ 6 MPH",
-      "Snow depth": "3.4\"",
+      "Temperature": "28 &#176F",
+      "Wind": "East @ 7 MPH",
+      "Snow depth": "3.2\"",
       "Humidity": "100 %",
       "Barometer": "29.84\" Hg",
       "Rain Gauge": "0.04\""
@@ -4662,13 +4631,13 @@
       "trend": {
         "Max": "3.7\"",
         "Min": "-2.9\"",
-        "1 Hr": "-0.3\"",
+        "1 Hr": "0.0\"",
         "3 Hr": "0.0\"",
-        "6 Hr": "0.1\"",
-        "12 Hr": "0.1\"",
+        "6 Hr": "0.0\"",
+        "12 Hr": "0.4\"",
         "24 Hr": "2.3\""
       },
-      "season_total_in": 15.3
+      "season_total_in": 17.4
     },
     "webcams": {
       "Base Area": {
@@ -4876,15 +4845,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Fri, 04 Dec 2026 08:31:18 GMT"
+      "last_modified": "Fri, 04 Dec 2026 09:01:38 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Fri, 04 Dec 2026 08:31:53 GMT"
+      "last_modified": "Fri, 04 Dec 2026 09:01:38 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Fri, 04 Dec 2026 08:31:35 GMT"
+      "last_modified": "Fri, 04 Dec 2026 09:01:16 GMT"
     }
   },
   "gfs_snowfall": {
