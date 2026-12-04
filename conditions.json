@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:15:24.371727+00:00",
+  "generated_at": "2026-12-04T08:30:23.447137+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 4.0,
-        "wind_direction_deg": 67.5,
+        "wind_speed_mph": 3.0,
+        "wind_direction_deg": 112.5,
         "snow_level_ft": 3229,
         "temp_f": 28
       },
@@ -2155,8 +2155,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2026-12-04T00:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2026-12-03T23:00:00-08:00",
           "endTime": "2026-12-04T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 28,
@@ -2166,11 +2166,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 3
           },
-          "windSpeed": "2 mph",
+          "windSpeed": "3 mph",
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 28, with temperatures rising to around 30 overnight. West wind around 2 mph.",
+          "detailedForecast": "Partly cloudy. Low around 28, with temperatures rising to around 30 overnight. West wind around 3 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3097
         },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 28,
-      "wind_speed_mph": 4.0,
-      "wind_direction_deg": 67.5,
+      "wind_speed_mph": 3.0,
+      "wind_direction_deg": 112.5,
       "snow_level_ft": 3229,
       "precip_chance_today": 4,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": 2.5,
+      "snowfall_12h_in": 0.9,
+      "snowfall_24h_in": 2.7,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-03T00:00:00.000Z",
-        "temp_f": 29.46,
-        "wind_speed_mph": 13.68,
-        "wind_direction_deg": 189.1,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-03T01:00:00.000Z",
         "temp_f": 29.56,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-04T00:00:00+00:00",
-        "temp_f": 24.0,
-        "wind_speed_mph": 8.1,
-        "wind_direction_deg": 250,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-04T00:00:00.000Z",
+        "temp_f": 22.32,
+        "wind_speed_mph": 5.325,
+        "wind_direction_deg": 203.2,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-04T01:00:00+00:00",
@@ -4199,14 +4191,26 @@
   },
   "snotel": {
     "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 3,
+      "snow_depth_in_date": "2026-12-03",
+      "swe_in": 0.8,
+      "swe_in_date": "2026-12-03",
       "change_12h_in": 1,
       "change_24h_in": 2
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-03",
+      "swe_in": 0.2,
+      "swe_in_date": "2026-12-03",
       "change_12h_in": 0,
       "change_24h_in": 0
     },
     "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 1,
+      "snow_depth_in_date": "2026-12-03",
+      "swe_in": 0.5,
+      "swe_in_date": "2026-12-03",
       "change_12h_in": 0,
       "change_24h_in": 1
     },
@@ -4453,10 +4457,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "9.42",
-            "timestamp": "2026-12-03T23:00:00.000Z"
+            "depth": "9.74",
+            "timestamp": "2026-12-04T00:00:00.000Z"
           },
-          "temperature": "18.77",
+          "temperature": "18.89",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4523,14 +4527,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-03T23:00:00.000Z"
+            "timestamp": "2026-12-04T00:00:00.000Z"
           },
-          "temperature": "22.71",
+          "temperature": "22.32",
           "wind": {
-            "low": "11.58",
-            "high": "28.19",
+            "low": "5.325",
+            "high": "12.53",
             "current": null,
-            "average": "11.58",
+            "average": "5.325",
             "direction": "SSW"
           },
           "humidity": null,
@@ -4546,15 +4550,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-03T23:00:00.000Z"
+            "timestamp": "2026-12-04T00:00:00.000Z"
           },
-          "temperature": "18.24",
+          "temperature": "17.39",
           "wind": {
-            "low": "2.535",
-            "high": "8.28",
+            "low": "2.437",
+            "high": "7.83",
             "current": null,
-            "average": "2.535",
-            "direction": "ESE"
+            "average": "2.437",
+            "direction": "SE"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4639,9 +4643,9 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "26 &#176F",
-      "Wind": "ENE @ 4 MPH",
-      "Snow depth": "2.9\"",
+      "Temperature": "27 &#176F",
+      "Wind": "ESE @ 3 MPH",
+      "Snow depth": "2.8\"",
       "Humidity": "100 %",
       "Barometer": "29.83\" Hg",
       "Rain Gauge": "0.04\""
@@ -4650,10 +4654,11 @@
       "trend": {
         "Max": "3.7\"",
         "Min": "-2.9\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "0.2\"",
+        "1 Hr": "0.2\"",
+        "3 Hr": "0.1\"",
         "6 Hr": "0.1\"",
-        "24 Hr": "2.5\""
+        "12 Hr": "0.9\"",
+        "24 Hr": "2.7\""
       },
       "season_total_in": 15.3
     },
