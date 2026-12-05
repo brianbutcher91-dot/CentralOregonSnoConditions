@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:19:35.694026+00:00",
+  "generated_at": "2026-12-05T02:30:38.441078+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 14.0,
-        "wind_direction_deg": 292.5,
+        "wind_speed_mph": 16.0,
+        "wind_direction_deg": 315,
         "snow_level_ft": 4147,
         "temp_f": 32
       },
@@ -2462,6 +2462,27 @@
       "periods": [
         {
           "number": 1,
+          "name": "This Afternoon",
+          "startTime": "2026-12-04T17:00:00-08:00",
+          "endTime": "2026-12-04T18:00:00-08:00",
+          "isDaytime": true,
+          "temperature": 42,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 1
+          },
+          "windSpeed": "7 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 38 in the afternoon. Northwest wind around 7 mph.",
+          "precipitationAmountIn": 0.0,
+          "snowLevelFt": 4331
+        },
+        {
+          "number": 2,
           "name": "Tonight",
           "startTime": "2026-12-04T18:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
@@ -2482,7 +2503,7 @@
           "snowLevelFt": 4331
         },
         {
-          "number": 2,
+          "number": 3,
           "name": "Saturday",
           "startTime": "2026-12-05T06:00:00-08:00",
           "endTime": "2026-12-05T18:00:00-08:00",
@@ -2503,7 +2524,7 @@
           "snowLevelFt": 2783
         },
         {
-          "number": 3,
+          "number": 4,
           "name": "Saturday Night",
           "startTime": "2026-12-05T18:00:00-08:00",
           "endTime": "2026-12-06T06:00:00-08:00",
@@ -2524,7 +2545,7 @@
           "snowLevelFt": 4173
         },
         {
-          "number": 4,
+          "number": 5,
           "name": "Sunday",
           "startTime": "2026-12-06T06:00:00-08:00",
           "endTime": "2026-12-06T18:00:00-08:00",
@@ -2545,7 +2566,7 @@
           "snowLevelFt": 2231
         },
         {
-          "number": 5,
+          "number": 6,
           "name": "Sunday Night",
           "startTime": "2026-12-06T18:00:00-08:00",
           "endTime": "2026-12-07T06:00:00-08:00",
@@ -2561,12 +2582,12 @@
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 23. West wind around 2 mph.",
+          "detailedForecast": "Partly cloudy, with a low around 23.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3097
         },
         {
-          "number": 6,
+          "number": 7,
           "name": "Monday",
           "startTime": "2026-12-07T06:00:00-08:00",
           "endTime": "2026-12-07T18:00:00-08:00",
@@ -2587,7 +2608,7 @@
           "snowLevelFt": 2861
         },
         {
-          "number": 7,
+          "number": 8,
           "name": "Monday Night",
           "startTime": "2026-12-07T18:00:00-08:00",
           "endTime": "2026-12-08T06:00:00-08:00",
@@ -2608,7 +2629,7 @@
           "snowLevelFt": 4619
         },
         {
-          "number": 8,
+          "number": 9,
           "name": "Tuesday",
           "startTime": "2026-12-08T06:00:00-08:00",
           "endTime": "2026-12-08T18:00:00-08:00",
@@ -2624,12 +2645,12 @@
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/day/rain,20/rain,70?size=medium",
           "shortForecast": "Light Rain Likely",
-          "detailedForecast": "Rain likely after 10am. Mostly cloudy, with a high near 49. Chance of precipitation is 70%.",
+          "detailedForecast": "Rain likely after 10am. Mostly cloudy, with a high near 49.",
           "precipitationAmountIn": 0.01,
           "snowLevelFt": 4621
         },
         {
-          "number": 9,
+          "number": 10,
           "name": "Tuesday Night",
           "startTime": "2026-12-08T18:00:00-08:00",
           "endTime": "2026-12-09T06:00:00-08:00",
@@ -2650,7 +2671,7 @@
           "snowLevelFt": 6141
         },
         {
-          "number": 10,
+          "number": 11,
           "name": "Wednesday",
           "startTime": "2026-12-09T06:00:00-08:00",
           "endTime": "2026-12-09T18:00:00-08:00",
@@ -2671,7 +2692,7 @@
           "snowLevelFt": 5274
         },
         {
-          "number": 11,
+          "number": 12,
           "name": "Wednesday Night",
           "startTime": "2026-12-09T18:00:00-08:00",
           "endTime": "2026-12-10T06:00:00-08:00",
@@ -2692,7 +2713,7 @@
           "snowLevelFt": 5458
         },
         {
-          "number": 12,
+          "number": 13,
           "name": "Thursday",
           "startTime": "2026-12-10T06:00:00-08:00",
           "endTime": "2026-12-10T18:00:00-08:00",
@@ -2713,7 +2734,7 @@
           "snowLevelFt": 5825
         },
         {
-          "number": 13,
+          "number": 14,
           "name": "Thursday Night",
           "startTime": "2026-12-10T18:00:00-08:00",
           "endTime": "2026-12-11T06:00:00-08:00",
@@ -2732,27 +2753,6 @@
           "detailedForecast": "Rain and snow. Mostly cloudy, with a low around 24. New snow accumulation of 1 to 2 inches possible.",
           "precipitationAmountIn": 0.21,
           "snowLevelFt": 4303
-        },
-        {
-          "number": 14,
-          "name": "Friday",
-          "startTime": "2026-12-11T06:00:00-08:00",
-          "endTime": "2026-12-11T18:00:00-08:00",
-          "isDaytime": true,
-          "temperature": 37,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 70
-          },
-          "windSpeed": "5 to 12 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,60?size=medium",
-          "shortForecast": "Light Snow Likely",
-          "detailedForecast": "Snow likely. Mostly cloudy, with a high near 37. New snow accumulation of less than one inch possible.",
-          "precipitationAmountIn": 0.04,
-          "snowLevelFt": 2597
         }
       ],
       "current": {
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 14.0,
-      "wind_direction_deg": 292.5,
+      "wind_speed_mph": 16.0,
+      "wind_direction_deg": 315,
       "snow_level_ft": 4147,
       "precip_chance_today": 7,
-      "snowfall_12h_in": -0.9,
-      "snowfall_24h_in": -0.6,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4207,8 +4207,8 @@
       "snow_depth_in_date": "2026-12-03",
       "swe_in": 0.5,
       "swe_in_date": "2026-12-03",
-      "change_12h_in": 0,
-      "change_24h_in": 0
+      "change_12h_in": 2,
+      "change_24h_in": 1
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 2,
@@ -4644,8 +4644,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "28 &#176F",
-      "Wind": "WNW @ 14 MPH",
-      "Snow depth": "2.4\"",
+      "Wind": "NW @ 16 MPH",
+      "Snow depth": "2.3\"",
       "Humidity": "100 %",
       "Barometer": "30.11\" Hg",
       "Rain Gauge": "0.05\""
@@ -4653,11 +4653,7 @@
     "snow_totals": {
       "trend": {
         "Max": "3.7\"",
-        "Min": "-0.7\"",
-        "1 Hr": "-0.8\"",
-        "6 Hr": "-0.4\"",
-        "12 Hr": "-0.9\"",
-        "24 Hr": "-0.6\""
+        "Min": "-0.7\""
       },
       "season_total_in": 17.4
     },
@@ -4699,10 +4695,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 4, 2026, 5:52 pm",
-      "time": 1796435561000,
+      "date": "December 4, 2026, 6:08 pm",
+      "time": 1796436517000,
       "current_weather": "Decreasing Clouds",
-      "current_temperature": "32",
+      "current_temperature": "31",
       "forecast": [
         {
           "day": "Friday",
@@ -4744,11 +4740,6 @@
       "min_temp": "25",
       "hourly": [
         {
-          "time": "5p",
-          "temp": "31",
-          "details": ""
-        },
-        {
           "time": "8p",
           "temp": "30",
           "details": ""
@@ -4766,6 +4757,11 @@
         {
           "time": "2a",
           "temp": "28",
+          "details": ""
+        },
+        {
+          "time": "4a",
+          "temp": "27",
           "details": ""
         }
       ],
