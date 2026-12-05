@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:30:20.307212+00:00",
+  "generated_at": "2026-12-05T09:45:15.191317+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-05T00:00:00-08:00",
+          "startTime": "2026-12-05T01:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 22,
@@ -330,7 +330,7 @@
           "shortForecast": "Mostly Clear",
           "detailedForecast": "Mostly clear. Low around 22, with temperatures rising to around 24 overnight. Northwest wind 6 to 12 mph, with gusts as high as 22 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3281
+          "snowLevelFt": 3360
         },
         {
           "number": 2,
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-05T01:00:00-08:00",
+          "startTime": "2026-12-05T00:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -944,7 +944,7 @@
           "shortForecast": "Mostly Clear",
           "detailedForecast": "Mostly clear. Low around 18, with temperatures rising to around 20 overnight. Northwest wind around 12 mph, with gusts as high as 18 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3150
+          "snowLevelFt": 3543
         },
         {
           "number": 2,
@@ -1542,7 +1542,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-05T01:00:00-08:00",
+          "startTime": "2026-12-05T00:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 28,
@@ -1558,7 +1558,7 @@
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. North wind around 3 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3622
+          "snowLevelFt": 3675
         },
         {
           "number": 2,
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-05T01:00:00-08:00",
+          "startTime": "2026-12-05T00:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 24,
@@ -2473,13 +2473,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
-          "windSpeed": "3 mph",
+          "windSpeed": "1 to 5 mph",
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
           "shortForecast": "Areas Of Freezing Fog",
-          "detailedForecast": "Areas of freezing fog. Mostly clear. Low around 24, with temperatures rising to around 26 overnight. West wind around 3 mph.",
+          "detailedForecast": "Areas of freezing fog after 1am. Mostly clear. Low around 24, with temperatures rising to around 26 overnight. West wind 1 to 5 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3255
+          "snowLevelFt": 3386
         },
         {
           "number": 2,
@@ -4186,7 +4186,7 @@
     ]
   },
   "snotel": {
-    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=671%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-02+21%3A31&endDate=2026-12-05+21%3A31"
+    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=526%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4305,7 +4305,7 @@
           "id": 1796497200,
           "day": "Saturday",
           "temperature_high": 32,
-          "temperature_low": 14,
+          "temperature_low": 15,
           "precipitation_high": 81,
           "precipitation_low": 81,
           "wind_speed": 6,
@@ -4669,8 +4669,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 5, 2026, 1:13 am",
-      "time": 1796462003000,
+      "date": "December 5, 2026, 1:25 am",
+      "time": 1796462722000,
       "current_weather": "Mostly Clear",
       "current_temperature": "26",
       "forecast": [
