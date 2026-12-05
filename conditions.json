@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:15:23.231072+00:00",
+  "generated_at": "2026-12-05T01:30:26.240198+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-04T15:00:00-08:00",
+          "startTime": "2026-12-04T17:00:00-08:00",
           "endTime": "2026-12-04T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 30,
@@ -322,7 +322,7 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 2
+            "value": 1
           },
           "windSpeed": "9 mph",
           "windDirection": "NW",
@@ -330,7 +330,7 @@
           "shortForecast": "Mostly Sunny",
           "detailedForecast": "Mostly sunny. High near 30, with temperatures falling to around 27 in the afternoon. Northwest wind around 9 mph, with gusts as high as 21 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4383
+          "snowLevelFt": 4331
         },
         {
           "number": 2,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 14.0,
-        "wind_direction_deg": 270,
+        "wind_speed_mph": 15.0,
+        "wind_direction_deg": 292.5,
         "snow_level_ft": 4278,
         "temp_f": 32
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 14.0,
-      "wind_direction_deg": 270,
+      "wind_speed_mph": 15.0,
+      "wind_direction_deg": 292.5,
       "snow_level_ft": 4278,
       "precip_chance_today": 9,
-      "snowfall_12h_in": 0.2,
-      "snowfall_24h_in": 0.4,
+      "snowfall_12h_in": -0.8,
+      "snowfall_24h_in": -0.5,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-03T17:00:00.000Z",
-        "temp_f": 20.25,
-        "wind_speed_mph": 21.05,
-        "wind_direction_deg": 220.2,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-03T18:00:00.000Z",
         "temp_f": 19.26,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-04T17:00:00+00:00",
-        "temp_f": 21.0,
-        "wind_speed_mph": 5.8,
-        "wind_direction_deg": 320,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-04T17:00:00.000Z",
+        "temp_f": 24.91,
+        "wind_speed_mph": 16.44,
+        "wind_direction_deg": 283.1,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-04T18:00:00+00:00",
@@ -4652,8 +4644,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "28 &#176F",
-      "Wind": "West @ 14 MPH",
-      "Snow depth": "3.3\"",
+      "Wind": "WNW @ 15 MPH",
+      "Snow depth": "1.7\"",
       "Humidity": "100 %",
       "Barometer": "30.09\" Hg",
       "Rain Gauge": "0.05\""
@@ -4662,11 +4654,11 @@
       "trend": {
         "Max": "3.7\"",
         "Min": "-0.7\"",
-        "1 Hr": "0.2\"",
-        "3 Hr": "0.2\"",
-        "6 Hr": "0.4\"",
-        "12 Hr": "0.2\"",
-        "24 Hr": "0.4\""
+        "1 Hr": "-0.9\"",
+        "3 Hr": "-0.7\"",
+        "6 Hr": "-0.5\"",
+        "12 Hr": "-0.8\"",
+        "24 Hr": "-0.5\""
       },
       "season_total_in": 17.4
     },
@@ -4708,10 +4700,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 4, 2026, 4:52 pm",
-      "time": 1796431968000,
+      "date": "December 4, 2026, 5:29 pm",
+      "time": 1796434170000,
       "current_weather": "Decreasing Clouds",
-      "current_temperature": "33",
+      "current_temperature": "32",
       "forecast": [
         {
           "day": "Friday",
@@ -4753,11 +4745,6 @@
       "min_temp": "25",
       "hourly": [
         {
-          "time": "4p",
-          "temp": "31",
-          "details": ""
-        },
-        {
           "time": "5p",
           "temp": "31",
           "details": ""
@@ -4774,6 +4761,11 @@
         },
         {
           "time": "12a",
+          "temp": "28",
+          "details": ""
+        },
+        {
+          "time": "2a",
           "temp": "28",
           "details": ""
         }
