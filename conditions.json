@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:45:21.455609+00:00",
+  "generated_at": "2026-12-05T09:00:22.408586+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -300,10 +300,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15,
+        "wind_speed_mph": 14,
         "wind_direction_deg": 330,
-        "snow_level_ft": 3307,
-        "temp_f": 22
+        "snow_level_ft": 3255,
+        "temp_f": 21
       },
       "lat": 43.9792,
       "lon": -121.6886
@@ -609,7 +609,7 @@
       "current": {
         "wind_speed_mph": 12,
         "wind_direction_deg": 310,
-        "snow_level_ft": 3281,
+        "snow_level_ft": 3360,
         "temp_f": 25
       },
       "lat": 44.1017,
@@ -914,9 +914,9 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 11.0,
+        "wind_speed_mph": 10.0,
         "wind_direction_deg": 292.5,
-        "snow_level_ft": 3543,
+        "snow_level_ft": 3517,
         "temp_f": 30
       },
       "lat": 44.409,
@@ -1223,7 +1223,7 @@
       "current": {
         "wind_speed_mph": 12,
         "wind_direction_deg": 330,
-        "snow_level_ft": 3543,
+        "snow_level_ft": 3150,
         "temp_f": 20
       },
       "lat": 43.7025,
@@ -1529,8 +1529,8 @@
       ],
       "current": {
         "wind_speed_mph": 6,
-        "wind_direction_deg": 330,
-        "snow_level_ft": 3413,
+        "wind_direction_deg": 320,
+        "snow_level_ft": 3386,
         "temp_f": 28
       },
       "lat": 43.5975,
@@ -1836,8 +1836,8 @@
       ],
       "current": {
         "wind_speed_mph": 3,
-        "wind_direction_deg": 350,
-        "snow_level_ft": 3675,
+        "wind_direction_deg": 0,
+        "snow_level_ft": 3622,
         "temp_f": 32
       },
       "lat": 44.39548,
@@ -2144,7 +2144,7 @@
       "current": {
         "wind_speed_mph": 3,
         "wind_direction_deg": 320,
-        "snow_level_ft": 3753,
+        "snow_level_ft": 3386,
         "temp_f": 27
       },
       "lat": 44.4333,
@@ -2449,9 +2449,9 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 3,
+        "wind_speed_mph": 2,
         "wind_direction_deg": 230,
-        "snow_level_ft": 3333,
+        "snow_level_ft": 3018,
         "temp_f": 30
       },
       "lat": 44.0582,
@@ -2756,9 +2756,9 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 5,
-        "wind_direction_deg": 280,
-        "snow_level_ft": 3386,
+        "wind_speed_mph": 3,
+        "wind_direction_deg": 270,
+        "snow_level_ft": 3255,
         "temp_f": 30
       },
       "lat": 44.2909,
@@ -3063,10 +3063,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 3,
-        "wind_direction_deg": 260,
-        "snow_level_ft": 3386,
-        "temp_f": 25
+        "wind_speed_mph": 2,
+        "wind_direction_deg": 250,
+        "snow_level_ft": 2992,
+        "temp_f": 24
       },
       "lat": 43.6716,
       "lon": -121.504
@@ -3075,10 +3075,10 @@
   "wind_roses": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
-      "temp_f": 22,
-      "wind_speed_mph": 15,
+      "temp_f": 21,
+      "wind_speed_mph": 14,
       "wind_direction_deg": 330,
-      "snow_level_ft": 3307,
+      "snow_level_ft": 3255,
       "precip_chance_today": 1,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 1,
@@ -3087,20 +3087,20 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 30,
-      "wind_speed_mph": 11.0,
+      "wind_speed_mph": 10.0,
       "wind_direction_deg": 292.5,
-      "snow_level_ft": 3543,
+      "snow_level_ft": 3517,
       "precip_chance_today": 2,
-      "snowfall_12h_in": 0.6,
-      "snowfall_24h_in": 0.7,
+      "snowfall_12h_in": 0.5,
+      "snowfall_24h_in": 0.5,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
       "elevation_ft": 5538,
       "temp_f": 28,
       "wind_speed_mph": 6,
-      "wind_direction_deg": 330,
-      "snow_level_ft": 3413,
+      "wind_direction_deg": 320,
+      "snow_level_ft": 3386,
       "precip_chance_today": 1,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 0.3,
@@ -3932,6 +3932,14 @@
         "wind_direction_deg": 260,
         "precip_in": 0.0,
         "period": "forecast"
+      },
+      {
+        "time": "2026-12-08T08:00:00+00:00",
+        "temp_f": 23.0,
+        "wind_speed_mph": 8.1,
+        "wind_direction_deg": 260,
+        "precip_in": 0.0,
+        "period": "forecast"
       }
     ],
     "historical_precip_snapshots": [
@@ -4186,7 +4194,7 @@
     ]
   },
   "snotel": {
-    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=815%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-02+21%3A01&endDate=2026-12-05+21%3A01"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4613,7 +4621,7 @@
   "hoodoo": {
     "weather": {
       "Temperature": "26 &#176F",
-      "Wind": "WNW @ 11 MPH",
+      "Wind": "WNW @ 10 MPH",
       "Snow depth": "3.5\"",
       "Humidity": "100 %",
       "Barometer": "30.13\" Hg",
@@ -4624,10 +4632,10 @@
         "Max": "3.9\"",
         "Min": "-0.5\"",
         "1 Hr": "0.0\"",
-        "3 Hr": "0.0\"",
-        "6 Hr": "0.1\"",
-        "12 Hr": "0.6\"",
-        "24 Hr": "0.7\""
+        "3 Hr": "-0.2\"",
+        "6 Hr": "1.1\"",
+        "12 Hr": "0.5\"",
+        "24 Hr": "0.5\""
       },
       "season_total_in": 17.4
     },
@@ -4669,8 +4677,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 5, 2026, 12:25 am",
-      "time": 1796459124000,
+      "date": "December 5, 2026, 12:40 am",
+      "time": 1796460021000,
       "current_weather": "Partly Cloudy",
       "current_temperature": "27",
       "forecast": [
@@ -4837,7 +4845,7 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sat, 05 Dec 2026 08:32:08 GMT"
+      "last_modified": "Sat, 05 Dec 2026 09:01:50 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
@@ -4845,7 +4853,7 @@
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sat, 05 Dec 2026 08:31:44 GMT"
+      "last_modified": "Sat, 05 Dec 2026 09:01:33 GMT"
     }
   },
   "gfs_snowfall": {
