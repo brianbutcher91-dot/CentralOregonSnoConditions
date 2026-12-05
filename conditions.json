@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:30:18.264986+00:00",
+  "generated_at": "2026-12-05T13:45:19.485570+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15.0,
+        "wind_speed_mph": 19.0,
         "wind_direction_deg": 315,
         "snow_level_ft": 3464,
         "temp_f": 29
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-05T04:00:00-08:00",
+          "startTime": "2026-12-05T05:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 25,
@@ -1247,9 +1247,9 @@
           },
           "windSpeed": "6 mph",
           "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear. Low around 25, with temperatures rising to around 27 overnight. North wind around 6 mph.",
+          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy. Low around 25, with temperatures rising to around 27 overnight. North wind around 6 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3386
         },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-05T04:00:00-08:00",
+          "startTime": "2026-12-05T05:00:00-08:00",
           "endTime": "2026-12-05T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 26,
@@ -3087,7 +3087,7 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 29,
-      "wind_speed_mph": 15.0,
+      "wind_speed_mph": 19.0,
       "wind_direction_deg": 315,
       "snow_level_ft": 3464,
       "precip_chance_today": 0,
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-02T13:32:40.890669+00:00",
-        "precip_in": 2
-      },
-      {
         "time": "2026-12-02T14:45:29.552529+00:00",
         "precip_in": 2
       },
@@ -4215,8 +4211,8 @@
       "snow_depth_in_date": "2026-12-04",
       "swe_in": 0.5,
       "swe_in_date": "2026-12-04",
-      "change_12h_in": -1,
-      "change_24h_in": -1
+      "change_12h_in": 0,
+      "change_24h_in": 0
     }
   },
   "odot_cams": {
@@ -4324,7 +4320,7 @@
     "weather": {
       "current": {
         "temperature": 18,
-        "weather_icon": "dor-cloudy"
+        "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
         {
@@ -4381,25 +4377,25 @@
           "id": 1796756400,
           "day": "Tuesday",
           "temperature_high": 37,
-          "temperature_low": 29,
+          "temperature_low": 28,
           "precipitation_high": 85,
           "precipitation_low": 85,
-          "wind_speed": 16,
-          "wind_direction": "WSW"
+          "wind_speed": 15,
+          "wind_direction": "W"
         },
         {
           "date": "2026-12-09",
-          "description_long": "snow",
-          "description_short": "snow",
+          "description_long": "rain and snow",
+          "description_short": "rain and snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1796842800,
           "day": "Wednesday",
-          "temperature_high": 32,
-          "temperature_low": 27,
-          "precipitation_high": 99,
-          "precipitation_low": 99,
-          "wind_speed": 12,
+          "temperature_high": 33,
+          "temperature_low": 31,
+          "precipitation_high": 100,
+          "precipitation_low": 100,
+          "wind_speed": 14,
           "wind_direction": "W"
         },
         {
@@ -4410,11 +4406,11 @@
           "weather_icon": "dor-snow",
           "id": 1796929200,
           "day": "Thursday",
-          "temperature_high": 33,
+          "temperature_high": 34,
           "temperature_low": 22,
           "precipitation_high": 99,
           "precipitation_low": 99,
-          "wind_speed": 20,
+          "wind_speed": 19,
           "wind_direction": "SW"
         },
         {
@@ -4426,11 +4422,11 @@
           "id": 1797019200,
           "day": "Friday",
           "temperature_high": 23,
-          "temperature_low": 15,
-          "precipitation_high": 83,
-          "precipitation_low": 83,
-          "wind_speed": 11,
-          "wind_direction": "WNW"
+          "temperature_low": 13,
+          "precipitation_high": 89,
+          "precipitation_low": 89,
+          "wind_speed": 15,
+          "wind_direction": "W"
         },
         {
           "date": "2026-12-12",
@@ -4440,12 +4436,12 @@
           "weather_icon": "dor-snow",
           "id": 1797105600,
           "day": "Saturday",
-          "temperature_high": 28,
-          "temperature_low": 14,
+          "temperature_high": 29,
+          "temperature_low": 11,
           "precipitation_high": 95,
           "precipitation_low": 95,
-          "wind_speed": 6,
-          "wind_direction": "WSW"
+          "wind_speed": 15,
+          "wind_direction": "W"
         }
       ],
       "sensors": {
@@ -4644,7 +4640,7 @@
   "hoodoo": {
     "weather": {
       "Temperature": "26 &#176F",
-      "Wind": "NW @ 15 MPH",
+      "Wind": "NW @ 19 MPH",
       "Snow depth": "1.7\"",
       "Humidity": "100 %",
       "Barometer": "30.11\" Hg",
@@ -4695,10 +4691,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 5, 2026, 5:19 am",
-      "time": 1796476775000,
+      "date": "December 5, 2026, 5:40 am",
+      "time": 1796478017000,
       "current_weather": "Mostly Sunny",
-      "current_temperature": "26",
+      "current_temperature": "24",
       "forecast": [
         {
           "day": "Saturday",
@@ -4737,11 +4733,6 @@
       "min_temp": "23",
       "hourly": [
         {
-          "time": "4a",
-          "temp": "27",
-          "details": ""
-        },
-        {
           "time": "5a",
           "temp": "27",
           "details": ""
@@ -4759,6 +4750,11 @@
         {
           "time": "12p",
           "temp": "36",
+          "details": ""
+        },
+        {
+          "time": "2p",
+          "temp": "38",
           "details": ""
         }
       ],
