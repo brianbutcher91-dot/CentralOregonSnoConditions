@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:30:22.809447+00:00",
+  "generated_at": "2026-12-05T12:45:23.838709+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 20.0,
+        "wind_speed_mph": 21.0,
         "wind_direction_deg": 315,
         "snow_level_ft": 3465,
         "temp_f": 29
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 29,
-      "wind_speed_mph": 20.0,
+      "wind_speed_mph": 21.0,
       "wind_direction_deg": 315,
       "snow_level_ft": 3465,
       "precip_chance_today": 0,
-      "snowfall_12h_in": -0.9,
-      "snowfall_24h_in": -0.8,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3300,14 +3300,6 @@
         "wind_direction_deg": 293.2,
         "precip_in": null,
         "period": "historical"
-      },
-      {
-        "time": "2026-12-05T05:00:00+00:00",
-        "temp_f": 20.0,
-        "wind_speed_mph": 18.4,
-        "wind_direction_deg": 350,
-        "precip_in": 0.0,
-        "period": "forecast"
       },
       {
         "time": "2026-12-05T06:00:00+00:00",
@@ -3936,10 +3928,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-02T12:30:27.300123+00:00",
-        "precip_in": 2
-      },
-      {
         "time": "2026-12-02T13:32:40.890669+00:00",
         "precip_in": 2
       },
@@ -4182,6 +4170,10 @@
       {
         "time": "2026-12-05T11:30:27.831686+00:00",
         "precip_in": 1
+      },
+      {
+        "time": "2026-12-05T12:45:24.792936+00:00",
+        "precip_in": 1
       }
     ]
   },
@@ -4215,8 +4207,8 @@
       "snow_depth_in_date": "2026-12-04",
       "swe_in": 0.5,
       "swe_in_date": "2026-12-04",
-      "change_12h_in": 0,
-      "change_24h_in": 0
+      "change_12h_in": -1,
+      "change_24h_in": -1
     }
   },
   "odot_cams": {
@@ -4324,7 +4316,7 @@
     "weather": {
       "current": {
         "temperature": 19,
-        "weather_icon": "dor-mostlycloudy"
+        "weather_icon": "dor-cloudy"
       },
       "forecast": [
         {
@@ -4644,20 +4636,16 @@
   "hoodoo": {
     "weather": {
       "Temperature": "26 &#176F",
-      "Wind": "NW @ 20 MPH",
+      "Wind": "NW @ 21 MPH",
       "Snow depth": "2.4\"",
       "Humidity": "100 %",
-      "Barometer": "30.11\" Hg",
+      "Barometer": "30.10\" Hg",
       "Rain Gauge": "0.05\""
     },
     "snow_totals": {
       "trend": {
         "Max": "3.9\"",
-        "Min": "-0.5\"",
-        "3 Hr": "0.2\"",
-        "6 Hr": "-1.0\"",
-        "12 Hr": "-0.9\"",
-        "24 Hr": "-0.8\""
+        "Min": "-0.5\""
       },
       "season_total_in": 17.9
     },
@@ -4699,8 +4687,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 5, 2026, 4:22 am",
-      "time": 1796473338000,
+      "date": "December 5, 2026, 4:34 am",
+      "time": 1796474060000,
       "current_weather": "Mostly Sunny",
       "current_temperature": "26",
       "forecast": [
@@ -4844,12 +4832,7 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {
-      "Base Area": {
-        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
-        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
-      }
-    }
+    "webcams": {}
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4860,10 +4843,7 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": {
-      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
-      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
-    }
+    "Willamette Pass (Base Area)": null
   },
   "satellite": {
     "Pacific Northwest": {
