@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:01:15.875596+00:00",
+  "generated_at": "2026-12-05T12:15:21.733768+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 20.0,
+        "wind_speed_mph": 21.0,
         "wind_direction_deg": 315,
         "snow_level_ft": 3465,
         "temp_f": 29
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 29,
-      "wind_speed_mph": 20.0,
+      "wind_speed_mph": 21.0,
       "wind_direction_deg": 315,
       "snow_level_ft": 3465,
       "precip_chance_today": 0,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.7,
+      "snowfall_24h_in": -0.6,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4481,14 +4481,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-05T03:00:00.000Z"
+            "timestamp": "2026-12-05T04:00:00.000Z"
           },
-          "temperature": "29.38",
+          "temperature": "29.59",
           "wind": {
-            "low": "10.7",
-            "high": "26.17",
+            "low": "6.215",
+            "high": "16.33",
             "current": null,
-            "average": "10.7",
+            "average": "6.215",
             "direction": "W"
           },
           "humidity": null,
@@ -4573,14 +4573,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-05T03:00:00.000Z"
+            "timestamp": "2026-12-05T04:00:00.000Z"
           },
-          "temperature": "20.14",
+          "temperature": "20.38",
           "wind": {
-            "low": "22.14",
-            "high": "42.28",
+            "low": "23.61",
+            "high": "36.91",
             "current": null,
-            "average": "22.14",
+            "average": "23.61",
             "direction": "NE"
           },
           "humidity": null,
@@ -4644,8 +4644,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "26 &#176F",
-      "Wind": "NW @ 20 MPH",
-      "Snow depth": "2.6\"",
+      "Wind": "NW @ 21 MPH",
+      "Snow depth": "2.5\"",
       "Humidity": "100 %",
       "Barometer": "30.11\" Hg",
       "Rain Gauge": "0.05\""
@@ -4653,7 +4653,12 @@
     "snow_totals": {
       "trend": {
         "Max": "3.9\"",
-        "Min": "-0.5\""
+        "Min": "-0.5\"",
+        "1 Hr": "-0.6\"",
+        "3 Hr": "-0.8\"",
+        "6 Hr": "-1.2\"",
+        "12 Hr": "-0.7\"",
+        "24 Hr": "-0.6\""
       },
       "season_total_in": 17.9
     },
@@ -4695,8 +4700,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 5, 2026, 3:49 am",
-      "time": 1796471358000,
+      "date": "December 5, 2026, 4:10 am",
+      "time": 1796472617000,
       "current_weather": "Mostly Clear",
       "current_temperature": "26",
       "forecast": [
