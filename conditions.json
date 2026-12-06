@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:15:24.720013+00:00",
+  "generated_at": "2026-12-06T15:30:43.794834+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-06T06:00:00-08:00",
+          "startTime": "2026-12-06T07:00:00-08:00",
           "endTime": "2026-12-06T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 33,
@@ -23,7 +23,7 @@
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny. High near 33, with temperatures falling to around 24 in the afternoon. Southwest wind 1 to 8 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2807
+          "snowLevelFt": 2808
         },
         {
           "number": 2,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-06T06:00:00-08:00",
+          "startTime": "2026-12-06T07:00:00-08:00",
           "endTime": "2026-12-06T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 43,
@@ -2172,7 +2172,7 @@
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny. High near 43, with temperatures falling to around 34 in the afternoon. South wind 0 to 3 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2284
+          "snowLevelFt": 2152
         },
         {
           "number": 2,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-12-05T07:00:00.000Z",
-        "temp_f": 26.75,
-        "wind_speed_mph": 14.39,
-        "wind_direction_deg": 285.2,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-12-05T08:00:00.000Z",
         "temp_f": 26.81,
         "wind_speed_mph": 15.7,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-06T07:00:00+00:00",
-        "temp_f": 24.0,
-        "wind_speed_mph": 10.4,
-        "wind_direction_deg": 160,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-06T07:00:00.000Z",
+        "temp_f": 33.96,
+        "wind_speed_mph": 11.5,
+        "wind_direction_deg": 148.5,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-06T08:00:00+00:00",
@@ -4186,6 +4178,10 @@
       {
         "time": "2026-12-06T14:30:36.389971+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-12-06T15:30:44.210397+00:00",
+        "precip_in": 0
       }
     ]
   },
@@ -4327,7 +4323,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 22,
+        "temperature": 20,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4341,8 +4337,8 @@
           "day": "Sunday",
           "temperature_high": 32,
           "temperature_low": 13,
-          "precipitation_high": 71,
-          "precipitation_low": 71,
+          "precipitation_high": 72,
+          "precipitation_low": 72,
           "wind_speed": 3,
           "wind_direction": "SE"
         },
@@ -4461,10 +4457,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "9.26",
-            "timestamp": "2026-12-06T06:00:00.000Z"
+            "depth": "9.81",
+            "timestamp": "2026-12-06T07:00:00.000Z"
           },
-          "temperature": "21.71",
+          "temperature": "19.86",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4531,14 +4527,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-06T06:00:00.000Z"
+            "timestamp": "2026-12-06T07:00:00.000Z"
           },
-          "temperature": "33.73",
+          "temperature": "33.96",
           "wind": {
-            "low": "11.58",
-            "high": "15.44",
+            "low": "11.5",
+            "high": "15.66",
             "current": null,
-            "average": "11.58",
+            "average": "11.5",
             "direction": "SSE"
           },
           "humidity": null,
@@ -4554,14 +4550,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-06T06:00:00.000Z"
+            "timestamp": "2026-12-06T07:00:00.000Z"
           },
-          "temperature": "34.71",
+          "temperature": "34.9",
           "wind": {
-            "low": "16.62",
-            "high": "19.69",
+            "low": "17.3",
+            "high": "20.8",
             "current": null,
-            "average": "16.62",
+            "average": "17.3",
             "direction": "ESE"
           },
           "humidity": null,
@@ -4699,8 +4695,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 6, 2026, 7:10 am",
-      "time": 1796569818000,
+      "date": "December 6, 2026, 7:22 am",
+      "time": 1796570540000,
       "current_weather": "Partly Sunny",
       "current_temperature": "25",
       "forecast": [
@@ -4872,7 +4868,7 @@
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sun, 06 Dec 2026 15:01:44 GMT"
+      "last_modified": "Sun, 06 Dec 2026 15:01:45 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
