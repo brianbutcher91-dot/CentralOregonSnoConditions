@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:04:01.165818+00:00",
+  "generated_at": "2026-12-06T03:15:25.604298+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-05T18:00:00-08:00",
+          "startTime": "2026-12-05T19:00:00-08:00",
           "endTime": "2026-12-06T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -17,13 +17,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "5 to 8 mph",
+          "windSpeed": "8 mph",
           "windDirection": "SE",
           "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. Southeast wind 5 to 8 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. Southeast wind around 8 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4540
+          "snowLevelFt": 3752
         },
         {
           "number": 2,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-05T19:00:00-08:00",
+          "startTime": "2026-12-05T18:00:00-08:00",
           "endTime": "2026-12-06T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 25,
@@ -2172,7 +2172,7 @@
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. Southwest wind around 1 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3648
+          "snowLevelFt": 4356
         },
         {
           "number": 2,
@@ -4194,7 +4194,7 @@
     ]
   },
   "snotel": {
-    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-03+15%3A08&endDate=2026-12-06+15%3A08"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4458,15 +4458,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-05T18:00:00.000Z"
+            "timestamp": "2026-12-05T19:00:00.000Z"
           },
-          "temperature": "30.9",
+          "temperature": "32.15",
           "wind": {
-            "low": "6.688",
-            "high": "12.75",
+            "low": "8.17",
+            "high": "13.2",
             "current": null,
-            "average": "6.688",
-            "direction": "SE"
+            "average": "8.17",
+            "direction": "SSE"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4550,14 +4550,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-05T18:00:00.000Z"
+            "timestamp": "2026-12-05T19:00:00.000Z"
           },
-          "temperature": "22.07",
+          "temperature": "19.63",
           "wind": {
-            "low": "10.94",
-            "high": "16.78",
+            "low": "12.23",
+            "high": "19.01",
             "current": null,
-            "average": "10.94",
+            "average": "12.23",
             "direction": "S"
           },
           "humidity": null,
@@ -4672,10 +4672,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 5, 2026, 6:43 pm",
-      "time": 1796525005000,
+      "date": "December 5, 2026, 6:55 pm",
+      "time": 1796525726000,
       "current_weather": "Mostly Cloudy",
-      "current_temperature": "31",
+      "current_temperature": "30",
       "forecast": [
         {
           "day": "Saturday",
