@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:30:40.562217+00:00",
+  "generated_at": "2026-12-06T12:45:29.083651+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -3928,10 +3928,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-03T12:45:24.653412+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-12-03T13:45:30.511718+00:00",
         "precip_in": 0
       },
@@ -4178,7 +4174,7 @@
     ]
   },
   "snotel": {
-    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4297,7 +4293,7 @@
           "id": 1796583600,
           "day": "Sunday",
           "temperature_high": 32,
-          "temperature_low": 13,
+          "temperature_low": 14,
           "precipitation_high": 64,
           "precipitation_low": 64,
           "wind_speed": 3,
@@ -4656,9 +4652,9 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 6, 2026, 4:10 am",
-      "time": 1796559023000,
-      "current_weather": "Mostly Cloudy",
+      "date": "December 6, 2026, 4:34 am",
+      "time": 1796560460000,
+      "current_weather": "Partly Sunny",
       "current_temperature": "26",
       "forecast": [
         {
@@ -4673,7 +4669,7 @@
         },
         {
           "day": "Tuesday",
-          "day_forecast": "A 30 percent chance of rain after 4pm.  Partly sunny, with a high near 42.",
+          "day_forecast": "A 30 percent chance of rain after 4pm.  Partly sunny, with a high near 42. West wind 3 to 7 mph. ",
           "night_forecast": "A 40 percent chance of rain before 10pm.  Snow level 6700 feet lowering to 6200 feet after midnight . Mostly cloudy, with a low around 33."
         },
         {
@@ -4688,11 +4684,12 @@
         },
         {
           "day": "Friday",
-          "day_forecast": "Snow.  Mostly cloudy, with a high near 28."
+          "day_forecast": "Snow.  Mostly cloudy, with a high near 28.",
+          "night_forecast": "A chance of snow.  Mostly cloudy, with a low around 21."
         }
       ],
       "wind": "NA",
-      "icon": "0101-cloudy.svg",
+      "icon": "0100-sunny.svg",
       "max_temp": "39",
       "min_temp": "25",
       "hourly": [
