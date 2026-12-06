@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:30:36.376212+00:00",
+  "generated_at": "2026-12-06T23:45:19.012860+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -4178,7 +4178,7 @@
     ]
   },
   "snotel": {
-    "error": "500 Server Error: Internal Server Error for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-04+11%3A32&endDate=2026-12-07+11%3A32"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4296,10 +4296,10 @@
           "weather_icon": "dor-mostlycloudy",
           "id": 1796583600,
           "day": "Sunday",
-          "temperature_high": 29,
+          "temperature_high": 28,
           "temperature_low": 15,
-          "precipitation_high": 75,
-          "precipitation_low": 75,
+          "precipitation_high": 77,
+          "precipitation_low": 77,
           "wind_speed": 3,
           "wind_direction": "SE"
         },
@@ -4656,14 +4656,13 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 6, 2026, 3:10 pm",
-      "time": 1796598622000,
+      "date": "December 6, 2026, 3:28 pm",
+      "time": 1796599702000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "33",
       "forecast": [
         {
           "day": "Sunday",
-          "day_forecast": "Mostly cloudy, with a high near 39. Calm wind. ",
           "night_forecast": "Mostly cloudy, with a low around 25. Light and variable wind. "
         },
         {
@@ -4674,12 +4673,12 @@
         {
           "day": "Tuesday",
           "day_forecast": "A 30 percent chance of rain after 4pm.  Partly sunny, with a high near 42. Southwest wind 5 to 8 mph. ",
-          "night_forecast": "A chance of rain and snow before 1am, then a slight chance of rain.  Snow level 6400 feet. Mostly cloudy, with a low around 34. Chance of precipitation is 30%. Little or no snow accumulation expected. "
+          "night_forecast": "A chance of rain and snow before 1am, then a slight chance of rain.  Snow level 6400 feet. Mostly cloudy, with a low around 34. West southwest wind around 7 mph, with gusts as high as 18 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected. "
         },
         {
           "day": "Wednesday",
           "day_forecast": "A 20 percent chance of rain.  Snow level 6900 feet. Mostly cloudy, with a high near 41.",
-          "night_forecast": "A slight chance of rain after 4am.  Snow level 6900 feet. Mostly cloudy, with a low around 34."
+          "night_forecast": "A 10 percent chance of rain after 4am.  Snow level 6900 feet. Mostly cloudy, with a low around 34."
         },
         {
           "day": "Thursday",
@@ -4688,20 +4687,19 @@
         },
         {
           "day": "Friday",
-          "day_forecast": "Snow.  Mostly cloudy, with a high near 27.",
+          "day_forecast": "Snow, mainly before 4pm.  Mostly cloudy, with a high near 27.",
           "night_forecast": "A chance of snow.  Mostly cloudy, with a low around 19."
+        },
+        {
+          "day": "Saturday",
+          "day_forecast": "A slight chance of snow.  Partly sunny, with a high near 30."
         }
       ],
       "wind": "NA",
       "icon": "0101-cloudy.svg",
-      "max_temp": "39",
+      "max_temp": "42",
       "min_temp": "25",
       "hourly": [
-        {
-          "time": "2p",
-          "temp": "38",
-          "details": ""
-        },
         {
           "time": "4p",
           "temp": "34",
@@ -4720,6 +4718,11 @@
         {
           "time": "10p",
           "temp": "27",
+          "details": ""
+        },
+        {
+          "time": "12a",
+          "temp": "25",
           "details": ""
         }
       ],
@@ -4829,7 +4832,7 @@
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sun, 06 Dec 2026 23:32:11 GMT"
+      "last_modified": "Sun, 06 Dec 2026 23:32:12 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
