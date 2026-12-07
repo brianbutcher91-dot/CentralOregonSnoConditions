@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:30:26.770921+00:00",
+  "generated_at": "2026-12-07T21:45:27.947586+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-07T12:00:00-08:00",
+          "startTime": "2026-12-07T13:00:00-08:00",
           "endTime": "2026-12-07T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 35,
@@ -19,11 +19,11 @@
           },
           "windSpeed": "2 to 6 mph",
           "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 35, with temperatures falling to around 28 in the afternoon. Northwest wind 2 to 6 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "shortForecast": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny. High near 35, with temperatures falling to around 28 in the afternoon. Northwest wind 2 to 6 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4514
+          "snowLevelFt": 4854
         },
         {
           "number": 2,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 31.0,
-        "wind_direction_deg": 90,
+        "wind_speed_mph": 3,
+        "wind_direction_deg": 290,
         "snow_level_ft": 4750,
         "temp_f": 37
       },
@@ -3087,8 +3087,8 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 37,
-      "wind_speed_mph": 31.0,
-      "wind_direction_deg": 90,
+      "wind_speed_mph": 3,
+      "wind_direction_deg": 290,
       "snow_level_ft": 4750,
       "precip_chance_today": 1,
       "snowfall_12h_in": null,
@@ -4186,38 +4186,7 @@
     ]
   },
   "snotel": {
-    "Mt Bachelor area (Irish Taylor)": {
-      "snow_depth_in": 3,
-      "snow_depth_in_date": "2026-12-06",
-      "swe_in": 1.2,
-      "swe_in_date": "2026-12-06",
-      "change_12h_in": 0,
-      "change_24h_in": 0
-    },
-    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
-      "snow_depth_in": 0,
-      "snow_depth_in_date": "2026-12-06",
-      "swe_in": 0.3,
-      "swe_in_date": "2026-12-06",
-      "change_12h_in": 0,
-      "change_24h_in": 0
-    },
-    "Santiam / Hoodoo (Hogg Pass)": {
-      "snow_depth_in": 1,
-      "snow_depth_in_date": "2026-12-06",
-      "swe_in": 0.8,
-      "swe_in_date": "2026-12-06",
-      "change_12h_in": 1,
-      "change_24h_in": 1
-    },
-    "Ochocos (Ochoco Meadows)": {
-      "snow_depth_in": 1,
-      "snow_depth_in_date": "2026-12-06",
-      "swe_in": 0.5,
-      "swe_in_date": "2026-12-06",
-      "change_12h_in": 0,
-      "change_24h_in": 0
-    }
+    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7b560ebdeed0>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4335,7 +4304,7 @@
           "weather_icon": "dor-snow",
           "id": 1796670000,
           "day": "Monday",
-          "temperature_high": 36,
+          "temperature_high": 34,
           "temperature_low": 14,
           "precipitation_high": 67,
           "precipitation_low": 67,
@@ -4597,7 +4566,7 @@
         "uuid": "d23b232c-529b-4408-9a10-602ab79c548a",
         "name": "Primary"
       },
-      "report": "<p>Mt. Bachelor has postponed its scheduled December 4 opening day and will announce a new opening day as conditions develop. Resort operations teams were able to resume snowmaking on December 2 and will continue to make snow whenever temperatures permit. Keep an eye on the <a href=\"https://forecast.weather.gov/MapClick.php?lon=-121.67019367218019&amp;lat=43.97341445519288#.YYloWmDMI2x\"><strong>forecast</strong></a>, snow is headed our way!&nbsp;</p><p>Mt. Bachelor's <a href=\"https://www.mtbachelor.com/the-mountain/resort-policies-safety/uphill-travel/\"><strong>uphill policy</strong></a> takes effect when Mt. Bachelor opens for the 26/27 winter season, at which time a free Uphill Pass &amp; armband are required. Until then, the slopes are uncontrolled and unpatrolled. <strong>Stay clear of snowmaking operations in the base area and on Thunderbird. There are high-pressure waterlines and high-voltage power lines between the hydrants and snowmaking guns. </strong>Call 911 in the case of an emergency.&nbsp;</p><p>Stop by the <a href=\"https://www.mtbachelor.com/amenities-groups/mountain-shopping/mt-bachelor-sports-shop/west-village-pro-shop/\"><strong>Mt. Bachelor Sports Pro Shop</strong></a> <strong>on Saturdays and Sundays only from 10am - 4pm</strong> to browse the PNW\u2019s largest selection of premium ski and snowboard gear, great deals, and expert advice. Print your Season Pass at one of our PUBs, and pick up your Seasonal Rentals on the second floor.</p>",
+      "report": "<p>The wait is over! <strong>Mt. Bachelor will open for the season on Saturday, December 12</strong>. Saturday and Sunday of opening weekend are <strong>exclusively for Outplay 365, Unlimited, Ikon, and 5-Day Passholders&nbsp;</strong>due to limited terrain. If you haven\u2019t locked in your pass yet, there\u2019s still time \u2013 the <strong>deadline has been extended to Tuesday, December 15</strong>. Shop passes <a href=\"https://www.mtbachelor.com/tickets-passes/season-passes/\"><strong>here</strong></a>.</p><p><strong>Be Advised:</strong> Mt. Bachelor will go into a <strong>full closure starting tomorrow, Tuesday, Dec. 8</strong>. All base areas, parking lots, and mountain access will be restricted for the remainder of the week. <strong>Uphill travel is not allowed</strong> during this time. Please adhere to these closures to allow our mountain operations teams to do their jobs safely and efficiently. We can\u2019t wait to welcome skiers and riders back to the slopes.&nbsp;</p><p>More information on opening weekend operations will follow this week as conditions unfold. The <a href=\"https://forecast.weather.gov/MapClick.php?lon=-121.67019367218019&amp;lat=43.97341445519288#.YYloWmDMI2x\"><strong>forecast</strong></a> calls for heavy snow starting Thursday. Think snowy thoughts and see you soon!</p>",
       "amount": 0,
       "overnight_amount": 0,
       "base_depth": 9,
@@ -4607,7 +4576,7 @@
         "image": ""
       },
       "created": 1796661841,
-      "updated": 1796661841,
+      "updated": 1796679878,
       "computed": {
         "24_hour": 0,
         "48_hour": 0,
@@ -4642,20 +4611,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "29 &#176F",
-      "Wind": "East @ 31 MPH",
-      "Snow depth": "1.7\"",
-      "Humidity": "90 %",
-      "Barometer": "30.12\" Hg",
-      "Rain Gauge": "0.05\""
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "3.9\"",
-        "Min": "0.4\""
-      },
-      "season_total_in": 17.9
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4695,8 +4654,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 7, 2026, 1:28 pm",
-      "time": 1796678905000,
+      "date": "December 7, 2026, 1:40 pm",
+      "time": 1796679621000,
       "current_weather": "Mostly Sunny",
       "current_temperature": "45",
       "forecast": [
@@ -4864,15 +4823,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Mon, 07 Dec 2026 21:01:14 GMT"
+      "last_modified": "Mon, 07 Dec 2026 21:31:35 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Mon, 07 Dec 2026 21:01:31 GMT"
+      "last_modified": "Mon, 07 Dec 2026 21:31:54 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Mon, 07 Dec 2026 21:00:58 GMT"
+      "last_modified": "Mon, 07 Dec 2026 21:31:18 GMT"
     }
   },
   "gfs_snowfall": {
