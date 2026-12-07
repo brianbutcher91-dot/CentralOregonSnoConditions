@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:01:10.404412+00:00",
+  "generated_at": "2026-12-07T02:15:21.427335+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -4194,7 +4194,7 @@
     ]
   },
   "snotel": {
-    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4458,14 +4458,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-06T17:00:00.000Z"
+            "timestamp": "2026-12-06T18:00:00.000Z"
           },
-          "temperature": "34.95",
+          "temperature": "35.74",
           "wind": {
-            "low": "8.16",
-            "high": "13.65",
+            "low": "8.03",
+            "high": "12.3",
             "current": null,
-            "average": "8.16",
+            "average": "8.03",
             "direction": "SW"
           },
           "humidity": null,
@@ -4550,15 +4550,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-06T17:00:00.000Z"
+            "timestamp": "2026-12-06T18:00:00.000Z"
           },
-          "temperature": "31.48",
+          "temperature": "28.73",
           "wind": {
-            "low": "1.929",
-            "high": "4.698",
+            "low": "4.995",
+            "high": "7.382",
             "current": null,
-            "average": "1.929",
-            "direction": "NE"
+            "average": "4.995",
+            "direction": "N"
           },
           "humidity": null,
           "display_name": "Summit",
@@ -4672,10 +4672,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 6, 2026, 5:34 pm",
-      "time": 1796607261000,
+      "date": "December 6, 2026, 6:13 pm",
+      "time": 1796609600000,
       "current_weather": "Mostly Cloudy",
-      "current_temperature": "29",
+      "current_temperature": "26",
       "forecast": [
         {
           "day": "Sunday",
@@ -4717,11 +4717,6 @@
       "min_temp": "25",
       "hourly": [
         {
-          "time": "5p",
-          "temp": "32",
-          "details": ""
-        },
-        {
           "time": "8p",
           "temp": "27",
           "details": ""
@@ -4738,6 +4733,11 @@
         },
         {
           "time": "2a",
+          "temp": "26",
+          "details": ""
+        },
+        {
+          "time": "4a",
           "temp": "26",
           "details": ""
         }
@@ -4852,7 +4852,7 @@
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Mon, 07 Dec 2026 02:01:17 GMT"
+      "last_modified": "Mon, 07 Dec 2026 02:01:18 GMT"
     }
   },
   "gfs_snowfall": {
