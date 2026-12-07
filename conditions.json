@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:30:22.733524+00:00",
+  "generated_at": "2026-12-07T12:45:20.832669+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -3302,18 +3302,26 @@
         "period": "historical"
       },
       {
+        "time": "2026-12-07T05:00:00+00:00",
+        "temp_f": 19.0,
+        "wind_speed_mph": 5.8,
+        "wind_direction_deg": 270,
+        "precip_in": 0.0,
+        "period": "forecast"
+      },
+      {
         "time": "2026-12-07T06:00:00+00:00",
-        "temp_f": 26.0,
-        "wind_speed_mph": 3.5,
-        "wind_direction_deg": 300,
+        "temp_f": 18.0,
+        "wind_speed_mph": 6.9,
+        "wind_direction_deg": 270,
         "precip_in": 0.0,
         "period": "forecast"
       },
       {
         "time": "2026-12-07T07:00:00+00:00",
-        "temp_f": 26.0,
-        "wind_speed_mph": 5.8,
-        "wind_direction_deg": 300,
+        "temp_f": 18.0,
+        "wind_speed_mph": 8.1,
+        "wind_direction_deg": 280,
         "precip_in": 0.0,
         "period": "forecast"
       },
@@ -4178,7 +4186,7 @@
     ]
   },
   "snotel": {
-    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4285,7 +4293,7 @@
     "weather": {
       "current": {
         "temperature": 25,
-        "weather_icon": "dor-sunny"
+        "weather_icon": "dor-cloudy"
       },
       "forecast": [
         {
@@ -4297,7 +4305,7 @@
           "id": 1796670000,
           "day": "Monday",
           "temperature_high": 36,
-          "temperature_low": 16,
+          "temperature_low": 15,
           "precipitation_high": 70,
           "precipitation_low": 70,
           "wind_speed": 4,
