@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:07:17.777798+00:00",
+  "generated_at": "2026-12-07T03:15:29.601913+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-12-05T19:00:00.000Z",
-        "temp_f": 31.69,
-        "wind_speed_mph": 9.63,
-        "wind_direction_deg": 139.4,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-12-05T20:00:00.000Z",
         "temp_f": 32.35,
         "wind_speed_mph": 9.66,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-06T19:00:00+00:00",
-        "temp_f": 29.0,
-        "wind_speed_mph": 4.6,
-        "wind_direction_deg": 210,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-06T19:00:00.000Z",
+        "temp_f": 37.74,
+        "wind_speed_mph": 4.341,
+        "wind_direction_deg": 234.8,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-06T20:00:00+00:00",
@@ -4194,7 +4186,7 @@
     ]
   },
   "snotel": {
-    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-04+15%3A07&endDate=2026-12-07+15%3A07"
+    "error": "503 Server Error: Service Unavailable for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=526%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
