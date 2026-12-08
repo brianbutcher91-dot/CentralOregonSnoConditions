@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:15:21.869801+00:00",
+  "generated_at": "2026-12-08T00:30:24.908752+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-07T15:00:00-08:00",
+          "startTime": "2026-12-07T16:00:00-08:00",
           "endTime": "2026-12-07T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -324,13 +324,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
-          "windSpeed": "0 to 3 mph",
-          "windDirection": "NW",
+          "windSpeed": "3 mph",
+          "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
           "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 36, with temperatures falling to around 30 in the afternoon. Northwest wind 0 to 3 mph.",
+          "detailedForecast": "Mostly sunny. High near 36, with temperatures falling to around 30 in the afternoon. West wind around 3 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4751
+          "snowLevelFt": 4463
         },
         {
           "number": 2,
@@ -621,7 +621,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-07T15:00:00-08:00",
+          "startTime": "2026-12-07T16:00:00-08:00",
           "endTime": "2026-12-07T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 39,
@@ -631,13 +631,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
-          "windSpeed": "3 mph",
+          "windSpeed": "2 mph",
           "windDirection": "WNW",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny. High near 39, with temperatures falling to around 33 in the afternoon. West northwest wind around 3 mph.",
+          "detailedForecast": "Partly sunny. High near 39, with temperatures falling to around 33 in the afternoon. West northwest wind around 2 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4882
+          "snowLevelFt": 4804
         },
         {
           "number": 2,
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-07T15:00:00-08:00",
+          "startTime": "2026-12-07T16:00:00-08:00",
           "endTime": "2026-12-07T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 41,
@@ -1246,12 +1246,12 @@
             "value": 0
           },
           "windSpeed": "2 mph",
-          "windDirection": "NW",
+          "windDirection": "WNW",
           "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
           "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 41, with temperatures falling to around 35 in the afternoon. Northwest wind around 2 mph.",
+          "detailedForecast": "Mostly sunny. High near 41, with temperatures falling to around 35 in the afternoon. West northwest wind around 2 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 5302
+          "snowLevelFt": 5249
         },
         {
           "number": 2,
@@ -1542,7 +1542,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-07T15:00:00-08:00",
+          "startTime": "2026-12-07T16:00:00-08:00",
           "endTime": "2026-12-07T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 37,
@@ -1554,11 +1554,11 @@
           },
           "windSpeed": "2 mph",
           "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 37, with temperatures falling to around 33 in the afternoon. West wind around 2 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 37, with temperatures falling to around 33 in the afternoon. West wind around 2 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4856
+          "snowLevelFt": 4829
         },
         {
           "number": 2,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-12-06T16:00:00.000Z",
-        "temp_f": 36.83,
-        "wind_speed_mph": 4.796,
-        "wind_direction_deg": 168.9,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-12-06T17:00:00.000Z",
         "temp_f": 36.77,
         "wind_speed_mph": 2.941,
@@ -3298,6 +3290,14 @@
         "temp_f": 35.48,
         "wind_speed_mph": 14.31,
         "wind_direction_deg": 290.6,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-07T16:00:00.000Z",
+        "temp_f": 35.49,
+        "wind_speed_mph": 16.69,
+        "wind_direction_deg": 284.2,
         "precip_in": null,
         "period": "historical"
       },
@@ -4182,6 +4182,10 @@
       {
         "time": "2026-12-07T23:15:30.470851+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-12-08T00:30:25.154043+00:00",
+        "precip_in": 0
       }
     ]
   },
@@ -4191,7 +4195,7 @@
       "snow_depth_in_date": "2026-12-06",
       "swe_in": 1.2,
       "swe_in_date": "2026-12-06",
-      "change_12h_in": 0,
+      "change_12h_in": -1,
       "change_24h_in": -1
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
@@ -4550,15 +4554,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-07T15:00:00.000Z"
+            "timestamp": "2026-12-07T16:00:00.000Z"
           },
-          "temperature": "34.71",
+          "temperature": "34.23",
           "wind": {
-            "low": "10.9",
-            "high": "29.08",
+            "low": "11.18",
+            "high": "26.17",
             "current": null,
-            "average": "10.9",
-            "direction": "WNW"
+            "average": "11.18",
+            "direction": "W"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4695,10 +4699,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 7, 2026, 3:58 pm",
-      "time": 1796687899000,
+      "date": "December 7, 2026, 4:25 pm",
+      "time": 1796689521000,
       "current_weather": "Mostly Cloudy",
-      "current_temperature": "50",
+      "current_temperature": "41",
       "forecast": [
         {
           "day": "Monday",
