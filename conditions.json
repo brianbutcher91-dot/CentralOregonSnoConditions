@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:30:28.703832+00:00",
+  "generated_at": "2026-12-08T19:45:20.261928+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-08T11:00:00-08:00",
+          "startTime": "2026-12-08T10:00:00-08:00",
           "endTime": "2026-12-08T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 39,
@@ -1250,8 +1250,8 @@
           "icon": "https://api.weather.gov/icons/land/day/rain,40/snow,50?size=medium",
           "shortForecast": "Chance Light Rain",
           "detailedForecast": "A chance of rain before noon, then a chance of rain and snow. Mostly cloudy. High near 39, with temperatures falling to around 37 in the afternoon. West wind around 9 mph, with gusts as high as 23 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
-          "precipitationAmountIn": 0.06,
-          "snowLevelFt": 6639
+          "precipitationAmountIn": 0.07,
+          "snowLevelFt": 6587
         },
         {
           "number": 2,
@@ -1849,7 +1849,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-08T11:00:00-08:00",
+          "startTime": "2026-12-08T10:00:00-08:00",
           "endTime": "2026-12-08T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 41,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-08T11:00:00-08:00",
+          "startTime": "2026-12-08T10:00:00-08:00",
           "endTime": "2026-12-08T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 50,
@@ -3302,11 +3302,19 @@
         "period": "historical"
       },
       {
+        "time": "2026-12-08T12:00:00+00:00",
+        "temp_f": 28.0,
+        "wind_speed_mph": 16.1,
+        "wind_direction_deg": 280,
+        "precip_in": 0.01,
+        "period": "forecast"
+      },
+      {
         "time": "2026-12-08T13:00:00+00:00",
         "temp_f": 28.0,
         "wind_speed_mph": 16.1,
         "wind_direction_deg": 280,
-        "precip_in": 0.0,
+        "precip_in": 0.01,
         "period": "forecast"
       },
       {
@@ -3314,7 +3322,7 @@
         "temp_f": 28.0,
         "wind_speed_mph": 16.1,
         "wind_direction_deg": 280,
-        "precip_in": 0.0,
+        "precip_in": 0.01,
         "period": "forecast"
       },
       {
@@ -3322,7 +3330,7 @@
         "temp_f": 28.0,
         "wind_speed_mph": 17.3,
         "wind_direction_deg": 260,
-        "precip_in": 0.0,
+        "precip_in": 0.01,
         "period": "forecast"
       },
       {
@@ -3330,7 +3338,7 @@
         "temp_f": 28.0,
         "wind_speed_mph": 19.6,
         "wind_direction_deg": 260,
-        "precip_in": 0.0,
+        "precip_in": 0.01,
         "period": "forecast"
       },
       {
@@ -3338,7 +3346,7 @@
         "temp_f": 30.0,
         "wind_speed_mph": 19.6,
         "wind_direction_deg": 260,
-        "precip_in": 0.0,
+        "precip_in": 0.01,
         "period": "forecast"
       },
       {
@@ -4335,10 +4343,10 @@
           "weather_icon": "dor-snow",
           "id": 1796756400,
           "day": "Tuesday",
-          "temperature_high": 36,
+          "temperature_high": 34,
           "temperature_low": 22,
-          "precipitation_high": 89,
-          "precipitation_low": 89,
+          "precipitation_high": 90,
+          "precipitation_low": 90,
           "wind_speed": 16,
           "wind_direction": "W"
         },
@@ -4695,14 +4703,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 8, 2026, 11:16 am",
-      "time": 1796757381000,
-      "current_weather": "Chance Rain then Chance Rain/Snow",
+      "date": "December 8, 2026, 11:40 am",
+      "time": 1796758821000,
+      "current_weather": "Chance Rain/Snow",
       "current_temperature": "39",
       "forecast": [
         {
           "day": "Tuesday",
-          "day_forecast": "A chance of rain before noon, then a chance of rain and snow between noon and 1pm, then a chance of rain after 1pm.  Snow level 6600 feet rising to 7600 feet. Partly sunny, with a high near 39. West northwest wind 7 to 9 mph, with gusts as high as 22 mph.  Chance of precipitation is 50%. Little or no snow accumulation expected. ",
+          "day_forecast": "A chance of rain before noon, then a chance of rain and snow between noon and 1pm, then a chance of rain after 1pm.  Snow level 6600 feet rising to 7600 feet. Partly sunny, with a high near 39. West northwest wind around 9 mph, with gusts as high as 22 mph.  Chance of precipitation is 50%. Little or no snow accumulation expected. ",
           "night_forecast": "A 10 percent chance of rain before 8pm.  Snow level 6800 feet lowering to 6000 feet after midnight . Mostly cloudy, with a low around 35. West wind 3 to 8 mph. Winds could gust as high as 20 mph. "
         },
         {
@@ -4840,7 +4848,12 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {}
+    "webcams": {
+      "Base Area": {
+        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+      }
+    }
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4851,20 +4864,23 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": null
+    "Willamette Pass (Base Area)": {
+      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+    }
   },
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Tue, 08 Dec 2026 19:01:32 GMT"
+      "last_modified": "Tue, 08 Dec 2026 19:31:58 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Tue, 08 Dec 2026 19:01:54 GMT"
+      "last_modified": "Tue, 08 Dec 2026 19:32:29 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Tue, 08 Dec 2026 19:01:17 GMT"
+      "last_modified": "Tue, 08 Dec 2026 19:31:30 GMT"
     }
   },
   "gfs_snowfall": {
