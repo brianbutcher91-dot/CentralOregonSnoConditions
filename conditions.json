@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:30:24.733569+00:00",
+  "generated_at": "2026-12-08T12:47:38.857683+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,10 +7,10 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-08T04:00:00-08:00",
+          "startTime": "2026-12-08T02:00:00-08:00",
           "endTime": "2026-12-08T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 23,
+          "temperature": 24,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
@@ -21,9 +21,9 @@
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 23, with temperatures rising to around 28 overnight. West wind around 16 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 24, with temperatures rising to around 28 overnight. West wind around 16 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 5356
+          "snowLevelFt": 4779
         },
         {
           "number": 2,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 31.0,
-        "wind_direction_deg": 90,
+        "wind_speed_mph": 8,
+        "wind_direction_deg": 260,
         "snow_level_ft": 5039,
         "temp_f": 33
       },
@@ -3087,8 +3087,8 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 33,
-      "wind_speed_mph": 31.0,
-      "wind_direction_deg": 90,
+      "wind_speed_mph": 8,
+      "wind_direction_deg": 260,
       "snow_level_ft": 5039,
       "precip_chance_today": 16,
       "snowfall_12h_in": null,
@@ -3300,14 +3300,6 @@
         "wind_direction_deg": 231.0,
         "precip_in": null,
         "period": "historical"
-      },
-      {
-        "time": "2026-12-08T05:00:00+00:00",
-        "temp_f": 25.0,
-        "wind_speed_mph": 11.5,
-        "wind_direction_deg": 280,
-        "precip_in": 0.0,
-        "period": "forecast"
       },
       {
         "time": "2026-12-08T06:00:00+00:00",
@@ -3936,10 +3928,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-05T12:45:24.792936+00:00",
-        "precip_in": 1
-      },
-      {
         "time": "2026-12-05T14:01:15.317904+00:00",
         "precip_in": 1
       },
@@ -4344,7 +4332,7 @@
           "id": 1796756400,
           "day": "Tuesday",
           "temperature_high": 37,
-          "temperature_low": 24,
+          "temperature_low": 22,
           "precipitation_high": 99,
           "precipitation_low": 99,
           "wind_speed": 16,
@@ -4650,61 +4638,13 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "29 &#176F",
-      "Wind": "East @ 31 MPH",
-      "Snow depth": "1.7\"",
-      "Humidity": "90 %",
-      "Barometer": "30.12\" Hg",
-      "Rain Gauge": "0.05\""
-    },
-    "snow_totals": {
-      "trend": {
-        "Max": "3.9\"",
-        "Min": "0.4\""
-      },
-      "season_total_in": 17.9
-    },
-    "webcams": {
-      "Base Area": {
-        "src": "https://santiampsp.org/wx/weather16.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Top of Manzanita": {
-        "src": "https://santiampsp.org/wx/weather3.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Top of Ed": {
-        "src": "https://santiampsp.org/wx/weather2.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Top of Easy Rider": {
-        "src": "https://santiampsp.org/wx/weather4.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Hoodoo Parking Lot": {
-        "src": "https://santiampsp.org/wx/weather12.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Hoodoo Summit": {
-        "src": "https://santiampsp.org/wx/weather1.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Hayrick Butte & \"Gripper\" run from top of Ed chair": {
-        "src": "https://santiampsp.org/wx/weather2b.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      },
-      "Hoodoo Parking Lot View #2": {
-        "src": "https://santiampsp.org/wx/weather10.jpg",
-        "link": "https://hoodoo.com/the-mountain/webcams/"
-      }
-    }
+    "error": "HTTPSConnectionPool(host='santiampsp.org', port=443): Max retries exceeded with url: /wx/weather.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='santiampsp.org', port=443) at 0x7fe9ba295b50>, 'Connection to santiampsp.org timed out. (connect timeout=None)'))"
   },
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 8, 2026, 4:28 am",
-      "time": 1796732904000,
+      "date": "December 8, 2026, 4:40 am",
+      "time": 1796733618000,
       "current_weather": "Chance Rain/Snow",
       "current_temperature": "33",
       "forecast": [
@@ -4860,10 +4800,7 @@
       "src": "https://api.mtbachelor.com/api/v1/cams/mtn/14",
       "link": "https://www.mtbachelor.com/the-mountain/webcams/live-cam-14/"
     },
-    "Hoodoo (Base Area)": {
-      "src": "https://santiampsp.org/wx/weather16.jpg",
-      "link": "https://hoodoo.com/the-mountain/webcams/"
-    },
+    "Hoodoo (Base Area)": null,
     "Willamette Pass (Base Area)": {
       "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
       "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
@@ -4872,15 +4809,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Tue, 08 Dec 2026 12:01:03 GMT"
+      "last_modified": "Tue, 08 Dec 2026 12:31:39 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Tue, 08 Dec 2026 12:01:25 GMT"
+      "last_modified": "Tue, 08 Dec 2026 12:31:42 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Tue, 08 Dec 2026 12:00:45 GMT"
+      "last_modified": "Tue, 08 Dec 2026 12:31:21 GMT"
     }
   },
   "gfs_snowfall": {
