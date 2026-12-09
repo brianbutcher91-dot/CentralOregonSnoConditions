@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:15:23.705693+00:00",
+  "generated_at": "2026-12-09T06:30:25.740581+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-08T22:00:00-08:00",
+          "startTime": "2026-12-08T20:00:00-08:00",
           "endTime": "2026-12-09T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 38,
@@ -2166,13 +2166,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 12
           },
-          "windSpeed": "8 mph",
-          "windDirection": "S",
+          "windSpeed": "7 to 10 mph",
+          "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy, with a low around 38. South wind around 8 mph, with gusts as high as 20 mph.",
+          "detailedForecast": "Mostly cloudy, with a low around 38. Southwest wind 7 to 10 mph, with gusts as high as 23 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 6483
+          "snowLevelFt": 6850
         },
         {
           "number": 2,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-12-07T22:00:00.000Z",
-        "temp_f": 31.46,
-        "wind_speed_mph": 21.65,
-        "wind_direction_deg": 226.9,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-12-07T23:00:00.000Z",
         "temp_f": 30.78,
         "wind_speed_mph": 25.69,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-08T22:00:00+00:00",
-        "temp_f": 31.0,
-        "wind_speed_mph": 24.2,
-        "wind_direction_deg": 270,
-        "precip_in": 0.02,
-        "period": "forecast"
+        "time": "2026-12-08T22:00:00.000Z",
+        "temp_f": 29.26,
+        "wind_speed_mph": 11.98,
+        "wind_direction_deg": 239.7,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-08T23:00:00+00:00",
@@ -4477,10 +4469,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "9.2",
-            "timestamp": "2026-12-08T21:00:00.000Z"
+            "depth": "9.15",
+            "timestamp": "2026-12-08T22:00:00.000Z"
           },
-          "temperature": "33.96",
+          "temperature": "33.57",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4547,14 +4539,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-08T21:00:00.000Z"
+            "timestamp": "2026-12-08T22:00:00.000Z"
           },
-          "temperature": "29.51",
+          "temperature": "29.26",
           "wind": {
-            "low": "11.82",
-            "high": "32.66",
+            "low": "11.98",
+            "high": "33.33",
             "current": null,
-            "average": "11.82",
+            "average": "11.98",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4570,14 +4562,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-08T21:00:00.000Z"
+            "timestamp": "2026-12-08T22:00:00.000Z"
           },
-          "temperature": "28.77",
+          "temperature": "28.43",
           "wind": {
-            "low": "21.07",
-            "high": "41.16",
+            "low": "22.08",
+            "high": "43.4",
             "current": null,
-            "average": "21.07",
+            "average": "22.08",
             "direction": "SW"
           },
           "humidity": null,
@@ -4715,14 +4707,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 8, 2026, 10:10 pm",
-      "time": 1796796620000,
+      "date": "December 8, 2026, 10:19 pm",
+      "time": 1796797158000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "38",
       "forecast": [
         {
           "day": "Tuesday",
-          "night_forecast": "Mostly cloudy, with a low around 35. West southwest wind 3 to 7 mph. "
+          "night_forecast": "Mostly cloudy, with a low around 35. West southwest wind 3 to 6 mph. "
         },
         {
           "day": "Wednesday",
@@ -4863,12 +4855,7 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {
-      "Base Area": {
-        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
-        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
-      }
-    }
+    "webcams": {}
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4879,10 +4866,7 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": {
-      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
-      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
-    }
+    "Willamette Pass (Base Area)": null
   },
   "satellite": {
     "Pacific Northwest": {
