@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:30:22.663956+00:00",
+  "generated_at": "2026-12-09T22:45:20.991002+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-09T13:00:00-08:00",
+          "startTime": "2026-12-09T14:00:00-08:00",
           "endTime": "2026-12-09T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 52,
@@ -2166,11 +2166,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 7
           },
-          "windSpeed": "8 to 12 mph",
+          "windSpeed": "10 mph",
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. High near 52, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 12 mph, with gusts as high as 23 mph.",
+          "detailedForecast": "Mostly cloudy. High near 52, with temperatures falling to around 50 in the afternoon. Southwest wind around 10 mph, with gusts as high as 22 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 7874
         },
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-06T22:30:24.242112+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-12-06T23:30:36.834576+00:00",
         "precip_in": 0
       },
@@ -4198,7 +4194,38 @@
     ]
   },
   "snotel": {
-    "error": "500 Server Error: Internal Server Error for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=671%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 2,
+      "snow_depth_in_date": "2026-12-08",
+      "swe_in": 1.2,
+      "swe_in_date": "2026-12-08",
+      "change_12h_in": 0,
+      "change_24h_in": -1
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-08",
+      "swe_in": 0.4,
+      "swe_in_date": "2026-12-08",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-08",
+      "swe_in": 0.8,
+      "swe_in_date": "2026-12-08",
+      "change_12h_in": 0,
+      "change_24h_in": -1
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 1,
+      "snow_depth_in_date": "2026-12-08",
+      "swe_in": 0.6,
+      "swe_in_date": "2026-12-08",
+      "change_12h_in": -1,
+      "change_24h_in": -1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4325,16 +4352,16 @@
         },
         {
           "date": "2026-12-10",
-          "description_long": "heavy snow",
-          "description_short": "heavy snow",
+          "description_long": "rain and snow",
+          "description_short": "rain and snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1796929200,
           "day": "Thursday",
           "temperature_high": 36,
           "temperature_low": 19,
-          "precipitation_high": 91,
-          "precipitation_low": 91,
+          "precipitation_high": 86,
+          "precipitation_low": 86,
           "wind_speed": 20,
           "wind_direction": "SW"
         },
@@ -4355,14 +4382,14 @@
         },
         {
           "date": "2026-12-12",
-          "description_long": "scattered clouds",
-          "description_short": "scattered clouds",
+          "description_long": "few clouds",
+          "description_short": "few clouds",
           "details": "Clouds",
-          "weather_icon": "dor-cloudy",
+          "weather_icon": "dor-mostlysunny",
           "id": 1797105600,
           "day": "Saturday",
-          "temperature_high": 26,
-          "temperature_low": 10,
+          "temperature_high": 25,
+          "temperature_low": 11,
           "precipitation_high": 87,
           "precipitation_low": 87,
           "wind_speed": 4,
@@ -4376,27 +4403,27 @@
           "weather_icon": "dor-snow",
           "id": 1797192000,
           "day": "Sunday",
-          "temperature_high": 26,
-          "temperature_low": 21,
-          "precipitation_high": 99,
-          "precipitation_low": 99,
-          "wind_speed": 16,
+          "temperature_high": 29,
+          "temperature_low": 16,
+          "precipitation_high": 97,
+          "precipitation_low": 97,
+          "wind_speed": 9,
           "wind_direction": "W"
         },
         {
           "date": "2026-12-14",
-          "description_long": "light snow",
-          "description_short": "light snow",
+          "description_long": "snow",
+          "description_short": "snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1797278400,
           "day": "Monday",
-          "temperature_high": 32,
-          "temperature_low": 18,
+          "temperature_high": 31,
+          "temperature_low": 27,
           "precipitation_high": 99,
           "precipitation_low": 99,
-          "wind_speed": 6,
-          "wind_direction": "WNW"
+          "wind_speed": 12,
+          "wind_direction": "W"
         },
         {
           "date": "2026-12-15",
@@ -4406,12 +4433,12 @@
           "weather_icon": "dor-snow",
           "id": 1797364800,
           "day": "Tuesday",
-          "temperature_high": 26,
+          "temperature_high": 22,
           "temperature_low": 12,
-          "precipitation_high": 89,
-          "precipitation_low": 89,
-          "wind_speed": 8,
-          "wind_direction": "WNW"
+          "precipitation_high": 86,
+          "precipitation_low": 86,
+          "wind_speed": 10,
+          "wind_direction": "W"
         },
         {
           "date": "2026-12-16",
@@ -4421,12 +4448,12 @@
           "weather_icon": "dor-snow",
           "id": 1797451200,
           "day": "Wednesday",
-          "temperature_high": 30,
-          "temperature_low": 7,
-          "precipitation_high": 77,
-          "precipitation_low": 77,
-          "wind_speed": 4,
-          "wind_direction": "S"
+          "temperature_high": 31,
+          "temperature_low": 15,
+          "precipitation_high": 89,
+          "precipitation_low": 89,
+          "wind_speed": 6,
+          "wind_direction": "SW"
         }
       ],
       "sensors": {
@@ -4845,15 +4872,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Wed, 09 Dec 2026 22:01:17 GMT"
+      "last_modified": "Wed, 09 Dec 2026 22:31:43 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Wed, 09 Dec 2026 22:02:03 GMT"
+      "last_modified": "Wed, 09 Dec 2026 22:32:21 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Wed, 09 Dec 2026 22:01:33 GMT"
+      "last_modified": "Wed, 09 Dec 2026 22:31:22 GMT"
     }
   },
   "gfs_snowfall": {
