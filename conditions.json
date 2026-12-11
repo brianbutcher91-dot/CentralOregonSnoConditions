@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:15:27.477901+00:00",
+  "generated_at": "2026-12-11T14:30:21.153547+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15,
-        "wind_direction_deg": 270,
+        "wind_speed_mph": 25.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 1995,
         "temp_f": 25
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 25,
-      "wind_speed_mph": 15,
-      "wind_direction_deg": 270,
+      "wind_speed_mph": 25.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 1995,
       "precip_chance_today": 93,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 4.7,
+      "snowfall_24h_in": 4.9,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4194,7 +4194,38 @@
     ]
   },
   "snotel": {
-    "error": "503 Server Error: Service Unavailable for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 13,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 2.5,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 13,
+      "change_24h_in": 18
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 7,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 1.0,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 7,
+      "change_24h_in": 9
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 8,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 1.6,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 10,
+      "change_24h_in": 14
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 1,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 0.4,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 1,
+      "change_24h_in": 1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4619,10 +4650,25 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "27 &#176F",
+      "Wind": "WSW @ 25 MPH",
+      "Snow depth": "5.2\"",
+      "Humidity": "100 %",
+      "Barometer": "29.76\" Hg",
+      "Rain Gauge": "0.48\""
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "5.4\"",
+        "Min": "-2.0\"",
+        "1 Hr": "0.9\"",
+        "3 Hr": "5.8\"",
+        "6 Hr": "4.6\"",
+        "12 Hr": "4.7\"",
+        "24 Hr": "4.9\""
+      },
+      "season_total_in": 19.8
     },
     "webcams": {
       "Base Area": {
@@ -4662,8 +4708,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 11, 2026, 6:04 am",
-      "time": 1796997876000,
+      "date": "December 11, 2026, 6:16 am",
+      "time": 1796998582000,
       "current_weather": "Snow Likely",
       "current_temperature": "26",
       "forecast": [
@@ -4703,11 +4749,6 @@
       "min_temp": "23",
       "hourly": [
         {
-          "time": "5a",
-          "temp": "24",
-          "details": "snow likely"
-        },
-        {
           "time": "8a",
           "temp": "24",
           "details": "snow "
@@ -4726,12 +4767,17 @@
           "time": "2p",
           "temp": "24",
           "details": "snow likely"
+        },
+        {
+          "time": "4p",
+          "temp": "24",
+          "details": "chance of snow"
         }
       ],
       "attribution": "",
-      "trails_updated": "December 10, 2026 6:04 am",
+      "trails_updated": "December 11, 2026 6:10 am",
       "lifts_trails_page_updated": "November 10, 2026 8:51 am",
-      "conditions_table_updated": "December 10, 2026 6:04 am",
+      "conditions_table_updated": "December 11, 2026 6:10 am",
       "conditions_table": {
         "headline": "Snow Totals",
         "conditions_table_live": true,
@@ -4753,7 +4799,7 @@
             "header_label": "48 Hr"
           },
           {
-            "value": "0.3\u201d",
+            "value": "0\u201d",
             "field_type": "1 Week",
             "label": "7 Day",
             "use_in_main_header": false,
@@ -4793,14 +4839,14 @@
             "header_label": "Trails Open"
           }
         ],
-        "conditions_table_updated_at": "December 10, 2026 6:04 am"
+        "conditions_table_updated_at": "December 11, 2026 6:10 am"
       },
-      "todays_report_updated": "December 10, 2026 6:04 am"
+      "todays_report_updated": "December 11, 2026 6:10 am"
     },
     "snow_totals": {
       "24 Hr": "0\u201d",
       "48 Hr": "0\u201d",
-      "7 Day": "0.3\u201d",
+      "7 Day": "0\u201d",
       "Base Depth": "0\u201d",
       "Season Total": "12.1\u201d",
       "Lifts Open": "0/6",
