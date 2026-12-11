@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:30:25.258379+00:00",
+  "generated_at": "2026-12-11T02:45:25.011125+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-08T02:30:35.611369+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-12-08T03:45:20.601735+00:00",
         "precip_in": 0
       },
@@ -4190,11 +4186,46 @@
       {
         "time": "2026-12-11T01:45:22.663058+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-12-11T02:45:25.446906+00:00",
+        "precip_in": 0
       }
     ]
   },
   "snotel": {
-    "error": "503 Server Error: Service Unavailable for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 2,
+      "snow_depth_in_date": "2026-12-09",
+      "swe_in": 1.1,
+      "swe_in_date": "2026-12-09",
+      "change_12h_in": 5,
+      "change_24h_in": 6
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-09",
+      "swe_in": 0.4,
+      "swe_in_date": "2026-12-09",
+      "change_12h_in": 2,
+      "change_24h_in": 2
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-09",
+      "swe_in": 0.6,
+      "swe_in_date": "2026-12-09",
+      "change_12h_in": 4,
+      "change_24h_in": 4
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-09",
+      "swe_in": 0.3,
+      "swe_in_date": "2026-12-09",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4677,15 +4708,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 10, 2026, 6:04 pm",
-      "time": 1796954670000,
+      "date": "December 10, 2026, 6:43 pm",
+      "time": 1796957002000,
       "current_weather": "Snow",
       "current_temperature": "32",
       "forecast": [
         {
           "day": "Thursday",
-          "day_forecast": "Snow.  Steady temperature around 29. West wind around 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 90%. Total daytime snow accumulation of 2 to 4 inches possible. ",
-          "night_forecast": "Snow.  Low around 23. West wind 15 to 17 mph, with gusts as high as 26 mph.  Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible. "
+          "night_forecast": "Snow.  Low around 23. West wind 13 to 17 mph, with gusts as high as 26 mph.  Chance of precipitation is 100%. Total nighttime snow accumulation of 5 to 9 inches possible. "
         },
         {
           "day": "Friday",
@@ -4695,12 +4725,12 @@
         {
           "day": "Saturday",
           "day_forecast": "Mostly sunny, with a high near 28. West northwest wind 3 to 6 mph. ",
-          "night_forecast": "Patchy fog before 10pm.  Otherwise, mostly cloudy, with a low around 17."
+          "night_forecast": "Patchy fog before 10pm.  Otherwise, mostly cloudy, with a low around 17. Light southwest wind. "
         },
         {
           "day": "Sunday",
           "day_forecast": "Snow likely before 4pm, then snow likely, possibly mixed with rain.  Mostly cloudy, with a high near 35. Chance of precipitation is 60%. New snow accumulation of less than a half inch possible. ",
-          "night_forecast": "A chance of rain and snow.  Snow level 5800 feet. Mostly cloudy, with a low around 30."
+          "night_forecast": "A chance of rain and snow.  Snow level 5800 feet. Mostly cloudy, with a low around 30. Chance of precipitation is 50%. New snow accumulation of less than a half inch possible. "
         },
         {
           "day": "Monday",
@@ -4709,13 +4739,17 @@
         },
         {
           "day": "Tuesday",
-          "day_forecast": "A slight chance of snow.  Partly sunny, with a high near 37.",
+          "day_forecast": "A slight chance of snow before 10am.  Partly sunny, with a high near 37.",
           "night_forecast": "Mostly cloudy, with a low around 25."
+        },
+        {
+          "day": "Wednesday",
+          "day_forecast": "A chance of snow.  Mostly cloudy, with a high near 38."
         }
       ],
       "wind": "NA",
       "icon": "0499-snow.svg",
-      "max_temp": "29",
+      "max_temp": "25",
       "min_temp": "23",
       "hourly": [
         {
@@ -4846,15 +4880,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Fri, 11 Dec 2026 02:01:31 GMT"
+      "last_modified": "Fri, 11 Dec 2026 02:31:32 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Fri, 11 Dec 2026 02:01:47 GMT"
+      "last_modified": "Fri, 11 Dec 2026 02:32:01 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Fri, 11 Dec 2026 02:01:28 GMT"
+      "last_modified": "Fri, 11 Dec 2026 02:31:27 GMT"
     }
   },
   "gfs_snowfall": {
