@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:00:24.163371+00:00",
+  "generated_at": "2026-12-11T09:15:22.819868+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -3944,10 +3944,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-08T09:15:19.850980+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-12-08T10:15:21.808535+00:00",
         "precip_in": 0
       },
@@ -4202,7 +4198,38 @@
     ]
   },
   "snotel": {
-    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 13,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 2.5,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 11,
+      "change_24h_in": 11
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 7,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 1.0,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 7,
+      "change_24h_in": 7
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 8,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 1.6,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 8,
+      "change_24h_in": 8
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 1,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 0.4,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 1,
+      "change_24h_in": 1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4466,15 +4493,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T00:00:00.000Z"
+            "timestamp": "2026-12-11T01:00:00.000Z"
           },
-          "temperature": "17.62",
+          "temperature": "16.79",
           "wind": {
-            "low": "7.276",
-            "high": "32.88",
+            "low": "7.908",
+            "high": "35.12",
             "current": null,
-            "average": "7.276",
-            "direction": "WSW"
+            "average": "7.908",
+            "direction": "W"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4558,15 +4585,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T00:00:00.000Z"
+            "timestamp": "2026-12-11T01:00:00.000Z"
           },
-          "temperature": "12.5",
+          "temperature": "11.99",
           "wind": {
-            "low": "10.1",
-            "high": "19.01",
+            "low": "14.24",
+            "high": "27.74",
             "current": null,
-            "average": "10.1",
-            "direction": "W"
+            "average": "14.24",
+            "direction": "WSW"
           },
           "humidity": null,
           "display_name": "Summit",
@@ -4685,8 +4712,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 11, 2026, 12:34 am",
-      "time": 1796978063000,
+      "date": "December 11, 2026, 1:13 am",
+      "time": 1796980401000,
       "current_weather": "Snow",
       "current_temperature": "26",
       "forecast": [
@@ -4726,11 +4753,6 @@
       "min_temp": "23",
       "hourly": [
         {
-          "time": "12a",
-          "temp": "25",
-          "details": "snow likely"
-        },
-        {
           "time": "2a",
           "temp": "25",
           "details": "snow "
@@ -4749,6 +4771,11 @@
           "time": "8a",
           "temp": "24",
           "details": "snow "
+        },
+        {
+          "time": "10a",
+          "temp": "24",
+          "details": "snow likely"
         }
       ],
       "attribution": "",
