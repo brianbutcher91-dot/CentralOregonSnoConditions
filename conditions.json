@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:01:08.785523+00:00",
+  "generated_at": "2026-12-11T15:15:19.203791+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -4186,11 +4186,15 @@
       {
         "time": "2026-12-11T14:01:12.832894+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-12-11T15:15:19.632648+00:00",
+        "precip_in": 12
       }
     ]
   },
   "snotel": {
-    "error": "503 Server Error: Service Unavailable for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-09+03%3A02&endDate=2026-12-12+03%3A02"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4310,8 +4314,8 @@
           "day": "Friday",
           "temperature_high": 26,
           "temperature_low": 19,
-          "precipitation_high": 98,
-          "precipitation_low": 98,
+          "precipitation_high": 96,
+          "precipitation_low": 96,
           "wind_speed": 14,
           "wind_direction": "WSW"
         },
@@ -4454,15 +4458,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T06:00:00.000Z"
+            "timestamp": "2026-12-11T07:00:00.000Z"
           },
-          "temperature": "16.59",
+          "temperature": "16.24",
           "wind": {
-            "low": "7.937",
-            "high": "21.92",
+            "low": "8.45",
+            "high": "25.95",
             "current": null,
-            "average": "7.937",
-            "direction": "WNW"
+            "average": "8.45",
+            "direction": "NW"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4546,14 +4550,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T06:00:00.000Z"
+            "timestamp": "2026-12-11T07:00:00.000Z"
           },
-          "temperature": "11.23",
+          "temperature": "11.2",
           "wind": {
-            "low": "18.04",
-            "high": "27.29",
+            "low": "18.36",
+            "high": "28.86",
             "current": null,
-            "average": "18.04",
+            "average": "18.36",
             "direction": "N"
           },
           "humidity": null,
@@ -4673,8 +4677,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 11, 2026, 6:49 am",
-      "time": 1797000568000,
+      "date": "December 11, 2026, 7:10 am",
+      "time": 1797001831000,
       "current_weather": "Snow",
       "current_temperature": "25",
       "forecast": [
