@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:15:41.532683+00:00",
+  "generated_at": "2026-12-12T03:30:22.121678+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -4190,7 +4190,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by NameResolutionError(\"HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443): Failed to resolve 'wcc.sc.egov.usda.gov' ([Errno -2] Name or service not known)\"))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 13,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 2.5,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 1,
+      "change_24h_in": 14
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 7,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 1.0,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 0,
+      "change_24h_in": 4
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 8,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 1.6,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 0,
+      "change_24h_in": 11
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 1,
+      "snow_depth_in_date": "2026-12-10",
+      "swe_in": 0.4,
+      "swe_in_date": "2026-12-10",
+      "change_12h_in": 0,
+      "change_24h_in": 1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4309,7 +4340,7 @@
           "id": 1797019200,
           "day": "Friday",
           "temperature_high": 25,
-          "temperature_low": 16,
+          "temperature_low": 17,
           "precipitation_high": 75,
           "precipitation_low": 75,
           "wind_speed": 14,
@@ -4430,10 +4461,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "22.94",
-            "timestamp": "2026-12-11T18:00:00.000Z"
+            "depth": "22.74",
+            "timestamp": "2026-12-11T19:00:00.000Z"
           },
-          "temperature": "20.25",
+          "temperature": "19.77",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4500,14 +4531,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T18:00:00.000Z"
+            "timestamp": "2026-12-11T19:00:00.000Z"
           },
-          "temperature": "14.95",
+          "temperature": "14.6",
           "wind": {
-            "low": "10.58",
-            "high": "28.86",
+            "low": "17.49",
+            "high": "31.09",
             "current": null,
-            "average": "10.58",
+            "average": "17.49",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4523,15 +4554,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T18:00:00.000Z"
+            "timestamp": "2026-12-11T19:00:00.000Z"
           },
-          "temperature": "14.15",
+          "temperature": "13.88",
           "wind": {
-            "low": "6.295",
-            "high": "13.2",
+            "low": "9.31",
+            "high": "18.34",
             "current": null,
-            "average": "6.295",
-            "direction": "SE"
+            "average": "9.31",
+            "direction": "E"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4673,8 +4704,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 11, 2026, 6:55 pm",
-      "time": 1797044124000,
+      "date": "December 11, 2026, 7:10 pm",
+      "time": 1797045021000,
       "current_weather": "Chance Snow Showers then Mostly Cloudy",
       "current_temperature": "23",
       "forecast": [
@@ -4889,21 +4920,61 @@
   },
   "avalanche": {
     "Central Cascades": {
-      "id": 186974,
-      "published_time": "2026-12-11T03:00:00+00:00",
-      "expires_time": "2026-12-12T03:00:00+00:00",
-      "created_at": "2026-12-11T00:36:24+00:00",
-      "updated_at": "2026-12-11T01:49:14+00:00",
-      "author": "Aaron Hartz",
+      "id": 187048,
+      "published_time": "2026-12-12T03:24:00+00:00",
+      "expires_time": "2026-12-13T03:20:00+00:00",
+      "created_at": "2026-12-12T01:03:04+00:00",
+      "updated_at": "2026-12-12T03:24:42+00:00",
+      "author": "Elliott Reed",
       "product_type": "forecast",
-      "bottom_line": "<p>We are experiencing one of our largest winter type storms of the season, and as a result&nbsp;the avalanche danger in the central Oregon mountains will increase. You can trigger an avalanche large enough to bury a person, especially at the mid and upper elevations where wind drifted snow can create an unstable snowpack. Triggering avalanches in the fresh storm snow is also possible anywhere the wind has not scoured it away. Avoiding slopes that have accumulated wind drifted snow, steep slopes, and steep rollovers will help to minimize your exposure to avalanches.&nbsp;&nbsp;</p>",
-      "hazard_discussion": "<p>Our snowpack is very thin and we still have a lot of rocks, trees, creeks, and other features that are not covered up yet. Triggering an avalanche and getting pushed into terrain traps can lead to a worse outcome. Monitor the terrain around you and below you and factor it into your decision making.&nbsp;</p>",
+      "bottom_line": "<p>For Saturday, large avalanches in wind-drifted snow will be the main problem. Use careful snowpack evaluation, especially on slopes where the wind has deposited new snow. You can avoid this avalanche problem by assessing for slab formation and depth. Look for clues such as recent avalanches and cracking. If in doubt, seek lower angle or wind-scoured terrain.</p>",
+      "hazard_discussion": "<p>For Saturday, with the clearing weather, it will be tempting to head to the alpine to ride larger slopes. Use caution and consider easing into the terrain as we have limited observations in the alpine.</p>\n<p>The new snow is a welcome sight and has really improved the riding conditions in the past 24 hours. Keep in mind we still have exposed hazards such as rocks and logs, especially below treeline.&nbsp;&nbsp;</p>\n<p>While touring on Friday, I found 12-17&rdquo; of new unconsolidated snow. This snow was sitting above a stout rain crust. You can use the rain crust as a gauge to assess the new snow depth with your pole as you travel.</p>",
       "weather_discussion": null,
       "announcement": null,
       "status": "published",
-      "media": [],
+      "media": [
+        {
+          "id": 1,
+          "url": {
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4368_6b1caaf268906_6b1cabe01f07f-large.jpeg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4368_6b1caaf268906_6b1cabe01f07f-medium.jpeg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4368_6b1caaf268906_6b1cabe01f07f.jpeg",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4368_6b1caaf268906_6b1cabe01f07f-thumbnail.jpeg"
+          },
+          "type": "image",
+          "title": "Snow Profile",
+          "caption": "<p>(12/11/2026)</p>\n<p>I found up to 17\" of unconsolidated cold storm snow sitting on a stout rain crust. SE aspect 7,400ft</p>\n<p>Photo: Elliott Reed</p>",
+          "favorite": false
+        },
+        {
+          "id": 2,
+          "url": {
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4369_6b1caaf25f62b-large.jpeg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4369_6b1caaf25f62b-medium.jpeg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4369_6b1caaf25f62b.jpeg",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4369_6b1caaf25f62b-thumbnail.jpeg"
+          },
+          "type": "image",
+          "title": "Rain Crust",
+          "caption": "<p>(12/11/2026)</p>\n<p>A stout rain crust from a few days ago. I found this to be 2-3cm thick below the new snow. You can use this as a guideline when measuring how deep the new snow is.&nbsp;</p>\n<p>Photo: Elliott Reed</p>",
+          "favorite": false
+        },
+        {
+          "id": 3,
+          "url": {
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4361_6b1caaf259e0b-large.jpeg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4361_6b1caaf259e0b-medium.jpeg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4361_6b1caaf259e0b.jpeg",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_4361_6b1caaf259e0b-thumbnail.jpeg"
+          },
+          "type": "image",
+          "title": "Cracking in Snow",
+          "caption": "(12/11/2026) <p>I found some small cracking in wind drifted snow on a SE aspect around 7,400ft.&nbsp;</p> Photo: Elliott Reed",
+          "favorite": false
+        }
+      ],
       "weather_data": {
-        "weather_product_id": 186972
+        "weather_product_id": 187049
       },
       "json_data": null,
       "avalanche_center": {
@@ -4915,12 +4986,12 @@
       },
       "forecast_avalanche_problems": [
         {
-          "id": 3131924,
-          "forecast_id": 186974,
+          "id": 3140246,
+          "forecast_id": 187048,
           "avalanche_problem_id": 3,
           "rank": 1,
           "likelihood": "likely",
-          "discussion": "<p>Given the forecast, there will be an abundance of wind transported snow at the mid and upper elevations. Remember, wind slabs are often the most reactive to triggering when they are fresh.&nbsp;With elevated wind speeds, this will be one of those days to use your observation skills and look for this problem in unusal places. Keep a lookout for areas below treeline that can get enough wind transport to create wind slabs, such as clearings in the forest, areas of dead or sparse trees, and other open areas exposed to the wind.&nbsp;</p>\n<p>Use small test slopes or safe slopes, less than 30 degrees steep, to check on conditions before committing to bigger and steeper slopes. An upside down ski pole works well as a probe to check on the depth of wind slabs. Deeper slabs can lead to larger avalanches.&nbsp;Anytime you see cracking in the slab, or see signs of recent avalanches, recognize these as signs of unstable snow. Limited visibility can make it hard to look for signs of wind loading and judge slope angles. Keep it conservative and ease into the terrain.</p>\n<p>&nbsp;</p>",
+          "discussion": "<p>Be on the lookout for wind slabs near and above treeline on north, east and southerly slopes. With 12+ inches of new snow and recent wind, large slabs are likely to have formed, especially on our higher peaks.&nbsp;</p>\n<p>Look for clues such as shooting cracks, wind-textured snow, and areas where wind has created drifts of snow (often below ridgelines, open bowls, and areas that catch snow). We can sometimes even see wind slabs in below-tree-line terrain if the wind can freely move snow, such as open forest and burn areas.</p>\n<p>It is also helpful to check small test slopes to assess for instability, and continue to monitor the snow depth using your pole or probe. If you see any signs of instability, move to slopes under 30 degrees.&nbsp;</p>\n<p>Also, if you travel to steep terrain, keep a look out for dry loose avalanches.&nbsp;</p>",
           "media": {
             "url": "",
             "type": "",
@@ -4930,13 +5001,13 @@
             "north middle",
             "north upper",
             "northeast middle",
-            "northeast upper",
             "east middle",
-            "east upper",
             "southeast middle",
-            "southeast upper",
+            "south middle",
             "south upper",
-            "south middle"
+            "southeast upper",
+            "east upper",
+            "northeast upper"
           ],
           "size": [
             "1",
@@ -4945,55 +5016,17 @@
           "name": "Wind Slab",
           "problem_description": "Wind Slab avalanches are the release of a cohesive layer of snow (a slab) formed by the wind. Wind typically transports snow from the upwind sides of terrain features and deposits snow on the downwind side. Wind slabs are often smooth and rounded and sometimes sound hollow, and can range from soft to hard. Wind slabs that form over a persistent weak layer (surface hoar, depth hoar, or near-surface facets) may be termed Persistent Slabs or may develop into Persistent Slabs.",
           "icon": "http://api.avalanche.org/img/avalanche_problems/WindSlab.png"
-        },
-        {
-          "id": 3131925,
-          "forecast_id": 186974,
-          "avalanche_problem_id": 2,
-          "rank": 2,
-          "likelihood": "possible",
-          "discussion": "<p>It will be pretty easy to monitor the depth of new snow near and below treeline. The new snow will be sitting on top of a prominent rain crust or on the dirt at the lowest elevations. As the new snow stacks up to 10\" or more, storm slabs have the potential to pack a punch. Steep, convex, and unsupported slopes are the more likely places to trigger a storm slab.</p>\n<p>Dry loose avalanches are also possible, especially in steep terrain.&nbsp;</p>",
-          "media": {
-            "url": "",
-            "type": "",
-            "caption": ""
-          },
-          "location": [
-            "north lower",
-            "northeast lower",
-            "east lower",
-            "southeast lower",
-            "south lower",
-            "southwest lower",
-            "west lower",
-            "northwest lower",
-            "north middle",
-            "northeast middle",
-            "east middle",
-            "southeast middle",
-            "south middle",
-            "southwest middle",
-            "west middle",
-            "northwest middle"
-          ],
-          "size": [
-            "1",
-            "2"
-          ],
-          "name": "Storm Slab",
-          "problem_description": "Storm Slab avalanches are the release of a cohesive layer (a slab) of new snow that breaks within new snow or on the old snow surface. Storm-slabs typically last between a few hours and few days (following snowfall). Storm-slabs that form over a persistent weak layer (surface hoar, depth hoar, or near-surface facets) may be termed Persistent Slabs or may develop into Persistent Slabs.",
-          "icon": "http://api.avalanche.org/img/avalanche_problems/StormSlab.png"
         }
       ],
       "danger": [
         {
-          "lower": 2,
+          "lower": 1,
           "upper": 3,
-          "middle": 3,
+          "middle": 2,
           "valid_day": "current"
         },
         {
-          "lower": 2,
+          "lower": 1,
           "upper": 2,
           "middle": 2,
           "valid_day": "tomorrow"
