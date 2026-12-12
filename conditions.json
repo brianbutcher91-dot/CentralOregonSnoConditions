@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:01:15.242113+00:00",
+  "generated_at": "2026-12-12T08:15:22.622975+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -4194,39 +4194,27 @@
       {
         "time": "2026-12-12T07:15:18.380911+00:00",
         "precip_in": 12
+      },
+      {
+        "time": "2026-12-12T08:15:23.073681+00:00",
+        "precip_in": 12
       }
     ]
   },
   "snotel": {
     "Mt Bachelor area (Irish Taylor)": {
-      "snow_depth_in": 13,
-      "snow_depth_in_date": "2026-12-10",
-      "swe_in": 2.5,
-      "swe_in_date": "2026-12-10",
       "change_12h_in": -1,
       "change_24h_in": 10
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
-      "snow_depth_in": 7,
-      "snow_depth_in_date": "2026-12-10",
-      "swe_in": 1.0,
-      "swe_in_date": "2026-12-10",
       "change_12h_in": -2,
       "change_24h_in": 2
     },
     "Santiam / Hoodoo (Hogg Pass)": {
-      "snow_depth_in": 8,
-      "snow_depth_in_date": "2026-12-10",
-      "swe_in": 1.6,
-      "swe_in_date": "2026-12-10",
       "change_12h_in": 1,
       "change_24h_in": 9
     },
     "Ochocos (Ochoco Meadows)": {
-      "snow_depth_in": 1,
-      "snow_depth_in_date": "2026-12-10",
-      "swe_in": 0.4,
-      "swe_in_date": "2026-12-10",
       "change_12h_in": 0,
       "change_24h_in": 0
     }
@@ -4340,26 +4328,11 @@
       },
       "forecast": [
         {
-          "date": "2026-12-11",
-          "description_long": "snow",
-          "description_short": "snow",
-          "details": "Snow",
-          "weather_icon": "dor-snow",
-          "id": 1797019200,
-          "day": "Friday",
-          "temperature_high": 25,
-          "temperature_low": 16,
-          "precipitation_high": 75,
-          "precipitation_low": 75,
-          "wind_speed": 13,
-          "wind_direction": "WSW"
-        },
-        {
           "date": "2026-12-12",
-          "description_long": "light snow",
-          "description_short": "light snow",
-          "details": "Snow",
-          "weather_icon": "dor-snow",
+          "description_long": "few clouds",
+          "description_short": "few clouds",
+          "details": "Clouds",
+          "weather_icon": "dor-mostlysunny",
           "id": 1797105600,
           "day": "Saturday",
           "temperature_high": 30,
@@ -4458,6 +4431,21 @@
           "precipitation_low": 95,
           "wind_speed": 8,
           "wind_direction": "WSW"
+        },
+        {
+          "date": "2026-12-19",
+          "description_long": "rain and snow",
+          "description_short": "rain and snow",
+          "details": "Snow",
+          "weather_icon": "dor-snow",
+          "id": 1797710400,
+          "day": "Saturday",
+          "temperature_high": 35,
+          "temperature_low": 30,
+          "precipitation_high": 100,
+          "precipitation_low": 100,
+          "wind_speed": 17,
+          "wind_direction": "W"
         }
       ],
       "sensors": {
@@ -4493,14 +4481,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T23:00:00.000Z"
+            "timestamp": "2026-12-12T00:00:00.000Z"
           },
-          "temperature": "16.06",
+          "temperature": "15.7",
           "wind": {
-            "low": "12.91",
-            "high": "27.52",
+            "low": "12.32",
+            "high": "29.75",
             "current": null,
-            "average": "12.91",
+            "average": "12.32",
             "direction": "WNW"
           },
           "humidity": null,
@@ -4585,14 +4573,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T23:00:00.000Z"
+            "timestamp": "2026-12-12T00:00:00.000Z"
           },
-          "temperature": "10.53",
+          "temperature": "10.3",
           "wind": {
-            "low": "10.31",
-            "high": "23.71",
+            "low": "10.41",
+            "high": "26.4",
             "current": null,
-            "average": "10.31",
+            "average": "10.41",
             "direction": "N"
           },
           "humidity": null,
@@ -4884,11 +4872,11 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sat, 12 Dec 2026 07:31:46 GMT"
+      "last_modified": "Sat, 12 Dec 2026 08:01:42 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sat, 12 Dec 2026 07:31:53 GMT"
+      "last_modified": "Sat, 12 Dec 2026 08:02:16 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
