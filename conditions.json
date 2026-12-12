@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:15:36.708966+00:00",
+  "generated_at": "2026-12-12T06:30:49.739729+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 7,
-        "wind_direction_deg": 270,
+        "wind_speed_mph": 25.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 1837,
         "temp_f": 26
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-11T21:00:00-08:00",
+          "startTime": "2026-12-11T22:00:00-08:00",
           "endTime": "2026-12-12T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 21,
@@ -2164,7 +2164,7 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 8
+            "value": 2
           },
           "windSpeed": "5 mph",
           "windDirection": "S",
@@ -2172,7 +2172,7 @@
           "shortForecast": "Partly Cloudy",
           "detailedForecast": "Partly cloudy. Low around 21, with temperatures rising to around 23 overnight. South wind around 5 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1627
+          "snowLevelFt": 1549
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 26,
-      "wind_speed_mph": 7,
-      "wind_direction_deg": 270,
+      "wind_speed_mph": 25.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 1837,
       "precip_chance_today": 24,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 4.7,
+      "snowfall_24h_in": 4.9,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4195,15 +4195,15 @@
       "snow_depth_in_date": "2026-12-10",
       "swe_in": 2.5,
       "swe_in_date": "2026-12-10",
-      "change_12h_in": 2,
-      "change_24h_in": 13
+      "change_12h_in": -1,
+      "change_24h_in": 10
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
       "snow_depth_in": 7,
       "snow_depth_in_date": "2026-12-10",
       "swe_in": 1.0,
       "swe_in_date": "2026-12-10",
-      "change_12h_in": -1,
+      "change_12h_in": 0,
       "change_24h_in": 3
     },
     "Santiam / Hoodoo (Hogg Pass)": {
@@ -4327,7 +4327,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 20,
+        "temperature": 19,
         "weather_icon": "dor-snow"
       },
       "forecast": [
@@ -4461,10 +4461,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "22.71",
-            "timestamp": "2026-12-11T21:00:00.000Z"
+            "depth": "22.7",
+            "timestamp": "2026-12-11T22:00:00.000Z"
           },
-          "temperature": "19.74",
+          "temperature": "19.4",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4554,15 +4554,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-11T21:00:00.000Z"
+            "timestamp": "2026-12-11T22:00:00.000Z"
           },
-          "temperature": "13.63",
+          "temperature": "13.56",
           "wind": {
-            "low": "10.28",
-            "high": "18.79",
+            "low": "11.51",
+            "high": "21.92",
             "current": null,
-            "average": "10.28",
-            "direction": "E"
+            "average": "11.51",
+            "direction": "SE"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4646,10 +4646,25 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "27 &#176F",
+      "Wind": "WSW @ 25 MPH",
+      "Snow depth": "5.2\"",
+      "Humidity": "100 %",
+      "Barometer": "29.76\" Hg",
+      "Rain Gauge": "0.48\""
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "5.4\"",
+        "Min": "-2.0\"",
+        "1 Hr": "0.9\"",
+        "3 Hr": "5.8\"",
+        "6 Hr": "4.6\"",
+        "12 Hr": "4.7\"",
+        "24 Hr": "4.9\""
+      },
+      "season_total_in": 19.8
     },
     "webcams": {
       "Base Area": {
@@ -4689,8 +4704,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 11, 2026, 10:13 pm",
-      "time": 1797056002000,
+      "date": "December 11, 2026, 10:25 pm",
+      "time": 1797056721000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "24",
       "forecast": [
