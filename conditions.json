@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:15:27.584153+00:00",
+  "generated_at": "2026-12-13T12:30:45.046783+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -2155,8 +2155,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-12T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-13T04:00:00-08:00",
           "endTime": "2026-12-13T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 23,
@@ -2168,11 +2168,11 @@
           },
           "windSpeed": "7 mph",
           "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium",
-          "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
-          "detailedForecast": "A slight chance of snow after 4am. Mostly cloudy. Low around 23, with temperatures rising to around 31 overnight. Southwest wind around 7 mph. Chance of precipitation is 20%.",
+          "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
+          "shortForecast": "Slight Chance Light Snow",
+          "detailedForecast": "A slight chance of snow. Cloudy. Low around 23, with temperatures rising to around 31 overnight. Southwest wind around 7 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1680
+          "snowLevelFt": 2415
         },
         {
           "number": 2,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-12-12T04:00:00.000Z",
-        "temp_f": 12.95,
-        "wind_speed_mph": 21.47,
-        "wind_direction_deg": 238.3,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-12-12T05:00:00.000Z",
         "temp_f": 12.49,
         "wind_speed_mph": 16.96,
@@ -3298,6 +3290,14 @@
         "temp_f": 22.19,
         "wind_speed_mph": 23.9,
         "wind_direction_deg": 231.4,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-13T04:00:00.000Z",
+        "temp_f": 23.96,
+        "wind_speed_mph": 26.21,
+        "wind_direction_deg": 230.3,
         "precip_in": null,
         "period": "historical"
       },
@@ -4195,16 +4195,16 @@
       "snow_depth_in_date": "2026-12-12",
       "swe_in": 1.2,
       "swe_in_date": "2026-12-12",
-      "change_12h_in": 0,
-      "change_24h_in": -2
+      "change_12h_in": -1,
+      "change_24h_in": 0
     },
     "Santiam / Hoodoo (Hogg Pass)": {
       "snow_depth_in": 15,
       "snow_depth_in_date": "2026-12-12",
       "swe_in": 2.4,
       "swe_in_date": "2026-12-12",
-      "change_12h_in": 0,
-      "change_24h_in": -1
+      "change_12h_in": -1,
+      "change_24h_in": -2
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 1,
@@ -4453,8 +4453,8 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "20.42",
-            "timestamp": "2026-12-13T03:00:00.000Z"
+            "depth": "20.18",
+            "timestamp": "2026-12-13T04:00:00.000Z"
           },
           "temperature": "21.25",
           "wind": {
@@ -4477,15 +4477,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-13T03:00:00.000Z"
+            "timestamp": "2026-12-13T04:00:00.000Z"
           },
-          "temperature": "21.24",
+          "temperature": "22.32",
           "wind": {
-            "low": "23.04",
-            "high": "34.9",
+            "low": "23.44",
+            "high": "38.7",
             "current": null,
-            "average": "23.04",
-            "direction": "WSW"
+            "average": "23.44",
+            "direction": "W"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4523,14 +4523,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-13T03:00:00.000Z"
+            "timestamp": "2026-12-13T04:00:00.000Z"
           },
-          "temperature": "22.19",
+          "temperature": "23.96",
           "wind": {
-            "low": "23.9",
-            "high": "37.81",
+            "low": "26.21",
+            "high": "36.69",
             "current": null,
-            "average": "23.9",
+            "average": "26.21",
             "direction": "SW"
           },
           "humidity": null,
@@ -4546,14 +4546,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-13T03:00:00.000Z"
+            "timestamp": "2026-12-13T04:00:00.000Z"
           },
-          "temperature": "14.45",
+          "temperature": "14.87",
           "wind": {
-            "low": "8.46",
-            "high": "16.33",
+            "low": "8.24",
+            "high": "17.67",
             "current": null,
-            "average": "8.46",
+            "average": "8.24",
             "direction": "SSW"
           },
           "humidity": null,
@@ -4696,8 +4696,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 13, 2026, 3:52 am",
-      "time": 1797162737000,
+      "date": "December 13, 2026, 4:28 am",
+      "time": 1797164901000,
       "current_weather": "Snow Likely",
       "current_temperature": "25",
       "forecast": [
