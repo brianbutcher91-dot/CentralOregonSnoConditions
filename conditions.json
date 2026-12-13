@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:30:28.574227+00:00",
+  "generated_at": "2026-12-13T21:45:17.395468+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 10,
-        "wind_direction_deg": 260,
+        "wind_speed_mph": 26.0,
+        "wind_direction_deg": 225,
         "snow_level_ft": 4436,
         "temp_f": 32
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 10,
-      "wind_direction_deg": 260,
+      "wind_speed_mph": 26.0,
+      "wind_direction_deg": 225,
       "snow_level_ft": 4436,
       "precip_chance_today": 99,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 0.3,
+      "snowfall_24h_in": 0.1,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4006,7 +4006,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x77deda777b90>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 20,
+      "snow_depth_in_date": "2026-12-12",
+      "swe_in": 3.9,
+      "swe_in_date": "2026-12-12",
+      "change_12h_in": 1,
+      "change_24h_in": 0
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 6,
+      "snow_depth_in_date": "2026-12-12",
+      "swe_in": 1.2,
+      "swe_in_date": "2026-12-12",
+      "change_12h_in": 1,
+      "change_24h_in": 1
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 15,
+      "snow_depth_in_date": "2026-12-12",
+      "swe_in": 2.4,
+      "swe_in_date": "2026-12-12",
+      "change_12h_in": 1,
+      "change_24h_in": 1
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 1,
+      "snow_depth_in_date": "2026-12-12",
+      "swe_in": 0.4,
+      "swe_in_date": "2026-12-12",
+      "change_12h_in": 2,
+      "change_24h_in": 2
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4124,10 +4155,10 @@
           "weather_icon": "dor-snow",
           "id": 1797192000,
           "day": "Sunday",
-          "temperature_high": 30,
+          "temperature_high": 29,
           "temperature_low": 16,
-          "precipitation_high": 81,
-          "precipitation_low": 81,
+          "precipitation_high": 85,
+          "precipitation_low": 85,
           "wind_speed": 7,
           "wind_direction": "WSW"
         },
@@ -4408,10 +4439,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "29 &#176F",
+      "Wind": "SW @ 26 MPH",
+      "Snow depth": "12.9\"",
+      "Humidity": "100 %",
+      "Barometer": "30.02\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "14.8\"",
+        "Min": "10.7\"",
+        "1 Hr": "-1.7\"",
+        "3 Hr": "-1.1\"",
+        "6 Hr": "-0.8\"",
+        "12 Hr": "0.3\"",
+        "24 Hr": "0.1\""
+      },
+      "season_total_in": 34.4
     },
     "webcams": {
       "Base Area": {
