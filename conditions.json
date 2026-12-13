@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:15:33.915044+00:00",
+  "generated_at": "2026-12-13T19:30:41.089396+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 31.0,
-        "wind_direction_deg": 247.5,
+        "wind_speed_mph": 30.0,
+        "wind_direction_deg": 225,
         "snow_level_ft": 3858,
         "temp_f": 30
       },
@@ -2297,7 +2297,7 @@
           "icon": "https://api.weather.gov/icons/land/day/sct/snow,40?size=medium",
           "shortForecast": "Mostly Sunny then Chance Rain And Snow",
           "detailedForecast": "A chance of rain and snow after 4pm. Mostly sunny, with a high near 48. Chance of precipitation is 40%.",
-          "precipitationAmountIn": 0.0,
+          "precipitationAmountIn": 0.01,
           "snowLevelFt": 2363
         },
         {
@@ -2318,7 +2318,7 @@
           "icon": "https://api.weather.gov/icons/land/night/snow,40/bkn?size=medium",
           "shortForecast": "Chance Rain And Snow then Mostly Cloudy",
           "detailedForecast": "A chance of rain and snow before 10pm. Mostly cloudy, with a low around 31. Chance of precipitation is 40%.",
-          "precipitationAmountIn": 0.01,
+          "precipitationAmountIn": 0.03,
           "snowLevelFt": 4409
         },
         {
@@ -2340,7 +2340,7 @@
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny, with a high near 45.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3910
+          "snowLevelFt": 3911
         },
         {
           "number": 10,
@@ -2361,7 +2361,7 @@
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy, with a low around 34.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4725
+          "snowLevelFt": 4751
         },
         {
           "number": 11,
@@ -2382,7 +2382,7 @@
           "shortForecast": "Light Rain Likely",
           "detailedForecast": "Rain likely after 10am. Mostly cloudy, with a high near 50.",
           "precipitationAmountIn": 0.07,
-          "snowLevelFt": 4016
+          "snowLevelFt": 4672
         },
         {
           "number": 12,
@@ -2424,7 +2424,7 @@
           "shortForecast": "Rain And Snow",
           "detailedForecast": "Rain likely before 10am, then rain and snow between 10am and 1pm, then rain and snow. Mostly cloudy, with a high near 47.",
           "precipitationAmountIn": 0.26,
-          "snowLevelFt": 4855
+          "snowLevelFt": 5328
         },
         {
           "number": 14,
@@ -2445,7 +2445,7 @@
           "shortForecast": "Rain And Snow Likely",
           "detailedForecast": "Rain and snow likely. Mostly cloudy, with a low around 29. New snow accumulation of 1 to 2 inches possible.",
           "precipitationAmountIn": 0.32,
-          "snowLevelFt": 4331
+          "snowLevelFt": 4985
         }
       ],
       "current": {
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 30,
-      "wind_speed_mph": 31.0,
-      "wind_direction_deg": 247.5,
+      "wind_speed_mph": 30.0,
+      "wind_direction_deg": 225,
       "snow_level_ft": 3858,
       "precip_chance_today": 99,
-      "snowfall_12h_in": 1.8,
-      "snowfall_24h_in": 1.3,
+      "snowfall_12h_in": 1.5,
+      "snowfall_24h_in": 1.0,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4204,7 +4204,7 @@
       "swe_in": 1.2,
       "swe_in_date": "2026-12-12",
       "change_12h_in": 0,
-      "change_24h_in": -1
+      "change_24h_in": 0
     },
     "Santiam / Hoodoo (Hogg Pass)": {
       "snow_depth_in": 15,
@@ -4625,8 +4625,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "27 &#176F",
-      "Wind": "WSW @ 31 MPH",
-      "Snow depth": "14.4\"",
+      "Wind": "SW @ 30 MPH",
+      "Snow depth": "14.2\"",
       "Humidity": "100 %",
       "Barometer": "30.01\" Hg"
     },
@@ -4635,10 +4635,10 @@
         "Max": "14.7\"",
         "Min": "10.7\"",
         "1 Hr": "0.2\"",
-        "3 Hr": "0.9\"",
-        "6 Hr": "1.2\"",
-        "12 Hr": "1.8\"",
-        "24 Hr": "1.3\""
+        "3 Hr": "1.2\"",
+        "6 Hr": "0.9\"",
+        "12 Hr": "1.5\"",
+        "24 Hr": "1.0\""
       },
       "season_total_in": 34.4
     },
@@ -4680,40 +4680,40 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 13, 2026, 10:40 am",
-      "time": 1797187215000,
+      "date": "December 13, 2026, 11:04 am",
+      "time": 1797188659000,
       "current_weather": "Snow then Rain/Snow",
-      "current_temperature": "27",
+      "current_temperature": "30",
       "forecast": [
         {
           "day": "Sunday",
-          "day_forecast": "Snow before 4pm, then snow, possibly mixed with rain.  High near 36. West northwest wind around 7 mph, with gusts as high as 18 mph.  Chance of precipitation is 100%. Total daytime snow accumulation of around an inch possible. ",
-          "night_forecast": "Rain and snow likely, mainly before 8pm.  Snow level 6000 feet. Mostly cloudy, with a steady temperature around 35. West southwest wind around 6 mph becoming light and variable  after midnight.  Chance of precipitation is 60%. Little or no snow accumulation expected. "
+          "day_forecast": "Snow before 3pm, then rain and snow.  High near 36. West wind around 7 mph.  Chance of precipitation is 100%. Total daytime snow accumulation of 1 to 2 inches possible. ",
+          "night_forecast": "Rain and snow before 10pm, then a slight chance of rain between 10pm and 11pm.  Snow level 6300 feet. Steady temperature around 35. West northwest wind 3 to 6 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
         },
         {
           "day": "Monday",
-          "day_forecast": "Mostly cloudy, then gradually becoming sunny, with a high near 42. West southwest wind 3 to 5 mph. ",
-          "night_forecast": "Rain and snow after 10pm, becoming all snow after 1am.  Snow level 6100 feet lowering to 5500 feet after midnight . Low around 27. Southwest wind 7 to 14 mph, with gusts as high as 34 mph.  Chance of precipitation is 90%. New snow accumulation of less than one inch possible. "
+          "day_forecast": "Partly sunny, then gradually becoming sunny, with a high near 43. Calm wind becoming west around 5 mph. ",
+          "night_forecast": "Rain and snow, becoming all snow after 1am.  Snow level 6400 feet lowering to 5500 feet after midnight . Low around 26. West wind 8 to 15 mph, with gusts as high as 34 mph.  Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible. "
         },
         {
           "day": "Tuesday",
-          "day_forecast": "A 20 percent chance of snow before 10am.  Mostly sunny, with a high near 34. West wind 5 to 9 mph becoming calm  in the morning. Winds could gust as high as 23 mph. ",
-          "night_forecast": "Partly cloudy, with a low around 23."
+          "day_forecast": "A 20 percent chance of snow before 10am.  Partly sunny, with a high near 33. West wind 6 to 11 mph becoming light  in the afternoon. Winds could gust as high as 28 mph. ",
+          "night_forecast": "Partly cloudy, with a low around 21."
         },
         {
           "day": "Wednesday",
-          "day_forecast": "Snow likely, mainly after 4pm.  Partly sunny, with a high near 41. Chance of precipitation is 60%. New snow accumulation of less than a half inch possible. ",
-          "night_forecast": "Snow likely, mainly before 10pm.  Mostly cloudy, with a low around 29."
+          "day_forecast": "Snow, mainly after 4pm.  High near 41. Chance of precipitation is 80%. New snow accumulation of around an inch possible. ",
+          "night_forecast": "Snow, mainly before 10pm.  Mostly cloudy, with a low around 29."
         },
         {
           "day": "Thursday",
-          "day_forecast": "A slight chance of snow before 10am.  Partly sunny, with a high near 37.",
-          "night_forecast": "A slight chance of snow after 4am.  Mostly cloudy, with a low around 28."
+          "day_forecast": "Mostly cloudy, with a high near 37.",
+          "night_forecast": "A slight chance of snow after 4am.  Mostly cloudy, with a low around 29."
         },
         {
           "day": "Friday",
-          "day_forecast": "A chance of rain and snow.  Mostly cloudy, with a high near 39.",
-          "night_forecast": "Rain and snow likely.  Snow level 5700 feet. Mostly cloudy, with a low around 31."
+          "day_forecast": "Rain and snow.  Mostly cloudy, with a high near 40.",
+          "night_forecast": "Rain and snow.  Snow level 5800 feet. Cloudy, with a low around 32."
         }
       ],
       "wind": "NA",
@@ -4723,28 +4723,28 @@
       "hourly": [
         {
           "time": "10a",
-          "temp": "31",
-          "details": "snow "
+          "temp": "30",
+          "details": "chance of snow"
         },
         {
           "time": "12p",
-          "temp": "33",
+          "temp": "32",
           "details": "snow "
         },
         {
           "time": "2p",
-          "temp": "34",
+          "temp": "33",
           "details": "snow "
         },
         {
           "time": "4p",
-          "temp": "35",
+          "temp": "34",
           "details": "slight chance of rain and snow "
         },
         {
           "time": "5p",
           "temp": "35",
-          "details": "slight chance of rain and snow "
+          "details": "rain and snow "
         }
       ],
       "attribution": "",
