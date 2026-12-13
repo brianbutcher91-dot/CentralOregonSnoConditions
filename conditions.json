@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:15:29.267381+00:00",
+  "generated_at": "2026-12-13T07:30:27.722189+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 5,
-        "wind_direction_deg": 290,
+        "wind_speed_mph": 25.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 1759,
         "temp_f": 23
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 23,
-      "wind_speed_mph": 5,
-      "wind_direction_deg": 290,
+      "wind_speed_mph": 25.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 1759,
       "precip_chance_today": 81,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 4.7,
+      "snowfall_24h_in": 4.9,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4203,8 +4203,8 @@
       "snow_depth_in_date": "2026-12-11",
       "swe_in": 1.2,
       "swe_in_date": "2026-12-11",
-      "change_12h_in": -1,
-      "change_24h_in": -2
+      "change_12h_in": 0,
+      "change_24h_in": -1
     },
     "Santiam / Hoodoo (Hogg Pass)": {
       "snow_depth_in": 17,
@@ -4327,7 +4327,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 12,
+        "temperature": 14,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4461,10 +4461,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "20.84",
-            "timestamp": "2026-12-12T22:00:00.000Z"
+            "depth": "20.51",
+            "timestamp": "2026-12-12T23:00:00.000Z"
           },
-          "temperature": "12.35",
+          "temperature": "14.03",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4531,15 +4531,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-12T22:00:00.000Z"
+            "timestamp": "2026-12-12T23:00:00.000Z"
           },
-          "temperature": "19.18",
+          "temperature": "23.98",
           "wind": {
-            "low": "10.7",
-            "high": "26.17",
+            "low": "25.07",
+            "high": "37.36",
             "current": null,
-            "average": "10.7",
-            "direction": "W"
+            "average": "25.07",
+            "direction": "WSW"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4554,15 +4554,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-12T22:00:00.000Z"
+            "timestamp": "2026-12-12T23:00:00.000Z"
           },
-          "temperature": "11.95",
+          "temperature": "12.65",
           "wind": {
-            "low": "3.488",
-            "high": "12.97",
+            "low": "4.504",
+            "high": "9.4",
             "current": null,
-            "average": "3.488",
-            "direction": "SSE"
+            "average": "4.504",
+            "direction": "S"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4646,10 +4646,25 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "27 &#176F",
+      "Wind": "WSW @ 25 MPH",
+      "Snow depth": "5.2\"",
+      "Humidity": "100 %",
+      "Barometer": "29.76\" Hg",
+      "Rain Gauge": "0.48\""
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "5.4\"",
+        "Min": "-2.0\"",
+        "1 Hr": "0.9\"",
+        "3 Hr": "5.8\"",
+        "6 Hr": "4.6\"",
+        "12 Hr": "4.7\"",
+        "24 Hr": "4.9\""
+      },
+      "season_total_in": 19.8
     },
     "webcams": {
       "Base Area": {
@@ -4689,9 +4704,9 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 12, 2026, 10:55 pm",
-      "time": 1797144916000,
-      "current_weather": "Mostly Cloudy then Snow Likely",
+      "date": "December 12, 2026, 11:10 pm",
+      "time": 1797145818000,
+      "current_weather": "Snow Likely",
       "current_temperature": "22",
       "forecast": [
         {
@@ -4729,9 +4744,9 @@
         }
       ],
       "wind": "NA",
-      "icon": "0101-cloudy.svg",
+      "icon": "0499-snow.svg",
       "max_temp": "36",
-      "min_temp": "21",
+      "min_temp": "20",
       "hourly": [
         {
           "time": "10p",
