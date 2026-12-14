@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:15:37.507914+00:00",
+  "generated_at": "2026-12-14T16:30:28.044288+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 12.0,
+        "wind_speed_mph": 15.0,
         "wind_direction_deg": 247.5,
         "snow_level_ft": 5695,
         "temp_f": 35
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 35,
-      "wind_speed_mph": 12.0,
+      "wind_speed_mph": 15.0,
       "wind_direction_deg": 247.5,
       "snow_level_ft": 5695,
       "precip_chance_today": 5,
-      "snowfall_12h_in": -1.4,
-      "snowfall_24h_in": -0.5,
+      "snowfall_12h_in": -1.6,
+      "snowfall_24h_in": -0.1,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4158,7 +4158,38 @@
     ]
   },
   "snotel": {
-    "error": "403 Client Error: Forbidden for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-12+04%3A15&endDate=2026-12-15+04%3A15"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 20,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 4.4,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": -2,
+      "change_24h_in": -2
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 6,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 1.4,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": -1,
+      "change_24h_in": -1
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 17,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 3.4,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": -1,
+      "change_24h_in": 1
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 3,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 0.7,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4264,7 +4295,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 32,
+        "temperature": 33,
         "weather_icon": "dor-sunny"
       },
       "forecast": [
@@ -4278,8 +4309,8 @@
           "day": "Monday",
           "temperature_high": 41,
           "temperature_low": 24,
-          "precipitation_high": 80,
-          "precipitation_low": 80,
+          "precipitation_high": 81,
+          "precipitation_low": 81,
           "wind_speed": 15,
           "wind_direction": "WSW"
         },
@@ -4399,9 +4430,9 @@
           "primary": true,
           "nonstandardizedDataPoints": {
             "depth": "21.25",
-            "timestamp": "2026-12-14T07:00:00.000Z"
+            "timestamp": "2026-12-14T08:00:00.000Z"
           },
-          "temperature": "32.1",
+          "temperature": "32.52",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4422,14 +4453,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-14T07:00:00.000Z"
+            "timestamp": "2026-12-14T08:00:00.000Z"
           },
-          "temperature": "29.72",
+          "temperature": "30.09",
           "wind": {
-            "low": "17.9",
-            "high": "35.57",
+            "low": "18.75",
+            "high": "35.12",
             "current": null,
-            "average": "17.9",
+            "average": "18.75",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4445,14 +4476,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-14T07:00:00.000Z"
+            "timestamp": "2026-12-14T08:00:00.000Z"
           },
-          "temperature": "30.66",
+          "temperature": "30.75",
           "wind": {
-            "low": "27.77",
-            "high": "36.46",
+            "low": "27.54",
+            "high": "36.91",
             "current": null,
-            "average": "27.77",
+            "average": "27.54",
             "direction": "SW"
           },
           "humidity": null,
@@ -4468,14 +4499,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-14T07:00:00.000Z"
+            "timestamp": "2026-12-14T08:00:00.000Z"
           },
-          "temperature": "24.66",
+          "temperature": "24.63",
           "wind": {
-            "low": "8.87",
-            "high": "14.76",
+            "low": "8.47",
+            "high": "13.87",
             "current": null,
-            "average": "8.87",
+            "average": "8.47",
             "direction": "SSW"
           },
           "humidity": null,
@@ -4561,9 +4592,9 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "33 &#176F",
-      "Wind": "WSW @ 12 MPH",
-      "Snow depth": "13.1\"",
+      "Temperature": "34 &#176F",
+      "Wind": "WSW @ 15 MPH",
+      "Snow depth": "13.0\"",
       "Humidity": "100 %",
       "Barometer": "30.19\" Hg"
     },
@@ -4571,11 +4602,11 @@
       "trend": {
         "Max": "15.4\"",
         "Min": "10.7\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "-0.4\"",
-        "6 Hr": "-0.6\"",
-        "12 Hr": "-1.4\"",
-        "24 Hr": "-0.5\""
+        "1 Hr": "-0.2\"",
+        "3 Hr": "-0.5\"",
+        "6 Hr": "-0.7\"",
+        "12 Hr": "-1.6\"",
+        "24 Hr": "-0.1\""
       },
       "season_total_in": 36.9
     },
@@ -4617,8 +4648,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 14, 2026, 7:46 am",
-      "time": 1797263178000,
+      "date": "December 14, 2026, 8:22 am",
+      "time": 1797265344000,
       "current_weather": "Sunny",
       "current_temperature": "28",
       "forecast": [
@@ -4794,7 +4825,7 @@
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Mon, 14 Dec 2026 16:01:34 GMT"
+      "last_modified": "Mon, 14 Dec 2026 16:01:35 GMT"
     }
   },
   "gfs_snowfall": {
