@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:15:22.490930+00:00",
+  "generated_at": "2026-12-14T08:30:42.145108+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 28.0,
+        "wind_speed_mph": 27.0,
         "wind_direction_deg": 225,
         "snow_level_ft": 6325,
         "temp_f": 37
@@ -1234,8 +1234,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2026-12-14T00:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2026-12-13T23:00:00-08:00",
           "endTime": "2026-12-14T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 32,
@@ -1243,15 +1243,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 4
+            "value": 7
           },
-          "windSpeed": "3 mph",
+          "windSpeed": "5 mph",
           "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Northwest wind around 3 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Northwest wind around 5 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 6718
+          "snowLevelFt": 6640
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 37,
-      "wind_speed_mph": 28.0,
+      "wind_speed_mph": 27.0,
       "wind_direction_deg": 225,
       "snow_level_ft": 6325,
       "precip_chance_today": 51,
       "snowfall_12h_in": -0.5,
-      "snowfall_24h_in": 1.2,
+      "snowfall_24h_in": 1.1,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3101,7 +3101,7 @@
       "wind_speed_mph": 3,
       "wind_direction_deg": 290,
       "snow_level_ft": 6718,
-      "precip_chance_today": 4,
+      "precip_chance_today": 7,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 0.0,
       "snowfall_48h_in": 13.0
@@ -3194,6 +3194,14 @@
         "temp_f": 29.92,
         "wind_speed_mph": 21.36,
         "wind_direction_deg": 237.3,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-14T00:00:00.000Z",
+        "temp_f": 30.16,
+        "wind_speed_mph": 21.44,
+        "wind_direction_deg": 238.6,
         "precip_in": null,
         "period": "historical"
       },
@@ -3832,10 +3840,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-11T08:30:30.743416+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-12-11T09:45:27.605210+00:00",
         "precip_in": 0
       },
@@ -4082,11 +4086,42 @@
       {
         "time": "2026-12-14T07:15:22.736409+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-12-14T08:30:43.193165+00:00",
+        "precip_in": 0
       }
     ]
   },
   "snotel": {
-    "error": "403 Client Error: Forbidden for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 20,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 4.4,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": -1,
+      "change_24h_in": 0
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 6,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 1.4,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": -1,
+      "change_24h_in": 0
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 17,
+      "snow_depth_in_date": "2026-12-13",
+      "swe_in": 3.4,
+      "swe_in_date": "2026-12-13",
+      "change_12h_in": 1,
+      "change_24h_in": 2
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "change_12h_in": 0,
+      "change_24h_in": 2
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4192,7 +4227,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 32,
+        "temperature": 33,
         "weather_icon": "dor-snow"
       },
       "forecast": [
@@ -4204,11 +4239,11 @@
           "weather_icon": "dor-snow",
           "id": 1797278400,
           "day": "Monday",
-          "temperature_high": 37,
-          "temperature_low": 24,
-          "precipitation_high": 73,
-          "precipitation_low": 73,
-          "wind_speed": 14,
+          "temperature_high": 39,
+          "temperature_low": 23,
+          "precipitation_high": 75,
+          "precipitation_low": 75,
+          "wind_speed": 15,
           "wind_direction": "WSW"
         },
         {
@@ -4219,10 +4254,10 @@
           "weather_icon": "dor-snow",
           "id": 1797364800,
           "day": "Tuesday",
-          "temperature_high": 29,
+          "temperature_high": 30,
           "temperature_low": 19,
-          "precipitation_high": 97,
-          "precipitation_low": 97,
+          "precipitation_high": 98,
+          "precipitation_low": 98,
           "wind_speed": 18,
           "wind_direction": "W"
         },
@@ -4326,10 +4361,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "21.91",
-            "timestamp": "2026-12-13T23:00:00.000Z"
+            "depth": "21.84",
+            "timestamp": "2026-12-14T00:00:00.000Z"
           },
-          "temperature": "32.24",
+          "temperature": "32.64",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4350,14 +4385,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-13T23:00:00.000Z"
+            "timestamp": "2026-12-14T00:00:00.000Z"
           },
-          "temperature": "30.17",
+          "temperature": "30.7",
           "wind": {
-            "low": "14.01",
-            "high": "24.16",
+            "low": "15.19",
+            "high": "26.4",
             "current": null,
-            "average": "14.01",
+            "average": "15.19",
             "direction": "W"
           },
           "humidity": null,
@@ -4373,14 +4408,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-13T23:00:00.000Z"
+            "timestamp": "2026-12-14T00:00:00.000Z"
           },
-          "temperature": "29.92",
+          "temperature": "30.16",
           "wind": {
-            "low": "21.36",
-            "high": "35.12",
+            "low": "21.44",
+            "high": "30.87",
             "current": null,
-            "average": "21.36",
+            "average": "21.44",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4396,14 +4431,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-13T23:00:00.000Z"
+            "timestamp": "2026-12-14T00:00:00.000Z"
           },
-          "temperature": "27.59",
+          "temperature": "28.01",
           "wind": {
-            "low": "6.208",
-            "high": "15.88",
+            "low": "5.786",
+            "high": "16.11",
             "current": null,
-            "average": "6.208",
+            "average": "5.786",
             "direction": "SW"
           },
           "humidity": null,
@@ -4490,20 +4525,20 @@
   "hoodoo": {
     "weather": {
       "Temperature": "32 &#176F",
-      "Wind": "SW @ 28 MPH",
-      "Snow depth": "14.0\"",
+      "Wind": "SW @ 27 MPH",
+      "Snow depth": "13.7\"",
       "Humidity": "100 %",
-      "Barometer": "30.18\" Hg"
+      "Barometer": "30.19\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "15.4\"",
         "Min": "10.7\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "-0.2\"",
-        "6 Hr": "-0.9\"",
+        "1 Hr": "-0.3\"",
+        "3 Hr": "-0.3\"",
+        "6 Hr": "-1.0\"",
         "12 Hr": "-0.5\"",
-        "24 Hr": "1.2\""
+        "24 Hr": "1.1\""
       },
       "season_total_in": 34.4
     },
@@ -4693,7 +4728,12 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {}
+    "webcams": {
+      "Base Area": {
+        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+      }
+    }
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4704,7 +4744,10 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": null
+    "Willamette Pass (Base Area)": {
+      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+    }
   },
   "satellite": {
     "Pacific Northwest": {
