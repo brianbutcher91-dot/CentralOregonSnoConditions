@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:30:20.590195+00:00",
+  "generated_at": "2026-12-15T09:45:18.739789+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 27.0,
-        "wind_direction_deg": 292.5,
+        "wind_speed_mph": 22.0,
+        "wind_direction_deg": 270,
         "snow_level_ft": 4120,
         "temp_f": 33
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 33,
-      "wind_speed_mph": 27.0,
-      "wind_direction_deg": 292.5,
+      "wind_speed_mph": 22.0,
+      "wind_direction_deg": 270,
       "snow_level_ft": 4120,
       "precip_chance_today": 98,
-      "snowfall_12h_in": -0.3,
-      "snowfall_24h_in": -1.6,
+      "snowfall_12h_in": 1.0,
+      "snowfall_24h_in": -0.4,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4644,20 +4644,20 @@
   "hoodoo": {
     "weather": {
       "Temperature": "26 &#176F",
-      "Wind": "WNW @ 27 MPH",
-      "Snow depth": "11.6\"",
+      "Wind": "West @ 22 MPH",
+      "Snow depth": "13.3\"",
       "Humidity": "100 %",
-      "Barometer": "29.91\" Hg"
+      "Barometer": "29.93\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "15.4\"",
         "Min": "9.7\"",
-        "1 Hr": "0.4\"",
-        "3 Hr": "0.5\"",
-        "6 Hr": "0.0\"",
-        "12 Hr": "-0.3\"",
-        "24 Hr": "-1.6\""
+        "1 Hr": "2.2\"",
+        "3 Hr": "2.0\"",
+        "6 Hr": "1.1\"",
+        "12 Hr": "1.0\"",
+        "24 Hr": "-0.4\""
       },
       "season_total_in": 36.9
     },
@@ -4699,9 +4699,9 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 15, 2026, 1:04 am",
-      "time": 1797325460000,
-      "current_weather": "Rain/Snow",
+      "date": "December 15, 2026, 1:43 am",
+      "time": 1797327814000,
+      "current_weather": "Snow",
       "current_temperature": "34",
       "forecast": [
         {
@@ -4735,15 +4735,10 @@
         }
       ],
       "wind": "NA",
-      "icon": "0405-rain-and-snow.svg",
+      "icon": "0499-snow.svg",
       "max_temp": "30",
       "min_temp": "25",
       "hourly": [
-        {
-          "time": "12a",
-          "temp": "34",
-          "details": "slight chance of rain and snow "
-        },
         {
           "time": "2a",
           "temp": "32",
@@ -4761,6 +4756,11 @@
         },
         {
           "time": "8a",
+          "temp": "25",
+          "details": ""
+        },
+        {
+          "time": "10a",
           "temp": "25",
           "details": ""
         }
@@ -4867,15 +4867,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Tue, 15 Dec 2026 09:01:56 GMT"
+      "last_modified": "Tue, 15 Dec 2026 09:31:23 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Tue, 15 Dec 2026 09:01:58 GMT"
+      "last_modified": "Tue, 15 Dec 2026 09:31:51 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Tue, 15 Dec 2026 09:01:28 GMT"
+      "last_modified": "Tue, 15 Dec 2026 09:31:35 GMT"
     }
   },
   "gfs_snowfall": {
