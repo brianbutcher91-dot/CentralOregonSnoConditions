@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T20:48:05.460362+00:00",
+  "generated_at": "2026-12-15T21:01:38.838993+00:00",
   "forecast": {
-    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "error": "503 Server Error: Service Unavailable for url: https://api.weather.gov/gridpoints/PDT/26,24/forecast"
   },
   "wind_roses": {},
   "bachelor_timeseries": {
@@ -197,14 +197,6 @@
         "wind_direction_deg": 237.0,
         "precip_in": null,
         "period": "historical"
-      },
-      {
-        "time": "2026-12-15T13:00:00+00:00",
-        "temp_f": 17.0,
-        "wind_speed_mph": 26.5,
-        "wind_direction_deg": 270,
-        "precip_in": 0.0,
-        "period": "forecast"
       },
       {
         "time": "2026-12-15T14:00:00+00:00",
@@ -829,6 +821,14 @@
         "wind_direction_deg": 250,
         "precip_in": 0.03,
         "period": "forecast"
+      },
+      {
+        "time": "2026-12-18T20:00:00+00:00",
+        "temp_f": 29.0,
+        "wind_speed_mph": 19.6,
+        "wind_direction_deg": 250,
+        "precip_in": 0.03,
+        "period": "forecast"
       }
     ],
     "historical_precip_snapshots": [
@@ -1234,8 +1234,8 @@
           "day": "Tuesday",
           "temperature_high": 30,
           "temperature_low": 20,
-          "precipitation_high": 78,
-          "precipitation_low": 78,
+          "precipitation_high": 76,
+          "precipitation_low": 76,
           "wind_speed": 19,
           "wind_direction": "WSW"
         },
@@ -1539,13 +1539,64 @@
     }
   },
   "hoodoo": {
-    "error": "HTTPSConnectionPool(host='santiampsp.org', port=443): Max retries exceeded with url: /wx/weather.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='santiampsp.org', port=443) at 0x7ba20758f530>, 'Connection to santiampsp.org timed out. (connect timeout=None)'))"
+    "weather": {
+      "Temperature": "25 &#176F",
+      "Wind": "WSW @ 19 MPH",
+      "Snow depth": "13.9\"",
+      "Humidity": "100 %",
+      "Barometer": "30.06\" Hg"
+    },
+    "snow_totals": {
+      "trend": {
+        "Max": "15.4\"",
+        "Min": "9.7\"",
+        "1 Hr": "0.0\"",
+        "3 Hr": "-0.3\"",
+        "6 Hr": "-0.1\"",
+        "24 Hr": "1.7\""
+      },
+      "season_total_in": 36.9
+    },
+    "webcams": {
+      "Base Area": {
+        "src": "https://santiampsp.org/wx/weather16.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Top of Manzanita": {
+        "src": "https://santiampsp.org/wx/weather3.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Top of Ed": {
+        "src": "https://santiampsp.org/wx/weather2.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Top of Easy Rider": {
+        "src": "https://santiampsp.org/wx/weather4.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hoodoo Parking Lot": {
+        "src": "https://santiampsp.org/wx/weather12.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hoodoo Summit": {
+        "src": "https://santiampsp.org/wx/weather1.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hayrick Butte & \"Gripper\" run from top of Ed chair": {
+        "src": "https://santiampsp.org/wx/weather2b.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      },
+      "Hoodoo Parking Lot View #2": {
+        "src": "https://santiampsp.org/wx/weather10.jpg",
+        "link": "https://hoodoo.com/the-mountain/webcams/"
+      }
+    }
   },
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 15, 2026, 12:34 pm",
-      "time": 1797366860000,
+      "date": "December 15, 2026, 12:58 pm",
+      "time": 1797368304000,
       "current_weather": "Mostly Sunny",
       "current_temperature": "38",
       "forecast": [
@@ -1701,7 +1752,10 @@
       "src": "https://api.mtbachelor.com/api/v1/cams/mtn/14",
       "link": "https://www.mtbachelor.com/the-mountain/webcams/live-cam-14/"
     },
-    "Hoodoo (Base Area)": null,
+    "Hoodoo (Base Area)": {
+      "src": "https://santiampsp.org/wx/weather16.jpg",
+      "link": "https://hoodoo.com/the-mountain/webcams/"
+    },
     "Willamette Pass (Base Area)": {
       "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
       "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
@@ -1710,7 +1764,7 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Tue, 15 Dec 2026 20:32:02 GMT"
+      "last_modified": "Tue, 15 Dec 2026 21:01:35 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
@@ -1718,7 +1772,7 @@
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Tue, 15 Dec 2026 20:31:39 GMT"
+      "last_modified": "Tue, 15 Dec 2026 21:01:19 GMT"
     }
   },
   "gfs_snowfall": {
