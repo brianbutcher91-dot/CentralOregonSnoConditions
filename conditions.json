@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:31:01.532114+00:00",
+  "generated_at": "2026-12-15T21:47:15.653865+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 10.0,
-        "wind_direction_deg": 270,
+        "wind_speed_mph": 8,
+        "wind_direction_deg": 290,
         "snow_level_ft": 2599,
         "temp_f": 27
       },
@@ -2155,8 +2155,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "This Afternoon",
-          "startTime": "2026-12-15T13:00:00-08:00",
+          "name": "Today",
+          "startTime": "2026-12-15T11:00:00-08:00",
           "endTime": "2026-12-15T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 39,
@@ -2166,13 +2166,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "3 mph",
-          "windDirection": "S",
+          "windSpeed": "5 mph",
+          "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 39, with temperatures falling to around 31 in the afternoon. South wind around 3 mph.",
+          "detailedForecast": "Sunny. High near 39, with temperatures falling to around 31 in the afternoon. Southwest wind around 5 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3045
+          "snowLevelFt": 2808
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 27,
-      "wind_speed_mph": 10.0,
-      "wind_direction_deg": 270,
+      "wind_speed_mph": 8,
+      "wind_direction_deg": 290,
       "snow_level_ft": 2599,
       "precip_chance_today": 0,
-      "snowfall_12h_in": 1.7,
-      "snowfall_24h_in": 1.4,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-12T21:31:51.543265+00:00",
-        "precip_in": 3
-      },
-      {
         "time": "2026-12-12T22:45:24.306085+00:00",
         "precip_in": 3
       },
@@ -4219,7 +4215,7 @@
       "snow_depth_in_date": "2026-12-14",
       "swe_in": 0.7,
       "swe_in_date": "2026-12-14",
-      "change_12h_in": -1,
+      "change_12h_in": 0,
       "change_24h_in": 0
     }
   },
@@ -4646,24 +4642,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "25 &#176F",
-      "Wind": "West @ 10 MPH",
-      "Snow depth": "13.9\"",
-      "Humidity": "100 %",
-      "Barometer": "30.06\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "15.4\"",
-        "Min": "9.7\"",
-        "1 Hr": "0.0\"",
-        "3 Hr": "-0.3\"",
-        "6 Hr": "-0.7\"",
-        "12 Hr": "1.7\"",
-        "24 Hr": "1.4\""
-      },
-      "season_total_in": 36.9
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4703,8 +4685,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 15, 2026, 1:22 pm",
-      "time": 1797369742000,
+      "date": "December 15, 2026, 1:34 pm",
+      "time": 1797370462000,
       "current_weather": "Mostly Sunny",
       "current_temperature": "38",
       "forecast": [
@@ -4872,15 +4854,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Tue, 15 Dec 2026 21:01:35 GMT"
+      "last_modified": "Tue, 15 Dec 2026 21:31:45 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Tue, 15 Dec 2026 21:01:47 GMT"
+      "last_modified": "Tue, 15 Dec 2026 21:32:05 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Tue, 15 Dec 2026 21:01:19 GMT"
+      "last_modified": "Tue, 15 Dec 2026 21:31:40 GMT"
     }
   },
   "gfs_snowfall": {
