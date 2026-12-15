@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:16:06.327661+00:00",
+  "generated_at": "2026-12-15T23:31:29.516016+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 5,
-        "wind_direction_deg": 280,
+        "wind_speed_mph": 14.0,
+        "wind_direction_deg": 225,
         "snow_level_ft": 2808,
         "temp_f": 28
       },
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-15T13:00:00-08:00",
+          "startTime": "2026-12-15T14:00:00-08:00",
           "endTime": "2026-12-15T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 30,
@@ -1251,7 +1251,7 @@
           "shortForecast": "Mostly Sunny",
           "detailedForecast": "Mostly sunny. High near 30, with temperatures falling to around 25 in the afternoon. South southwest wind around 6 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2940
+          "snowLevelFt": 3097
         },
         {
           "number": 2,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-15T13:00:00-08:00",
+          "startTime": "2026-12-15T15:00:00-08:00",
           "endTime": "2026-12-15T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 39,
@@ -2166,11 +2166,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "3 mph",
+          "windSpeed": "2 mph",
           "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 39, with temperatures falling to around 31 in the afternoon. South wind around 3 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "shortForecast": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 31 in the afternoon. South wind around 2 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3045
         },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 28,
-      "wind_speed_mph": 5,
-      "wind_direction_deg": 280,
+      "wind_speed_mph": 14.0,
+      "wind_direction_deg": 225,
       "snow_level_ft": 2808,
       "precip_chance_today": 0,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 1.1,
+      "snowfall_24h_in": 1.6,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3300,14 +3300,6 @@
         "wind_direction_deg": 276.2,
         "precip_in": null,
         "period": "historical"
-      },
-      {
-        "time": "2026-12-15T16:00:00+00:00",
-        "temp_f": 17.0,
-        "wind_speed_mph": 32.2,
-        "wind_direction_deg": 270,
-        "precip_in": 0.0,
-        "period": "forecast"
       },
       {
         "time": "2026-12-15T17:00:00+00:00",
@@ -4196,7 +4188,7 @@
       "swe_in": 4.4,
       "swe_in_date": "2026-12-14",
       "change_12h_in": 1,
-      "change_24h_in": 2
+      "change_24h_in": 3
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
       "snow_depth_in": 5,
@@ -4204,7 +4196,7 @@
       "swe_in": 1.4,
       "swe_in_date": "2026-12-14",
       "change_12h_in": 1,
-      "change_24h_in": 1
+      "change_24h_in": 2
     },
     "Santiam / Hoodoo (Hogg Pass)": {
       "snow_depth_in": 14,
@@ -4328,7 +4320,7 @@
     "weather": {
       "current": {
         "temperature": 23,
-        "weather_icon": "dor-mostlycloudy"
+        "weather_icon": "dor-cloudy"
       },
       "forecast": [
         {
@@ -4341,8 +4333,8 @@
           "day": "Tuesday",
           "temperature_high": 30,
           "temperature_low": 20,
-          "precipitation_high": 67,
-          "precipitation_low": 67,
+          "precipitation_high": 69,
+          "precipitation_low": 69,
           "wind_speed": 19,
           "wind_direction": "WSW"
         },
@@ -4461,10 +4453,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "25.38",
-            "timestamp": "2026-12-15T14:00:00.000Z"
+            "depth": "24.35",
+            "timestamp": "2026-12-15T15:00:00.000Z"
           },
-          "temperature": "23.13",
+          "temperature": "22.63",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4485,15 +4477,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T14:00:00.000Z"
+            "timestamp": "2026-12-15T15:00:00.000Z"
           },
-          "temperature": "21.63",
+          "temperature": "27",
           "wind": {
-            "low": "17.41",
-            "high": "29.98",
+            "low": "15.08",
+            "high": "34.23",
             "current": null,
-            "average": "17.41",
-            "direction": "WSW"
+            "average": "15.08",
+            "direction": "W"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4508,14 +4500,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T14:00:00.000Z"
+            "timestamp": "2026-12-15T15:00:00.000Z"
           },
-          "temperature": "18.69",
+          "temperature": "19.08",
           "wind": {
-            "low": "10.35",
-            "high": "18.57",
+            "low": "7.11",
+            "high": "17.67",
             "current": null,
-            "average": "10.35",
+            "average": "7.11",
             "direction": "WSW"
           },
           "humidity": "0",
@@ -4531,15 +4523,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T14:00:00.000Z"
+            "timestamp": "2026-12-15T15:00:00.000Z"
           },
-          "temperature": "22.53",
+          "temperature": "32.07",
           "wind": {
-            "low": "13.97",
-            "high": "34.23",
+            "low": "17.72",
+            "high": "32.66",
             "current": null,
-            "average": "13.97",
-            "direction": "WSW"
+            "average": "17.72",
+            "direction": "W"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4554,15 +4546,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T14:00:00.000Z"
+            "timestamp": "2026-12-15T15:00:00.000Z"
           },
-          "temperature": "19.03",
+          "temperature": "20.46",
           "wind": {
-            "low": "7.453",
-            "high": "16.33",
+            "low": "6.827",
+            "high": "16.78",
             "current": null,
-            "average": "7.453",
-            "direction": "S"
+            "average": "6.827",
+            "direction": "NNW"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4646,10 +4638,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "25 &#176F",
+      "Wind": "SW @ 14 MPH",
+      "Snow depth": "14.0\"",
+      "Humidity": "100 %",
+      "Barometer": "30.04\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "15.4\"",
+        "Min": "9.7\"",
+        "1 Hr": "1.4\"",
+        "3 Hr": "0.0\"",
+        "6 Hr": "-0.1\"",
+        "12 Hr": "1.1\"",
+        "24 Hr": "1.6\""
+      },
+      "season_total_in": 36.9
     },
     "webcams": {
       "Base Area": {
@@ -4689,8 +4695,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 15, 2026, 2:58 pm",
-      "time": 1797375503000,
+      "date": "December 15, 2026, 3:10 pm",
+      "time": 1797376221000,
       "current_weather": "Mostly Sunny",
       "current_temperature": "34",
       "forecast": [
