@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:30:42.991812+00:00",
+  "generated_at": "2026-12-16T15:45:35.318269+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-16T07:00:00-08:00",
+          "startTime": "2026-12-16T06:00:00-08:00",
           "endTime": "2026-12-16T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 47,
@@ -2172,7 +2172,7 @@
           "shortForecast": "Mostly Sunny then Chance Rain And Snow",
           "detailedForecast": "A chance of rain and snow after 1pm. Mostly sunny. High near 47, with temperatures falling to around 41 in the afternoon. South wind 6 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
           "precipitationAmountIn": 0.01,
-          "snowLevelFt": 2232
+          "snowLevelFt": 2336
         },
         {
           "number": 2,
@@ -4339,10 +4339,10 @@
           "weather_icon": "dor-snow",
           "id": 1797451200,
           "day": "Wednesday",
-          "temperature_high": 39,
+          "temperature_high": 36,
           "temperature_low": 17,
-          "precipitation_high": 69,
-          "precipitation_low": 69,
+          "precipitation_high": 70,
+          "precipitation_low": 70,
           "wind_speed": 13,
           "wind_direction": "WSW"
         },
@@ -4703,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 16, 2026, 6:58 am",
-      "time": 1797433104000,
+      "date": "December 16, 2026, 7:10 am",
+      "time": 1797433816000,
       "current_weather": "Slight Chance Snow then Snow",
       "current_temperature": "27",
       "forecast": [
@@ -4848,7 +4848,12 @@
       "Lifts Open": "0/6",
       "Trails Open": "0/30"
     },
-    "webcams": {}
+    "webcams": {
+      "Base Area": {
+        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+      }
+    }
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4859,10 +4864,13 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": null
+    "Willamette Pass (Base Area)": {
+      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+    }
   },
   "satellite": {
-    "error": "502 Server Error: Bad Gateway for url: https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif"
+    "error": "HTTPSConnectionPool(host='cdn.star.nesdis.noaa.gov', port=443): Max retries exceeded with url: /GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
   },
   "gfs_snowfall": {
     "path": "gfs_snowfall_pnw.gif",
