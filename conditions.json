@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:01:35.659805+00:00",
+  "generated_at": "2026-12-16T03:17:30.460322+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -621,7 +621,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-15T18:00:00-08:00",
+          "startTime": "2026-12-15T19:00:00-08:00",
           "endTime": "2026-12-16T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 19,
@@ -631,13 +631,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "1 to 5 mph",
+          "windSpeed": "5 mph",
           "windDirection": "ESE",
-          "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Widespread Frost",
-          "detailedForecast": "Widespread frost and patchy fog before 2am. Mostly cloudy. Low around 19, with temperatures rising to around 24 overnight. East southeast wind 1 to 5 mph.",
+          "detailedForecast": "Widespread frost before 2am. Mostly cloudy. Low around 19, with temperatures rising to around 24 overnight. East southeast wind around 5 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2310
+          "snowLevelFt": 2205
         },
         {
           "number": 2,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 2,
-        "wind_direction_deg": 80,
+        "wind_speed_mph": 11.0,
+        "wind_direction_deg": 202.5,
         "snow_level_ft": 2205,
         "temp_f": 20
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-15T18:00:00-08:00",
+          "startTime": "2026-12-15T19:00:00-08:00",
           "endTime": "2026-12-16T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 25,
@@ -2166,13 +2166,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "3 to 9 mph",
+          "windSpeed": "5 to 9 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 25. South wind 3 to 9 mph, with gusts as high as 21 mph.",
+          "detailedForecast": "Partly cloudy, with a low around 25. South wind 5 to 9 mph, with gusts as high as 21 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3045
+          "snowLevelFt": 2309
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 20,
-      "wind_speed_mph": 2,
-      "wind_direction_deg": 80,
+      "wind_speed_mph": 11.0,
+      "wind_direction_deg": 202.5,
       "snow_level_ft": 2205,
       "precip_chance_today": 0,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.6,
+      "snowfall_24h_in": 1.7,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-14T19:00:00.000Z",
-        "temp_f": 30.02,
-        "wind_speed_mph": 7.48,
-        "wind_direction_deg": 165.7,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-14T20:00:00.000Z",
         "temp_f": 28.84,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-15T19:00:00+00:00",
-        "temp_f": 19.0,
-        "wind_speed_mph": 12.7,
-        "wind_direction_deg": 300,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-15T19:00:00.000Z",
+        "temp_f": 34.89,
+        "wind_speed_mph": 13.89,
+        "wind_direction_deg": 259.5,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-15T20:00:00+00:00",
@@ -4585,14 +4577,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T18:00:00.000Z"
+            "timestamp": "2026-12-15T19:00:00.000Z"
           },
-          "temperature": "17.53",
+          "temperature": "17.32",
           "wind": {
-            "low": "26.25",
-            "high": "39.37",
+            "low": "20.66",
+            "high": "34.9",
             "current": null,
-            "average": "26.25",
+            "average": "20.66",
             "direction": "N"
           },
           "humidity": null,
@@ -4654,10 +4646,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "23 &#176F",
+      "Wind": "SSW @ 11 MPH",
+      "Snow depth": "13.5\"",
+      "Humidity": "100 %",
+      "Barometer": "30.05\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "14.8\"",
+        "Min": "9.7\"",
+        "1 Hr": "0.2\"",
+        "3 Hr": "0.1\"",
+        "6 Hr": "0.0\"",
+        "12 Hr": "-0.6\"",
+        "24 Hr": "1.7\""
+      },
+      "season_total_in": 36.9
     },
     "webcams": {
       "Base Area": {
@@ -4697,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 15, 2026, 6:49 pm",
-      "time": 1797389366000,
+      "date": "December 15, 2026, 6:58 pm",
+      "time": 1797389898000,
       "current_weather": "Partly Cloudy",
       "current_temperature": "25",
       "forecast": [
@@ -4873,7 +4879,7 @@
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Wed, 16 Dec 2026 02:32:09 GMT"
+      "last_modified": "Wed, 16 Dec 2026 03:02:07 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
