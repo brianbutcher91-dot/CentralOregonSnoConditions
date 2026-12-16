@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:16:52.387245+00:00",
+  "generated_at": "2026-12-16T14:30:48.971666+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 29.0,
+        "wind_speed_mph": 27.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 2756,
         "temp_f": 26
@@ -3087,11 +3087,11 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 26,
-      "wind_speed_mph": 29.0,
+      "wind_speed_mph": 27.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 2756,
       "precip_chance_today": 92,
-      "snowfall_12h_in": -0.4,
+      "snowfall_12h_in": -0.2,
       "snowfall_24h_in": -0.6,
       "snowfall_48h_in": null
     },
@@ -4196,14 +4196,14 @@
       "swe_in": 5.2,
       "swe_in_date": "2026-12-15",
       "change_12h_in": 0,
-      "change_24h_in": 0
+      "change_24h_in": -1
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
       "snow_depth_in": 6,
       "snow_depth_in_date": "2026-12-15",
       "swe_in": 1.6,
       "swe_in_date": "2026-12-15",
-      "change_12h_in": -1,
+      "change_12h_in": 0,
       "change_24h_in": 0
     },
     "Santiam / Hoodoo (Hogg Pass)": {
@@ -4211,8 +4211,8 @@
       "snow_depth_in_date": "2026-12-15",
       "swe_in": 3.8,
       "swe_in_date": "2026-12-15",
-      "change_12h_in": 0,
-      "change_24h_in": 1
+      "change_12h_in": -1,
+      "change_24h_in": -1
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 3,
@@ -4648,8 +4648,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "43 &#176F",
-      "Wind": "SSW @ 29 MPH",
-      "Snow depth": "13.1\"",
+      "Wind": "SSW @ 27 MPH",
+      "Snow depth": "13.3\"",
       "Humidity": "11 %",
       "Barometer": "29.94\" Hg"
     },
@@ -4657,10 +4657,10 @@
       "trend": {
         "Max": "14.6\"",
         "Min": "9.7\"",
-        "1 Hr": "0.2\"",
-        "3 Hr": "0.4\"",
-        "6 Hr": "0.3\"",
-        "12 Hr": "-0.4\"",
+        "1 Hr": "0.3\"",
+        "3 Hr": "0.1\"",
+        "6 Hr": "0.7\"",
+        "12 Hr": "-0.2\"",
         "24 Hr": "-0.6\""
       },
       "season_total_in": 38.1
@@ -4703,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 16, 2026, 6:10 am",
-      "time": 1797430235000,
+      "date": "December 16, 2026, 6:22 am",
+      "time": 1797430939000,
       "current_weather": "Slight Chance Snow then Snow",
       "current_temperature": "27",
       "forecast": [
@@ -4870,18 +4870,7 @@
     }
   },
   "satellite": {
-    "Pacific Northwest": {
-      "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Wed, 16 Dec 2026 14:01:43 GMT"
-    },
-    "North Pacific (macro)": {
-      "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Wed, 16 Dec 2026 14:02:13 GMT"
-    },
-    "Pacific US (PACUS)": {
-      "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Wed, 16 Dec 2026 14:01:28 GMT"
-    }
+    "error": "502 Server Error: Bad Gateway for url: https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif"
   },
   "gfs_snowfall": {
     "path": "gfs_snowfall_pnw.gif",
