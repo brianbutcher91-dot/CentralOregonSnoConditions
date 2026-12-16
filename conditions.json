@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T05:03:00.346046+00:00",
+  "generated_at": "2026-12-16T05:15:33.304312+00:00",
   "forecast": {
-    "error": "504 Server Error: Gateway Time-out for url: https://api.weather.gov/gridpoints/PQR/128,48/forecast"
+    "error": "500 Server Error: Internal Server Error for url: https://api.weather.gov/gridpoints/PDT/35,41/forecast"
   },
   "wind_roses": {},
   "bachelor_timeseries": {
@@ -1237,7 +1237,7 @@
           "id": 1797364800,
           "day": "Tuesday",
           "temperature_high": 30,
-          "temperature_low": 18,
+          "temperature_low": 17,
           "precipitation_high": 68,
           "precipitation_low": 68,
           "wind_speed": 19,
@@ -1382,15 +1382,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T20:00:00.000Z"
+            "timestamp": "2026-12-15T21:00:00.000Z"
           },
-          "temperature": "35.91",
+          "temperature": "36.46",
           "wind": {
-            "low": "15.57",
-            "high": "25.28",
+            "low": "16.15",
+            "high": "23.94",
             "current": null,
-            "average": "15.57",
-            "direction": "W"
+            "average": "16.15",
+            "direction": "WSW"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -1428,15 +1428,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T20:00:00.000Z"
+            "timestamp": "2026-12-15T21:00:00.000Z"
           },
-          "temperature": "35.98",
+          "temperature": "36.73",
           "wind": {
-            "low": "18.1",
-            "high": "25.5",
+            "low": "19.27",
+            "high": "23.71",
             "current": null,
-            "average": "18.1",
-            "direction": "WSW"
+            "average": "19.27",
+            "direction": "SW"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -1474,14 +1474,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-15T20:00:00.000Z"
+            "timestamp": "2026-12-15T21:00:00.000Z"
           },
-          "temperature": "17.26",
+          "temperature": "17.46",
           "wind": {
-            "low": "23.35",
-            "high": "34.67",
+            "low": "20.81",
+            "high": "30.2",
             "current": null,
-            "average": "23.35",
+            "average": "20.81",
             "direction": "NNW"
           },
           "humidity": null,
@@ -1554,11 +1554,11 @@
       "trend": {
         "Max": "14.6\"",
         "Min": "9.7\"",
-        "1 Hr": "0.4\"",
-        "3 Hr": "0.0\"",
-        "6 Hr": "0.1\"",
-        "12 Hr": "-0.1\"",
-        "24 Hr": "1.7\""
+        "1 Hr": "0.0\"",
+        "3 Hr": "-0.1\"",
+        "6 Hr": "-0.1\"",
+        "12 Hr": "-0.2\"",
+        "24 Hr": "1.8\""
       },
       "season_total_in": 36.9
     },
@@ -1600,8 +1600,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 15, 2026, 8:34 pm",
-      "time": 1797395662000,
+      "date": "December 15, 2026, 9:10 pm",
+      "time": 1797397819000,
       "current_weather": "Partly Cloudy",
       "current_temperature": "27",
       "forecast": [
