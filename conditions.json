@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:00:57.126806+00:00",
+  "generated_at": "2026-12-17T20:15:35.904401+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -313,8 +313,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "startTime": "2026-12-17T11:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-17T12:00:00-08:00",
           "endTime": "2026-12-17T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 34,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 14.0,
-        "wind_direction_deg": 225,
+        "wind_speed_mph": 16.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 4042,
         "temp_f": 36
       },
@@ -1541,8 +1541,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "startTime": "2026-12-17T11:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-17T12:00:00-08:00",
           "endTime": "2026-12-17T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -1553,12 +1553,12 @@
             "value": 7
           },
           "windSpeed": "3 mph",
-          "windDirection": "SW",
+          "windDirection": "WSW",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. Southwest wind around 3 mph.",
+          "detailedForecast": "Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. West southwest wind around 3 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3990
+          "snowLevelFt": 4147
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 36,
-      "wind_speed_mph": 14.0,
-      "wind_direction_deg": 225,
+      "wind_speed_mph": 16.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 4042,
       "precip_chance_today": 5,
-      "snowfall_12h_in": -0.7,
-      "snowfall_24h_in": 2.0,
+      "snowfall_12h_in": -0.8,
+      "snowfall_24h_in": 1.8,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-16T12:00:00.000Z",
-        "temp_f": 32.29,
-        "wind_speed_mph": 8.5,
-        "wind_direction_deg": 346.9,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-16T13:00:00.000Z",
         "temp_f": 29.58,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-17T12:00:00+00:00",
-        "temp_f": 22.0,
-        "wind_speed_mph": 10.4,
-        "wind_direction_deg": 270,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-17T12:00:00.000Z",
+        "temp_f": 28.71,
+        "wind_speed_mph": 27.29,
+        "wind_direction_deg": 215.1,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-17T13:00:00+00:00",
@@ -4198,7 +4190,38 @@
     ]
   },
   "snotel": {
-    "error": "500 Server Error: Internal Server Error for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=526%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 21,
+      "snow_depth_in_date": "2026-12-16",
+      "swe_in": 5.4,
+      "swe_in_date": "2026-12-16",
+      "change_12h_in": -1,
+      "change_24h_in": 1
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 8,
+      "snow_depth_in_date": "2026-12-16",
+      "swe_in": 1.7,
+      "swe_in_date": "2026-12-16",
+      "change_12h_in": -1,
+      "change_24h_in": 1
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 18,
+      "snow_depth_in_date": "2026-12-16",
+      "swe_in": 4.2,
+      "swe_in_date": "2026-12-16",
+      "change_12h_in": 0,
+      "change_24h_in": 2
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 3,
+      "snow_depth_in_date": "2026-12-16",
+      "swe_in": 0.8,
+      "swe_in_date": "2026-12-16",
+      "change_12h_in": 0,
+      "change_24h_in": 1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4316,10 +4339,10 @@
           "weather_icon": "dor-mostlycloudy",
           "id": 1797537600,
           "day": "Thursday",
-          "temperature_high": 31,
+          "temperature_high": 30,
           "temperature_low": 21,
-          "precipitation_high": 75,
-          "precipitation_low": 75,
+          "precipitation_high": 79,
+          "precipitation_low": 79,
           "wind_speed": 9,
           "wind_direction": "WSW"
         },
@@ -4462,14 +4485,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-17T11:00:00.000Z"
+            "timestamp": "2026-12-17T12:00:00.000Z"
           },
-          "temperature": "29.84",
+          "temperature": "30.11",
           "wind": {
-            "low": "23.47",
-            "high": "41.16",
+            "low": "21.24",
+            "high": "35.34",
             "current": null,
-            "average": "23.47",
+            "average": "21.24",
             "direction": "WSW"
           },
           "humidity": null,
@@ -4554,14 +4577,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-17T11:00:00.000Z"
+            "timestamp": "2026-12-17T12:00:00.000Z"
           },
-          "temperature": "15.07",
+          "temperature": "15.44",
           "wind": {
-            "low": "40.74",
-            "high": "64.2",
+            "low": "38.89",
+            "high": "57.49",
             "current": null,
-            "average": "40.74",
+            "average": "38.89",
             "direction": "NW"
           },
           "humidity": null,
@@ -4625,7 +4648,7 @@
   "hoodoo": {
     "weather": {
       "Temperature": "29 &#176F",
-      "Wind": "SW @ 14 MPH",
+      "Wind": "WSW @ 16 MPH",
       "Snow depth": "14.9\"",
       "Humidity": "100 %",
       "Barometer": "30.16\" Hg"
@@ -4635,10 +4658,10 @@
         "Max": "15.9\"",
         "Min": "11.9\"",
         "1 Hr": "-0.3\"",
-        "3 Hr": "-0.4\"",
+        "3 Hr": "-0.5\"",
         "6 Hr": "-0.5\"",
-        "12 Hr": "-0.7\"",
-        "24 Hr": "2.0\""
+        "12 Hr": "-0.8\"",
+        "24 Hr": "1.8\""
       },
       "season_total_in": 40.8
     },
@@ -4680,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 17, 2026, 11:49 am",
-      "time": 1797536962000,
+      "date": "December 17, 2026, 12:13 pm",
+      "time": 1797538404000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "38",
       "forecast": [
@@ -4849,11 +4872,11 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Thu, 17 Dec 2026 19:31:44 GMT"
+      "last_modified": "Thu, 17 Dec 2026 20:01:58 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Thu, 17 Dec 2026 19:32:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 20:02:08 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
