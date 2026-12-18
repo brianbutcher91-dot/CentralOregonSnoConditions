@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:15:40.840094+00:00",
+  "generated_at": "2026-12-18T14:30:26.188023+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 16,
-        "wind_direction_deg": 250,
+        "wind_speed_mph": 30.0,
+        "wind_direction_deg": 225,
         "snow_level_ft": 6664,
         "temp_f": 35
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 35,
-      "wind_speed_mph": 16,
-      "wind_direction_deg": 250,
+      "wind_speed_mph": 30.0,
+      "wind_direction_deg": 225,
       "snow_level_ft": 6664,
       "precip_chance_today": 98,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 1.6,
+      "snowfall_24h_in": 1.3,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3944,10 +3944,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-15T14:30:24.199520+00:00",
-        "precip_in": 3
-      },
-      {
         "time": "2026-12-15T15:30:45.220148+00:00",
         "precip_in": 5
       },
@@ -4202,7 +4198,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7f1859700860>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 20,
+      "snow_depth_in_date": "2026-12-17",
+      "swe_in": 5.4,
+      "swe_in_date": "2026-12-17",
+      "change_12h_in": 0,
+      "change_24h_in": -1
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 7,
+      "snow_depth_in_date": "2026-12-17",
+      "swe_in": 1.8,
+      "swe_in_date": "2026-12-17",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 17,
+      "snow_depth_in_date": "2026-12-17",
+      "swe_in": 4.3,
+      "swe_in_date": "2026-12-17",
+      "change_12h_in": 2,
+      "change_24h_in": 1
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 3,
+      "snow_depth_in_date": "2026-12-17",
+      "swe_in": 0.8,
+      "swe_in_date": "2026-12-17",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4627,10 +4654,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "32 &#176F",
+      "Wind": "SW @ 30 MPH",
+      "Snow depth": "16.7\"",
+      "Humidity": "100 %",
+      "Barometer": "30.00\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "16.9\"",
+        "Min": "12.4\"",
+        "1 Hr": "0.1\"",
+        "3 Hr": "0.6\"",
+        "6 Hr": "1.9\"",
+        "12 Hr": "1.6\"",
+        "24 Hr": "1.3\""
+      },
+      "season_total_in": 40.8
     },
     "webcams": {
       "Base Area": {
@@ -4670,8 +4711,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 18, 2026, 6:10 am",
-      "time": 1797603024000,
+      "date": "December 18, 2026, 6:19 am",
+      "time": 1797603561000,
       "current_weather": "Rain/Snow Likely",
       "current_temperature": "34",
       "forecast": [
@@ -4811,7 +4852,7 @@
       "7 Day": "13\u201d",
       "Base Depth": "5\u201d",
       "Season Total": "25.1\u201d",
-      "Lifts Open": "3/6",
+      "Lifts Open": "4/6",
       "Trails Open": "4/30"
     },
     "webcams": {
