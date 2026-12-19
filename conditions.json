@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:01:53.949268+00:00",
+  "generated_at": "2026-12-19T23:15:25.898803+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-19T14:00:00-08:00",
+          "startTime": "2026-12-19T15:00:00-08:00",
           "endTime": "2026-12-19T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 35,
@@ -329,7 +329,7 @@
           "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium",
           "shortForecast": "Light Snow",
           "detailedForecast": "Snow. Cloudy. High near 35, with temperatures falling to around 31 in the afternoon. West wind around 7 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-          "precipitationAmountIn": 0.22,
+          "precipitationAmountIn": 0.17,
           "snowLevelFt": 6587
         },
         {
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 12.0,
+        "wind_speed_mph": 11.0,
         "wind_direction_deg": 270,
         "snow_level_ft": 5038,
         "temp_f": 32
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 12.0,
+      "wind_speed_mph": 11.0,
       "wind_direction_deg": 270,
       "snow_level_ft": 5038,
       "precip_chance_today": 99,
-      "snowfall_12h_in": 1.5,
-      "snowfall_24h_in": 4.5,
+      "snowfall_12h_in": 2.3,
+      "snowfall_24h_in": 7.0,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3944,10 +3944,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-16T23:02:16.311105+00:00",
-        "precip_in": 1
-      },
-      {
         "time": "2026-12-17T00:15:36.034810+00:00",
         "precip_in": 1
       },
@@ -4198,7 +4194,7 @@
     ]
   },
   "snotel": {
-    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "error": "500 Server Error: Internal Server Error for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=526%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-17+11%3A18&endDate=2026-12-20+11%3A18"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4554,15 +4550,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-19T14:00:00.000Z"
+            "timestamp": "2026-12-19T15:00:00.000Z"
           },
-          "temperature": "29.98",
+          "temperature": "29.81",
           "wind": {
-            "low": "33.52",
-            "high": "66.66",
+            "low": "22.9",
+            "high": "59.06",
             "current": null,
-            "average": "33.52",
-            "direction": "NW"
+            "average": "22.9",
+            "direction": "WNW"
           },
           "humidity": null,
           "display_name": "Summit",
@@ -4625,20 +4621,20 @@
   "hoodoo": {
     "weather": {
       "Temperature": "30 &#176F",
-      "Wind": "West @ 12 MPH",
-      "Snow depth": "19.2\"",
+      "Wind": "West @ 11 MPH",
+      "Snow depth": "20.8\"",
       "Humidity": "100 %",
-      "Barometer": "29.74\" Hg"
+      "Barometer": "29.73\" Hg"
     },
     "snow_totals": {
       "trend": {
-        "Max": "21.9\"",
+        "Max": "22.7\"",
         "Min": "12.2\"",
-        "1 Hr": "-2.3\"",
-        "3 Hr": "-1.6\"",
-        "6 Hr": "-1.0\"",
-        "12 Hr": "1.5\"",
-        "24 Hr": "4.5\""
+        "1 Hr": "0.7\"",
+        "3 Hr": "1.2\"",
+        "6 Hr": "1.7\"",
+        "12 Hr": "2.3\"",
+        "24 Hr": "7.0\""
       },
       "season_total_in": 42.5
     },
@@ -4853,7 +4849,7 @@
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sat, 19 Dec 2026 23:01:56 GMT"
+      "last_modified": "Sat, 19 Dec 2026 23:01:55 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
