@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:45:27.658940+00:00",
+  "generated_at": "2026-12-19T20:59:53.001238+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 9.0,
+        "wind_speed_mph": 16.0,
         "wind_direction_deg": 225,
         "snow_level_ft": 5563,
         "temp_f": 34
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 34,
-      "wind_speed_mph": 9.0,
+      "wind_speed_mph": 16.0,
       "wind_direction_deg": 225,
       "snow_level_ft": 5563,
       "precip_chance_today": 99,
-      "snowfall_12h_in": 1.2,
-      "snowfall_24h_in": 4.6,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-16T20:47:28.128408+00:00",
-        "precip_in": 1
-      },
-      {
         "time": "2026-12-16T22:02:03.699894+00:00",
         "precip_in": 1
       },
@@ -4339,10 +4335,10 @@
           "weather_icon": "dor-snow",
           "id": 1797710400,
           "day": "Saturday",
-          "temperature_high": 35,
+          "temperature_high": 37,
           "temperature_low": 30,
-          "precipitation_high": 95,
-          "precipitation_low": 95,
+          "precipitation_high": 94,
+          "precipitation_low": 94,
           "wind_speed": 15,
           "wind_direction": "SW"
         },
@@ -4414,11 +4410,11 @@
           "weather_icon": "dor-snow",
           "id": 1798142400,
           "day": "Thursday",
-          "temperature_high": 28,
-          "temperature_low": 23,
+          "temperature_high": 26,
+          "temperature_low": 22,
           "precipitation_high": 99,
           "precipitation_low": 99,
-          "wind_speed": 15,
+          "wind_speed": 11,
           "wind_direction": "SSW"
         },
         {
@@ -4429,12 +4425,12 @@
           "weather_icon": "dor-snow",
           "id": 1798228800,
           "day": "Friday",
-          "temperature_high": 26,
-          "temperature_low": 12,
-          "precipitation_high": 91,
-          "precipitation_low": 91,
-          "wind_speed": 4,
-          "wind_direction": "NW"
+          "temperature_high": 27,
+          "temperature_low": 14,
+          "precipitation_high": 92,
+          "precipitation_low": 92,
+          "wind_speed": 10,
+          "wind_direction": "WSW"
         },
         {
           "date": "2026-12-26",
@@ -4444,12 +4440,12 @@
           "weather_icon": "dor-snow",
           "id": 1798315200,
           "day": "Saturday",
-          "temperature_high": 31,
+          "temperature_high": 28,
           "temperature_low": 15,
-          "precipitation_high": 94,
-          "precipitation_low": 94,
-          "wind_speed": 12,
-          "wind_direction": "SSE"
+          "precipitation_high": 97,
+          "precipitation_low": 97,
+          "wind_speed": 11,
+          "wind_direction": "ENE"
         }
       ],
       "sensors": {
@@ -4647,20 +4643,17 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "30 &#176F",
-      "Wind": "SW @ 9 MPH",
-      "Snow depth": "19.6\"",
+      "Temperature": "31 &#176F",
+      "Wind": "SW @ 16 MPH",
+      "Snow depth": "19.7\"",
       "Humidity": "100 %",
-      "Barometer": "29.75\" Hg"
+      "Barometer": "29.73\" Hg",
+      "Rain Gauge": "2.20\""
     },
     "snow_totals": {
       "trend": {
         "Max": "21.1\"",
-        "Min": "12.2\"",
-        "3 Hr": "0.3\"",
-        "6 Hr": "-1.2\"",
-        "12 Hr": "1.2\"",
-        "24 Hr": "4.6\""
+        "Min": "12.2\""
       },
       "season_total_in": 42.5
     },
@@ -4702,10 +4695,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 19, 2026, 12:34 pm",
-      "time": 1797712460000,
+      "date": "December 19, 2026, 12:58 pm",
+      "time": 1797713903000,
       "current_weather": "Rain/Snow",
-      "current_temperature": "43",
+      "current_temperature": "44",
       "forecast": [
         {
           "day": "Saturday",
