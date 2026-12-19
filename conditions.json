@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T08:31:02.998344+00:00",
+  "generated_at": "2026-12-19T08:45:28.339524+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-18T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-19T00:00:00-08:00",
           "endTime": "2026-12-19T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 28,
@@ -19,10 +19,10 @@
           },
           "windSpeed": "25 to 31 mph",
           "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,100?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium",
           "shortForecast": "Snow",
           "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 32 overnight. West wind 25 to 31 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
-          "precipitationAmountIn": 0.42,
+          "precipitationAmountIn": 0.36,
           "snowLevelFt": 6036
         },
         {
@@ -313,8 +313,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-18T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-19T00:00:00-08:00",
           "endTime": "2026-12-19T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 31,
@@ -326,10 +326,10 @@
           },
           "windSpeed": "18 to 23 mph",
           "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,90?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium",
           "shortForecast": "Light Snow",
           "detailedForecast": "Snow. Cloudy. Low around 31, with temperatures rising to around 34 overnight. West wind 18 to 23 mph, with gusts as high as 53 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
-          "precipitationAmountIn": 0.35,
+          "precipitationAmountIn": 0.31,
           "snowLevelFt": 6010
         },
         {
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 17,
-        "wind_direction_deg": 260,
+        "wind_speed_mph": 25.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 4908,
         "temp_f": 35
       },
@@ -927,8 +927,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-18T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-19T00:00:00-08:00",
           "endTime": "2026-12-19T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 31,
@@ -940,10 +940,10 @@
           },
           "windSpeed": "24 mph",
           "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,80?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium",
           "shortForecast": "Rain And Snow",
           "detailedForecast": "Rain and snow. Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. Southwest wind around 24 mph, with gusts as high as 41 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
-          "precipitationAmountIn": 0.22,
+          "precipitationAmountIn": 0.19,
           "snowLevelFt": 6824
         },
         {
@@ -1848,8 +1848,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-18T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-19T00:00:00-08:00",
           "endTime": "2026-12-19T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 33,
@@ -1864,7 +1864,7 @@
           "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium",
           "shortForecast": "Rain And Snow Likely",
           "detailedForecast": "Rain and snow likely. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. Southwest wind around 6 mph, with gusts as high as 20 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "precipitationAmountIn": 0.12,
+          "precipitationAmountIn": 0.1,
           "snowLevelFt": 5905
         },
         {
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 35,
-      "wind_speed_mph": 17,
-      "wind_direction_deg": 260,
+      "wind_speed_mph": 25.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 4908,
       "precip_chance_today": 98,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 3.4,
+      "snowfall_24h_in": 3.4,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4190,7 +4190,34 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7fb656d82090>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 17,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 5.4,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": -2,
+      "change_24h_in": -3
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 5,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 2.0,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": -1,
+      "change_24h_in": -2
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 19,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 5.1,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": 1,
+      "change_24h_in": 2
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "change_12h_in": -1,
+      "change_24h_in": -1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4324,11 +4351,11 @@
           "id": 1797796800,
           "day": "Sunday",
           "temperature_high": 44,
-          "temperature_low": 17,
+          "temperature_low": 19,
           "precipitation_high": 86,
           "precipitation_low": 86,
           "wind_speed": 23,
-          "wind_direction": "W"
+          "wind_direction": "WSW"
         },
         {
           "date": "2026-12-21",
@@ -4338,12 +4365,12 @@
           "weather_icon": "dor-snow",
           "id": 1797883200,
           "day": "Monday",
-          "temperature_high": 17,
+          "temperature_high": 18,
           "temperature_low": 14,
-          "precipitation_high": 97,
-          "precipitation_low": 97,
-          "wind_speed": 21,
-          "wind_direction": "WSW"
+          "precipitation_high": 96,
+          "precipitation_low": 96,
+          "wind_speed": 24,
+          "wind_direction": "W"
         },
         {
           "date": "2026-12-22",
@@ -4615,10 +4642,23 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "30 &#176F",
+      "Wind": "WSW @ 25 MPH",
+      "Snow depth": "17.8\"",
+      "Humidity": "100 %",
+      "Barometer": "29.90\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "18.5\"",
+        "Min": "12.2\"",
+        "3 Hr": "3.0\"",
+        "6 Hr": "4.6\"",
+        "12 Hr": "3.4\"",
+        "24 Hr": "3.4\""
+      },
+      "season_total_in": 40.8
     },
     "webcams": {
       "Base Area": {
@@ -4658,8 +4698,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 19, 2026, 12:19 am",
-      "time": 1797668368000,
+      "date": "December 19, 2026, 12:28 am",
+      "time": 1797668904000,
       "current_weather": "Rain/Snow",
       "current_temperature": "40",
       "forecast": [
