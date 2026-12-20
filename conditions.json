@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:31:38.765510+00:00",
+  "generated_at": "2026-12-20T00:35:07.227457+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -1849,7 +1849,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-19T15:00:00-08:00",
+          "startTime": "2026-12-19T16:00:00-08:00",
           "endTime": "2026-12-19T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 38,
@@ -1863,9 +1863,9 @@
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
           "shortForecast": "Patchy Fog",
-          "detailedForecast": "Patchy fog and rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 34 in the afternoon. Southwest wind around 2 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "precipitationAmountIn": 0.04,
-          "snowLevelFt": 6377
+          "detailedForecast": "Patchy fog and rain and snow. Cloudy. High near 38, with temperatures falling to around 34 in the afternoon. Southwest wind around 2 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
+          "precipitationAmountIn": 0.03,
+          "snowLevelFt": 6141
         },
         {
           "number": 2,
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-19T15:00:00-08:00",
+          "startTime": "2026-12-19T16:00:00-08:00",
           "endTime": "2026-12-19T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 44,
@@ -2477,9 +2477,9 @@
           "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "shortForecast": "Light Rain",
-          "detailedForecast": "Rain. Cloudy. High near 44, with temperatures falling to around 39 in the afternoon. Northwest wind around 2 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "precipitationAmountIn": 0.08,
-          "snowLevelFt": 6271
+          "detailedForecast": "Rain. Cloudy. High near 44, with temperatures falling to around 39 in the afternoon. Northwest wind around 2 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "precipitationAmountIn": 0.05,
+          "snowLevelFt": 6168
         },
         {
           "number": 2,
@@ -4190,7 +4190,38 @@
     ]
   },
   "snotel": {
-    "error": "502 Server Error: Bad Gateway for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 17,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 5.4,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": -3,
+      "change_24h_in": -4
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 5,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 2.0,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": -1,
+      "change_24h_in": -1
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 19,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 5.1,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": 3,
+      "change_24h_in": 7
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 2,
+      "snow_depth_in_date": "2026-12-18",
+      "swe_in": 0.8,
+      "swe_in_date": "2026-12-18",
+      "change_12h_in": -1,
+      "change_24h_in": -1
+    }
   },
   "odot_cams": {
     "Century Drive": [
