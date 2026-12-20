@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:31:27.916215+00:00",
+  "generated_at": "2026-12-20T22:45:26.290203+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 35.0,
+        "wind_speed_mph": 43.0,
         "wind_direction_deg": 157.5,
         "snow_level_ft": 6089,
         "temp_f": 40
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 40,
-      "wind_speed_mph": 35.0,
+      "wind_speed_mph": 43.0,
       "wind_direction_deg": 157.5,
       "snow_level_ft": 6089,
       "precip_chance_today": 97,
       "snowfall_12h_in": -0.8,
-      "snowfall_24h_in": 4.6,
+      "snowfall_24h_in": 4.7,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4190,7 +4190,7 @@
     ]
   },
   "snotel": {
-    "error": "500 Server Error: Internal Server Error for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=671%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
+    "error": "503 Server Error: Service Unavailable for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=815%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-18+10%3A46&endDate=2026-12-21+10%3A46"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4310,8 +4310,8 @@
           "day": "Sunday",
           "temperature_high": 41,
           "temperature_low": 21,
-          "precipitation_high": 65,
-          "precipitation_low": 65,
+          "precipitation_high": 71,
+          "precipitation_low": 71,
           "wind_speed": 24,
           "wind_direction": "WSW"
         },
@@ -4617,20 +4617,20 @@
   "hoodoo": {
     "weather": {
       "Temperature": "35 &#176F",
-      "Wind": "SSE @ 35 MPH",
+      "Wind": "SSE @ 43 MPH",
       "Snow depth": "23.8\"",
       "Humidity": "77 %",
-      "Barometer": "28.96\" Hg"
+      "Barometer": "28.95\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "25.4\"",
         "Min": "12.2\"",
         "1 Hr": "0.0\"",
-        "3 Hr": "-0.2\"",
-        "6 Hr": "-1.2\"",
+        "3 Hr": "0.1\"",
+        "6 Hr": "-1.0\"",
         "12 Hr": "-0.8\"",
-        "24 Hr": "4.6\""
+        "24 Hr": "4.7\""
       },
       "season_total_in": 47.2
     },
