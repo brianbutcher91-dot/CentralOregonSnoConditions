@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:01:51.511757+00:00",
+  "generated_at": "2026-12-20T06:15:24.830406+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 22.0,
-        "wind_direction_deg": 202.5,
+        "wind_speed_mph": 2,
+        "wind_direction_deg": 240,
         "snow_level_ft": 4671,
         "temp_f": 32
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-19T21:00:00-08:00",
+          "startTime": "2026-12-19T22:00:00-08:00",
           "endTime": "2026-12-20T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 35,
@@ -2164,15 +2164,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 89
+            "value": 67
           },
           "windSpeed": "2 to 9 mph",
-          "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,70?size=medium",
-          "shortForecast": "Light Rain",
-          "detailedForecast": "Rain before 4am. Mostly cloudy. Low around 35, with temperatures rising to around 39 overnight. Northwest wind 2 to 9 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "precipitationAmountIn": 0.09,
-          "snowLevelFt": 6639
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium",
+          "shortForecast": "Light Rain Likely",
+          "detailedForecast": "Rain likely before 4am. Mostly cloudy. Low around 35, with temperatures rising to around 39 overnight. West wind 2 to 9 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+          "precipitationAmountIn": 0.07,
+          "snowLevelFt": 6822
         },
         {
           "number": 2,
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-19T21:00:00-08:00",
+          "startTime": "2026-12-19T22:00:00-08:00",
           "endTime": "2026-12-20T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 37,
@@ -2778,15 +2778,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 73
+            "value": 39
           },
           "windSpeed": "8 to 12 mph",
           "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,40?size=medium",
-          "shortForecast": "Light Rain Likely",
-          "detailedForecast": "Rain likely before 1am. Mostly cloudy, with a low around 37. South wind 8 to 12 mph, with gusts as high as 30 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
-          "precipitationAmountIn": 0.03,
-          "snowLevelFt": 7612
+          "icon": "https://api.weather.gov/icons/land/night/rain,40?size=medium",
+          "shortForecast": "Chance Light Rain",
+          "detailedForecast": "A chance of rain before 1am. Mostly cloudy, with a low around 37. South wind 8 to 12 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+          "precipitationAmountIn": 0.02,
+          "snowLevelFt": 7533
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 22.0,
-      "wind_direction_deg": 202.5,
+      "wind_speed_mph": 2,
+      "wind_direction_deg": 240,
       "snow_level_ft": 4671,
       "precip_chance_today": 100,
-      "snowfall_12h_in": 4.3,
-      "snowfall_24h_in": 7.9,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4344,7 +4344,7 @@
           "id": 1797710400,
           "day": "Saturday",
           "temperature_high": 35,
-          "temperature_low": 24,
+          "temperature_low": 25,
           "precipitation_high": 93,
           "precipitation_low": 93,
           "wind_speed": 16,
@@ -4581,14 +4581,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-19T21:00:00.000Z"
+            "timestamp": "2026-12-19T22:00:00.000Z"
           },
-          "temperature": "28.96",
+          "temperature": "28.97",
           "wind": {
-            "low": "25.33",
-            "high": "58.83",
+            "low": "23.19",
+            "high": "62.19",
             "current": null,
-            "average": "25.33",
+            "average": "23.19",
             "direction": "WNW"
           },
           "humidity": null,
@@ -4650,22 +4650,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "32 &#176F",
-      "Wind": "SSW @ 22 MPH",
-      "Snow depth": "22.3\"",
-      "Humidity": "100 %",
-      "Barometer": "29.63\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "23.4\"",
-        "Min": "12.2\"",
-        "6 Hr": "1.6\"",
-        "12 Hr": "4.3\"",
-        "24 Hr": "7.9\""
-      },
-      "season_total_in": 42.5
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
