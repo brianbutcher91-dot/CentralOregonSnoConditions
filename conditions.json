@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:31:43.824147+00:00",
+  "generated_at": "2026-12-20T19:45:23.841583+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 8,
-        "wind_direction_deg": 210,
+        "wind_speed_mph": 31.0,
+        "wind_direction_deg": 180,
         "snow_level_ft": 5827,
         "temp_f": 40
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-20T10:00:00-08:00",
+          "startTime": "2026-12-20T11:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 50,
@@ -2166,12 +2166,12 @@
             "unitCode": "wmoUnit:percent",
             "value": 92
           },
-          "windSpeed": "15 to 21 mph",
+          "windSpeed": "17 to 21 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/rain/rain,90?size=medium",
           "shortForecast": "Light Rain",
-          "detailedForecast": "Rain. Partly sunny. High near 50, with temperatures falling to around 45 in the afternoon. South wind 15 to 21 mph, with gusts as high as 41 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "precipitationAmountIn": 0.08,
+          "detailedForecast": "Rain. Partly sunny. High near 50, with temperatures falling to around 45 in the afternoon. South wind 17 to 21 mph, with gusts as high as 41 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "precipitationAmountIn": 0.07,
           "snowLevelFt": 6011
         },
         {
@@ -3087,11 +3087,11 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 40,
-      "wind_speed_mph": 8,
-      "wind_direction_deg": 210,
+      "wind_speed_mph": 31.0,
+      "wind_direction_deg": 180,
       "snow_level_ft": 5827,
       "precip_chance_today": 97,
-      "snowfall_12h_in": null,
+      "snowfall_12h_in": -0.5,
       "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
@@ -4190,7 +4190,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7f5fbc9e27b0>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 14,
+      "snow_depth_in_date": "2026-12-19",
+      "swe_in": 4.9,
+      "swe_in_date": "2026-12-19",
+      "change_12h_in": -1,
+      "change_24h_in": -3
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 4,
+      "snow_depth_in_date": "2026-12-19",
+      "swe_in": 1.8,
+      "swe_in_date": "2026-12-19",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 25,
+      "snow_depth_in_date": "2026-12-19",
+      "swe_in": 7.4,
+      "swe_in_date": "2026-12-19",
+      "change_12h_in": -1,
+      "change_24h_in": 2
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-19",
+      "swe_in": 0.6,
+      "swe_in_date": "2026-12-19",
+      "change_12h_in": -1,
+      "change_24h_in": -1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4297,7 +4328,7 @@
     "weather": {
       "current": {
         "temperature": 34,
-        "weather_icon": "dor-mostlysunny"
+        "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
         {
@@ -4310,8 +4341,8 @@
           "day": "Sunday",
           "temperature_high": 40,
           "temperature_low": 21,
-          "precipitation_high": 75,
-          "precipitation_low": 75,
+          "precipitation_high": 78,
+          "precipitation_low": 78,
           "wind_speed": 24,
           "wind_direction": "WSW"
         },
@@ -4347,8 +4378,8 @@
         },
         {
           "date": "2026-12-23",
-          "description_long": "broken clouds",
-          "description_short": "broken clouds",
+          "description_long": "overcast clouds",
+          "description_short": "overcast clouds",
           "details": "Clouds",
           "weather_icon": "dor-mostlycloudy",
           "id": 1798056000,
@@ -4615,10 +4646,23 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "38 &#176F",
+      "Wind": "South @ 31 MPH",
+      "Snow depth": "23.7\"",
+      "Humidity": "63 %",
+      "Barometer": "29.17\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "25.4\"",
+        "Min": "12.2\"",
+        "1 Hr": "-0.3\"",
+        "3 Hr": "-1.1\"",
+        "6 Hr": "-0.8\"",
+        "12 Hr": "-0.5\""
+      },
+      "season_total_in": 47.2
     },
     "webcams": {
       "Base Area": {
@@ -4658,14 +4702,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 20, 2026, 11:13 am",
-      "time": 1797794003000,
-      "current_weather": "Breezy. Sunny then Rain/Snow Likely",
+      "date": "December 20, 2026, 11:40 am",
+      "time": 1797795620000,
+      "current_weather": "Rain/Snow Likely and Breezy",
       "current_temperature": "45",
       "forecast": [
         {
           "day": "Sunday",
-          "day_forecast": "A chance of rain before 3pm, then rain likely, possibly mixed with snow.  Snow level 6100 feet. Increasing clouds, with a temperature rising to near 43 by noon, then falling to around 35 during the remainder of the day. Breezy, with a south wind 20 to 26 mph, with gusts as high as 40 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of around an inch possible. ",
+          "day_forecast": "A chance of rain before 3pm, then rain likely, possibly mixed with snow.  Snow level 6100 feet. Increasing clouds, with a temperature falling to around 35 by 5pm. Breezy, with a south wind 20 to 26 mph, with gusts as high as 40 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of around an inch possible. ",
           "night_forecast": "Snow. The snow could be heavy at times.  Widespread blowing snow, mainly before 1am. Low around 19. Blustery, with a west wind 16 to 25 mph, with gusts as high as 38 mph.  Chance of precipitation is 100%. New snow accumulation of 7 to 11 inches possible. "
         },
         {
