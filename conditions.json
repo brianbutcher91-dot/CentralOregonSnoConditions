@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:45:23.841583+00:00",
+  "generated_at": "2026-12-20T19:51:22.600831+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -4186,42 +4186,15 @@
       {
         "time": "2026-12-20T18:45:38.513069+00:00",
         "precip_in": 0
+      },
+      {
+        "time": "2026-12-20T19:51:22.762238+00:00",
+        "precip_in": 0
       }
     ]
   },
   "snotel": {
-    "Mt Bachelor area (Irish Taylor)": {
-      "snow_depth_in": 14,
-      "snow_depth_in_date": "2026-12-19",
-      "swe_in": 4.9,
-      "swe_in_date": "2026-12-19",
-      "change_12h_in": -1,
-      "change_24h_in": -3
-    },
-    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
-      "snow_depth_in": 4,
-      "snow_depth_in_date": "2026-12-19",
-      "swe_in": 1.8,
-      "swe_in_date": "2026-12-19",
-      "change_12h_in": 0,
-      "change_24h_in": 0
-    },
-    "Santiam / Hoodoo (Hogg Pass)": {
-      "snow_depth_in": 25,
-      "snow_depth_in_date": "2026-12-19",
-      "swe_in": 7.4,
-      "swe_in_date": "2026-12-19",
-      "change_12h_in": -1,
-      "change_24h_in": 2
-    },
-    "Ochocos (Ochoco Meadows)": {
-      "snow_depth_in": 0,
-      "snow_depth_in_date": "2026-12-19",
-      "swe_in": 0.6,
-      "swe_in_date": "2026-12-19",
-      "change_12h_in": -1,
-      "change_24h_in": -1
-    }
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=526%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4341,8 +4314,8 @@
           "day": "Sunday",
           "temperature_high": 40,
           "temperature_low": 21,
-          "precipitation_high": 78,
-          "precipitation_low": 78,
+          "precipitation_high": 77,
+          "precipitation_low": 77,
           "wind_speed": 24,
           "wind_direction": "WSW"
         },
