@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:31:01.501757+00:00",
+  "generated_at": "2026-12-21T19:45:22.450607+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-21T10:00:00-08:00",
+          "startTime": "2026-12-21T11:00:00-08:00",
           "endTime": "2026-12-21T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 17,
@@ -17,11 +17,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 96
           },
-          "windSpeed": "18 to 22 mph",
+          "windSpeed": "22 mph",
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,100?size=medium",
           "shortForecast": "Snow",
-          "detailedForecast": "Snow. Cloudy. High near 17, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -4. West wind 18 to 22 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+          "detailedForecast": "Snow. Cloudy. High near 17, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -4. West wind around 22 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
           "precipitationAmountIn": 0.1,
           "snowLevelFt": 1154
         },
@@ -4194,7 +4194,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7f0182ca9e80>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 18,
+      "snow_depth_in_date": "2026-12-20",
+      "swe_in": 5.7,
+      "swe_in_date": "2026-12-20",
+      "change_12h_in": 11,
+      "change_24h_in": 15
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 6,
+      "snow_depth_in_date": "2026-12-20",
+      "swe_in": 2.0,
+      "swe_in_date": "2026-12-20",
+      "change_12h_in": 3,
+      "change_24h_in": 5
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 27,
+      "snow_depth_in_date": "2026-12-20",
+      "swe_in": 8.4,
+      "swe_in_date": "2026-12-20",
+      "change_12h_in": 5,
+      "change_24h_in": 7
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 0,
+      "snow_depth_in_date": "2026-12-20",
+      "swe_in": 0.6,
+      "swe_in_date": "2026-12-20",
+      "change_12h_in": 2,
+      "change_24h_in": 2
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4301,7 +4332,7 @@
     "weather": {
       "current": {
         "temperature": 18,
-        "weather_icon": "dor-snow"
+        "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
         {
@@ -4312,10 +4343,10 @@
           "weather_icon": "dor-snow",
           "id": 1797883200,
           "day": "Monday",
-          "temperature_high": 25,
+          "temperature_high": 24,
           "temperature_low": 14,
-          "precipitation_high": 85,
-          "precipitation_low": 85,
+          "precipitation_high": 88,
+          "precipitation_low": 88,
           "wind_speed": 25,
           "wind_direction": "W"
         },
@@ -4357,7 +4388,7 @@
           "weather_icon": "dor-snow",
           "id": 1798142400,
           "day": "Thursday",
-          "temperature_high": 29,
+          "temperature_high": 30,
           "temperature_low": 25,
           "precipitation_high": 100,
           "precipitation_low": 100,
@@ -4662,8 +4693,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 21, 2026, 11:25 am",
-      "time": 1797881128000,
+      "date": "December 21, 2026, 11:37 am",
+      "time": 1797881867000,
       "current_weather": "Snow",
       "current_temperature": "26",
       "forecast": [
