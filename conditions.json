@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:45:24.658137+00:00",
+  "generated_at": "2026-12-21T19:00:43.316374+00:00",
   "forecast": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.weather.gov/gridpoints/MFR/145,125"
+    "error": "500 Server Error: Internal Server Error for url: https://api.weather.gov/gridpoints/PDT/26,45/forecast"
   },
   "wind_roses": {},
   "bachelor_timeseries": {
@@ -821,13 +821,17 @@
         "wind_direction_deg": 210,
         "precip_in": 0.02,
         "period": "forecast"
+      },
+      {
+        "time": "2026-12-24T18:00:00+00:00",
+        "temp_f": 25.0,
+        "wind_speed_mph": 26.5,
+        "wind_direction_deg": 210,
+        "precip_in": 0.05,
+        "period": "forecast"
       }
     ],
     "historical_precip_snapshots": [
-      {
-        "time": "2026-12-18T18:45:29.263770+00:00",
-        "precip_in": 1
-      },
       {
         "time": "2026-12-18T19:45:40.902918+00:00",
         "precip_in": 1
@@ -1539,24 +1543,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "19 &#176F",
-      "Wind": "West @ 20 MPH",
-      "Snow depth": "27.7\"",
-      "Humidity": "100 %",
-      "Barometer": "29.57\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "29.5\"",
-        "Min": "17.6\"",
-        "1 Hr": "-1.5\"",
-        "3 Hr": "1.6\"",
-        "6 Hr": "2.7\"",
-        "12 Hr": "3.1\"",
-        "24 Hr": "3.9\""
-      },
-      "season_total_in": 47.9
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -1596,8 +1586,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 21, 2026, 10:40 am",
-      "time": 1797878421000,
+      "date": "December 21, 2026, 10:52 am",
+      "time": 1797879140000,
       "current_weather": "Snow Likely then Snow",
       "current_temperature": "26",
       "forecast": [
