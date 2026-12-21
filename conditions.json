@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:30:26.434022+00:00",
+  "generated_at": "2026-12-21T01:45:30.613973+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 39.0,
+        "wind_speed_mph": 35.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 4882,
         "temp_f": 36
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-20T16:00:00-08:00",
+          "startTime": "2026-12-20T17:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 35,
@@ -943,7 +943,7 @@
           "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium",
           "shortForecast": "Snow",
           "detailedForecast": "Snow. Cloudy. High near 35, with temperatures falling to around 31 in the afternoon. South wind around 33 mph, with gusts as high as 54 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-          "precipitationAmountIn": 0.08,
+          "precipitationAmountIn": 0.04,
           "snowLevelFt": 6010
         },
         {
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-20T16:00:00-08:00",
+          "startTime": "2026-12-20T17:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 50,
@@ -2171,7 +2171,7 @@
           "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "shortForecast": "Light Rain",
           "detailedForecast": "Rain. Cloudy. High near 50, with temperatures falling to around 45 in the afternoon. South wind around 20 mph, with gusts as high as 41 mph. Chance of precipitation is 90%. Little or no snow accumulation expected.",
-          "precipitationAmountIn": 0.06,
+          "precipitationAmountIn": 0.03,
           "snowLevelFt": 5879
         },
         {
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-20T16:00:00-08:00",
+          "startTime": "2026-12-20T17:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 46,
@@ -2478,7 +2478,7 @@
           "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "shortForecast": "Light Rain",
           "detailedForecast": "Rain. Cloudy. High near 46, with temperatures falling to around 42 in the afternoon. South wind around 10 mph, with gusts as high as 32 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
-          "precipitationAmountIn": 0.06,
+          "precipitationAmountIn": 0.03,
           "snowLevelFt": 5800
         },
         {
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-20T15:00:00-08:00",
+          "startTime": "2026-12-20T17:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 49,
@@ -2784,9 +2784,9 @@
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium",
           "shortForecast": "Rain And Snow",
-          "detailedForecast": "A chance of rain before 4pm, then rain and snow. Mostly cloudy. High near 49, with temperatures falling to around 42 in the afternoon. South wind around 21 mph, with gusts as high as 43 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
-          "precipitationAmountIn": 0.07,
-          "snowLevelFt": 6142
+          "detailedForecast": "Rain and snow. Cloudy. High near 49, with temperatures falling to around 42 in the afternoon. South wind around 21 mph, with gusts as high as 43 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
+          "precipitationAmountIn": 0.03,
+          "snowLevelFt": 5774
         },
         {
           "number": 2,
@@ -3087,11 +3087,11 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 36,
-      "wind_speed_mph": 39.0,
+      "wind_speed_mph": 35.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 4882,
       "precip_chance_today": 70,
-      "snowfall_12h_in": -1.3,
+      "snowfall_12h_in": -1.2,
       "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
@@ -4194,7 +4194,7 @@
     ]
   },
   "snotel": {
-    "error": "500 Server Error: Internal Server Error for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=526%3AOR%3ASNTL&elements=SNWD&duration=HOURLY&getFlags=false&beginDate=2026-12-18+13%3A33&endDate=2026-12-21+13%3A33"
+    "error": "504 Server Error: Gateway Time-out for url: https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1"
   },
   "odot_cams": {
     "Century Drive": [
@@ -4344,10 +4344,10 @@
           "day": "Tuesday",
           "temperature_high": 25,
           "temperature_low": 16,
-          "precipitation_high": 97,
-          "precipitation_low": 97,
-          "wind_speed": 6,
-          "wind_direction": "W"
+          "precipitation_high": 98,
+          "precipitation_low": 98,
+          "wind_speed": 9,
+          "wind_direction": "WNW"
         },
         {
           "date": "2026-12-23",
@@ -4358,10 +4358,10 @@
           "id": 1798056000,
           "day": "Wednesday",
           "temperature_high": 30,
-          "temperature_low": 15,
-          "precipitation_high": 83,
-          "precipitation_low": 83,
-          "wind_speed": 7,
+          "temperature_low": 16,
+          "precipitation_high": 82,
+          "precipitation_low": 82,
+          "wind_speed": 9,
           "wind_direction": "WSW"
         },
         {
@@ -4373,16 +4373,16 @@
           "id": 1798142400,
           "day": "Thursday",
           "temperature_high": 29,
-          "temperature_low": 25,
-          "precipitation_high": 98,
-          "precipitation_low": 98,
-          "wind_speed": 17,
+          "temperature_low": 19,
+          "precipitation_high": 99,
+          "precipitation_low": 99,
+          "wind_speed": 18,
           "wind_direction": "SW"
         },
         {
           "date": "2026-12-25",
-          "description_long": "light snow",
-          "description_short": "light snow",
+          "description_long": "snow",
+          "description_short": "snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1798228800,
@@ -4391,8 +4391,8 @@
           "temperature_low": 18,
           "precipitation_high": 96,
           "precipitation_low": 96,
-          "wind_speed": 7,
-          "wind_direction": "WSW"
+          "wind_speed": 8,
+          "wind_direction": "SE"
         },
         {
           "date": "2026-12-26",
@@ -4403,24 +4403,24 @@
           "id": 1798315200,
           "day": "Saturday",
           "temperature_high": 30,
-          "temperature_low": 19,
-          "precipitation_high": 100,
-          "precipitation_low": 100,
-          "wind_speed": 13,
+          "temperature_low": 21,
+          "precipitation_high": 97,
+          "precipitation_low": 97,
+          "wind_speed": 17,
           "wind_direction": "SSE"
         },
         {
           "date": "2026-12-27",
-          "description_long": "light snow",
-          "description_short": "light snow",
+          "description_long": "snow",
+          "description_short": "snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1798401600,
           "day": "Sunday",
-          "temperature_high": 27,
-          "temperature_low": 13,
-          "precipitation_high": 91,
-          "precipitation_low": 91,
+          "temperature_high": 28,
+          "temperature_low": 17,
+          "precipitation_high": 90,
+          "precipitation_low": 90,
           "wind_speed": 12,
           "wind_direction": "WSW"
         }
@@ -4621,8 +4621,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "30 &#176F",
-      "Wind": "SSW @ 39 MPH",
-      "Snow depth": "22.0\"",
+      "Wind": "SSW @ 35 MPH",
+      "Snow depth": "23.2\"",
       "Humidity": "100 %",
       "Barometer": "28.92\" Hg"
     },
@@ -4630,10 +4630,10 @@
       "trend": {
         "Max": "25.4\"",
         "Min": "12.2\"",
-        "1 Hr": "-0.4\"",
-        "3 Hr": "-0.3\"",
-        "6 Hr": "-0.5\"",
-        "12 Hr": "-1.3\""
+        "1 Hr": "-0.7\"",
+        "3 Hr": "-0.5\"",
+        "6 Hr": "-0.4\"",
+        "12 Hr": "-1.2\""
       },
       "season_total_in": 47.2
     },
@@ -4675,14 +4675,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 20, 2026, 5:10 pm",
-      "time": 1797815421000,
-      "current_weather": "Rain/Snow Likely and Breezy",
-      "current_temperature": "35",
+      "date": "December 20, 2026, 5:43 pm",
+      "time": 1797817405000,
+      "current_weather": "Chance Snow and Breezy",
+      "current_temperature": "36",
       "forecast": [
         {
           "day": "Sunday",
-          "day_forecast": "Snow likely, possibly mixed with rain before 5pm, then a chance of snow.  Mostly cloudy, with a steady temperature around 36. Breezy, with a south southwest wind around 29 mph, with gusts as high as 44 mph.  Chance of precipitation is 70%. Total daytime snow accumulation of around an inch possible. ",
+          "day_forecast": "A 40 percent chance of snow.  Mostly cloudy, with a steady temperature around 35. Breezy, with a south southwest wind around 29 mph, with gusts as high as 44 mph.  Total daytime snow accumulation of around an inch possible. ",
           "night_forecast": "Snow. The snow could be heavy at times.  Widespread blowing snow, mainly before 1am. Low around 19. Blustery, with a west wind 16 to 25 mph, with gusts as high as 38 mph.  Chance of precipitation is 100%. New snow accumulation of 7 to 11 inches possible. "
         },
         {
@@ -4712,15 +4712,10 @@
         }
       ],
       "wind": "NA",
-      "icon": "0405-rain-and-snow.svg",
-      "max_temp": "36",
+      "icon": "0499-snow.svg",
+      "max_temp": "35",
       "min_temp": "19",
       "hourly": [
-        {
-          "time": "4p",
-          "temp": "37",
-          "details": "slight chance of rain and snow likely"
-        },
         {
           "time": "5p",
           "temp": "35",
@@ -4740,6 +4735,11 @@
           "time": "12a",
           "temp": "25",
           "details": "snow "
+        },
+        {
+          "time": "2a",
+          "temp": "24",
+          "details": "snow likely"
         }
       ],
       "attribution": "",
