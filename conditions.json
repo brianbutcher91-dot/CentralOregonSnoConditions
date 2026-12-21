@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:03:24.351029+00:00",
+  "generated_at": "2026-12-21T23:17:41.522773+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -3110,14 +3110,6 @@
   "bachelor_timeseries": {
     "hourly": [
       {
-        "time": "2026-12-20T15:00:00.000Z",
-        "temp_f": 28.01,
-        "wind_speed_mph": 27.94,
-        "wind_direction_deg": 100.8,
-        "precip_in": null,
-        "period": "historical"
-      },
-      {
         "time": "2026-12-20T16:00:00.000Z",
         "temp_f": 27.34,
         "wind_speed_mph": 20.6,
@@ -3302,19 +3294,19 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-21T16:00:00+00:00",
-        "temp_f": 12.0,
-        "wind_speed_mph": 20.7,
-        "wind_direction_deg": 270,
-        "precip_in": 0.03,
-        "period": "forecast"
+        "time": "2026-12-21T15:00:00.000Z",
+        "temp_f": 11.52,
+        "wind_speed_mph": 10.01,
+        "wind_direction_deg": 239.4,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-21T17:00:00+00:00",
         "temp_f": 15.0,
         "wind_speed_mph": 19.6,
         "wind_direction_deg": 270,
-        "precip_in": 0.03,
+        "precip_in": 0.02,
         "period": "forecast"
       },
       {
@@ -3936,10 +3928,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-18T23:15:55.824053+00:00",
-        "precip_in": 1
-      },
-      {
         "time": "2026-12-19T00:30:41.974771+00:00",
         "precip_in": 1
       },
@@ -4345,8 +4333,8 @@
           "day": "Monday",
           "temperature_high": 22,
           "temperature_low": 17,
-          "precipitation_high": 72,
-          "precipitation_low": 72,
+          "precipitation_high": 69,
+          "precipitation_low": 69,
           "wind_speed": 25,
           "wind_direction": "W"
         },
@@ -4581,14 +4569,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-21T14:00:00.000Z"
+            "timestamp": "2026-12-21T15:00:00.000Z"
           },
-          "temperature": "10.65",
+          "temperature": "10.05",
           "wind": {
-            "low": "8.16",
-            "high": "17",
+            "low": "11.49",
+            "high": "24.16",
             "current": null,
-            "average": "8.16",
+            "average": "11.49",
             "direction": "NNW"
           },
           "humidity": null,
@@ -4650,19 +4638,19 @@
     }
   },
   "hoodoo": {
-    "error": "HTTPSConnectionPool(host='santiampsp.org', port=443): Max retries exceeded with url: /wx/weather.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='santiampsp.org', port=443) at 0x7f4403297e60>, 'Connection to santiampsp.org timed out. (connect timeout=None)'))"
+    "error": "HTTPSConnectionPool(host='santiampsp.org', port=443): Max retries exceeded with url: /wx/weather.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='santiampsp.org', port=443) at 0x7fd00703e4b0>, 'Connection to santiampsp.org timed out. (connect timeout=None)'))"
   },
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 21, 2026, 2:55 pm",
-      "time": 1797893720000,
+      "date": "December 21, 2026, 3:13 pm",
+      "time": 1797894818000,
       "current_weather": "Snow",
-      "current_temperature": "27",
+      "current_temperature": "30",
       "forecast": [
         {
           "day": "Monday",
-          "day_forecast": "Snow.  High near 22. West northwest wind around 15 mph, with gusts as high as 22 mph.  Chance of precipitation is 100%. Total daytime snow accumulation of 3 to 5 inches possible. ",
+          "day_forecast": "Snow.  High near 22. West northwest wind around 15 mph, with gusts as high as 22 mph.  Chance of precipitation is 100%. Total daytime snow accumulation of 2 to 4 inches possible. ",
           "night_forecast": "Snow.  Steady temperature around 21. West wind 10 to 13 mph, with gusts as high as 18 mph.  Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible. "
         },
         {
