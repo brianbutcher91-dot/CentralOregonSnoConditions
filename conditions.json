@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:15:38.744637+00:00",
+  "generated_at": "2026-12-22T13:30:26.934443+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 13.0,
-        "wind_direction_deg": 202.5,
+        "wind_speed_mph": 11.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 1049,
         "temp_f": 21
       },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 21,
-      "wind_speed_mph": 13.0,
-      "wind_direction_deg": 202.5,
+      "wind_speed_mph": 11.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 1049,
       "precip_chance_today": 50,
-      "snowfall_12h_in": 2.0,
-      "snowfall_24h_in": 9.1,
+      "snowfall_12h_in": 1.1,
+      "snowfall_24h_in": 9.6,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3103,8 +3103,8 @@
       "snow_level_ft": 1260,
       "precip_chance_today": 67,
       "snowfall_12h_in": null,
-      "snowfall_24h_in": 12.0,
-      "snowfall_48h_in": 12.0
+      "snowfall_24h_in": 10.0,
+      "snowfall_48h_in": 22.0
     }
   },
   "bachelor_timeseries": {
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-19T13:30:26.280366+00:00",
-        "precip_in": 1
-      },
-      {
         "time": "2026-12-19T14:31:07.867368+00:00",
         "precip_in": 1
       },
@@ -4199,8 +4195,8 @@
       "snow_depth_in_date": "2026-12-21",
       "swe_in": 7.4,
       "swe_in_date": "2026-12-21",
-      "change_12h_in": 5,
-      "change_24h_in": 12
+      "change_12h_in": 3,
+      "change_24h_in": 10
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
       "snow_depth_in": 11,
@@ -4215,8 +4211,8 @@
       "snow_depth_in_date": "2026-12-21",
       "swe_in": 9.5,
       "swe_in_date": "2026-12-21",
-      "change_12h_in": 4,
-      "change_24h_in": 9
+      "change_12h_in": 3,
+      "change_24h_in": 8
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 4,
@@ -4652,8 +4648,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "19 &#176F",
-      "Wind": "SSW @ 13 MPH",
-      "Snow depth": "35.1\"",
+      "Wind": "WSW @ 11 MPH",
+      "Snow depth": "34.8\"",
       "Humidity": "100 %",
       "Barometer": "29.77\" Hg"
     },
@@ -4661,11 +4657,11 @@
       "trend": {
         "Max": "35.4\"",
         "Min": "20.4\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "0.0\"",
-        "6 Hr": "0.4\"",
-        "12 Hr": "2.0\"",
-        "24 Hr": "9.1\""
+        "1 Hr": "-0.2\"",
+        "3 Hr": "-0.3\"",
+        "6 Hr": "-0.4\"",
+        "12 Hr": "1.1\"",
+        "24 Hr": "9.6\""
       },
       "season_total_in": 58.0
     },
@@ -4707,9 +4703,9 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 22, 2026, 5:10 am",
-      "time": 1797945027000,
-      "current_weather": "Snow Likely",
+      "date": "December 22, 2026, 5:19 am",
+      "time": 1797945564000,
+      "current_weather": "Chance Snow",
       "current_temperature": "23",
       "forecast": [
         {
@@ -4748,11 +4744,6 @@
       "min_temp": "18",
       "hourly": [
         {
-          "time": "4a",
-          "temp": "21",
-          "details": "snow likely"
-        },
-        {
           "time": "5a",
           "temp": "19",
           "details": "chance of snow"
@@ -4771,18 +4762,23 @@
           "time": "12p",
           "temp": "24",
           "details": ""
+        },
+        {
+          "time": "2p",
+          "temp": "24",
+          "details": "slight chance of snow"
         }
       ],
       "attribution": "",
-      "trails_updated": "December 21, 2026 10:29 am",
-      "lifts_trails_page_updated": "December 21, 2026 10:26 am",
-      "conditions_table_updated": "December 21, 2026 10:29 am",
+      "trails_updated": "December 22, 2026 5:15 am",
+      "lifts_trails_page_updated": "December 22, 2026 5:15 am",
+      "conditions_table_updated": "December 22, 2026 5:15 am",
       "conditions_table": {
         "headline": "Snow Totals",
         "conditions_table_live": true,
         "table": [
           {
-            "value": "12\u201d",
+            "value": "10\u201d",
             "field_type": "24 Hour",
             "label": "24 Hr",
             "use_in_main_header": false,
@@ -4790,7 +4786,7 @@
             "header_label": "24 Hr"
           },
           {
-            "value": "12\u201d",
+            "value": "22\u201d",
             "field_type": "48 Hour",
             "label": "48 Hr",
             "use_in_main_header": false,
@@ -4798,7 +4794,7 @@
             "header_label": "48 Hr"
           },
           {
-            "value": "12\u201d",
+            "value": "22\u201d",
             "field_type": "1 Week",
             "label": "7 Day",
             "use_in_main_header": false,
@@ -4814,7 +4810,7 @@
             "header_label": "Base Depth"
           },
           {
-            "value": "37.1\u201d",
+            "value": "47.1\u201d",
             "field_type": "Season Total",
             "label": "Season Total",
             "use_in_main_header": false,
@@ -4838,16 +4834,16 @@
             "header_label": "Trails Open"
           }
         ],
-        "conditions_table_updated_at": "December 21, 2026 10:29 am"
+        "conditions_table_updated_at": "December 22, 2026 5:15 am"
       },
-      "todays_report_updated": "December 21, 2026 5:55 am"
+      "todays_report_updated": "December 22, 2026 5:15 am"
     },
     "snow_totals": {
-      "24 Hr": "12\u201d",
-      "48 Hr": "12\u201d",
-      "7 Day": "12\u201d",
+      "24 Hr": "10\u201d",
+      "48 Hr": "22\u201d",
+      "7 Day": "22\u201d",
       "Base Depth": "14\u201d",
-      "Season Total": "37.1\u201d",
+      "Season Total": "47.1\u201d",
       "Lifts Open": "3/6",
       "Trails Open": "16/30"
     },
