@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T08:15:38.744720+00:00",
+  "generated_at": "2026-12-22T08:31:06.712314+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2026-12-22T00:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2026-12-21T23:00:00-08:00",
           "endTime": "2026-12-22T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 10,
@@ -21,8 +21,8 @@
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium",
           "shortForecast": "Light Snow Likely",
-          "detailedForecast": "Snow likely. Mostly cloudy. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -4. West wind around 18 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-          "precipitationAmountIn": 0.04,
+          "detailedForecast": "Snow likely. Mostly cloudy. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -4. West wind around 18 mph, with gusts as high as 24 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+          "precipitationAmountIn": 0.05,
           "snowLevelFt": 1050
         },
         {
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 10,
+        "wind_speed_mph": 13.0,
         "wind_direction_deg": 270,
         "snow_level_ft": 1154,
         "temp_f": 24
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-21T23:00:00-08:00",
+          "startTime": "2026-12-21T22:00:00-08:00",
           "endTime": "2026-12-22T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 22,
@@ -2166,11 +2166,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 22
           },
-          "windSpeed": "6 mph",
+          "windSpeed": "3 to 7 mph",
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
           "shortForecast": "Slight Chance Light Snow",
-          "detailedForecast": "A slight chance of snow before 1am. Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. Southwest wind around 6 mph. Chance of precipitation is 20%.",
+          "detailedForecast": "A slight chance of snow before 1am. Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. Southwest wind 3 to 7 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 1024
         },
@@ -2462,8 +2462,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2026-12-22T00:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2026-12-21T23:00:00-08:00",
           "endTime": "2026-12-22T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -2473,11 +2473,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 34
           },
-          "windSpeed": "5 to 8 mph",
+          "windSpeed": "5 to 10 mph",
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
           "shortForecast": "Chance Light Snow",
-          "detailedForecast": "A chance of snow. Mostly cloudy. Low around 18, with temperatures rising to around 21 overnight. West wind 5 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 30%.",
+          "detailedForecast": "A chance of snow. Mostly cloudy. Low around 18, with temperatures rising to around 21 overnight. West wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 30%.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 1024
         },
@@ -2769,8 +2769,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-21T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-22T00:00:00-08:00",
           "endTime": "2026-12-22T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 13,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 24,
-      "wind_speed_mph": 10,
+      "wind_speed_mph": 13.0,
       "wind_direction_deg": 270,
       "snow_level_ft": 1154,
       "precip_chance_today": 50,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 6.0,
+      "snowfall_24h_in": 9.4,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-19T08:31:03.108892+00:00",
-        "precip_in": 1
-      },
-      {
         "time": "2026-12-19T09:45:28.727448+00:00",
         "precip_in": 1
       },
@@ -4186,11 +4182,42 @@
       {
         "time": "2026-12-22T07:30:41.579679+00:00",
         "precip_in": 8
+      },
+      {
+        "time": "2026-12-22T08:31:07.259431+00:00",
+        "precip_in": 8
       }
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7fa03d9e82f0>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 32,
+      "snow_depth_in_date": "2026-12-21",
+      "swe_in": 7.4,
+      "swe_in_date": "2026-12-21",
+      "change_12h_in": 5,
+      "change_24h_in": 14
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 11,
+      "snow_depth_in_date": "2026-12-21",
+      "swe_in": 2.5,
+      "swe_in_date": "2026-12-21",
+      "change_12h_in": 2,
+      "change_24h_in": 5
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 36,
+      "snow_depth_in_date": "2026-12-21",
+      "swe_in": 9.5,
+      "swe_in_date": "2026-12-21",
+      "change_12h_in": 5,
+      "change_24h_in": 9
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "change_12h_in": 2,
+      "change_24h_in": 4
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4308,8 +4335,8 @@
           "weather_icon": "dor-snow",
           "id": 1797969600,
           "day": "Tuesday",
-          "temperature_high": 27,
-          "temperature_low": 11,
+          "temperature_high": 23,
+          "temperature_low": 12,
           "precipitation_high": 98,
           "precipitation_low": 98,
           "wind_speed": 7,
@@ -4323,10 +4350,10 @@
           "weather_icon": "dor-snow",
           "id": 1798056000,
           "day": "Wednesday",
-          "temperature_high": 30,
-          "temperature_low": 9,
-          "precipitation_high": 83,
-          "precipitation_low": 83,
+          "temperature_high": 29,
+          "temperature_low": 12,
+          "precipitation_high": 82,
+          "precipitation_low": 82,
           "wind_speed": 12,
           "wind_direction": "SW"
         },
@@ -4615,10 +4642,23 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "20 &#176F",
+      "Wind": "West @ 13 MPH",
+      "Snow depth": "33.6\"",
+      "Humidity": "100 %",
+      "Barometer": "29.69\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "35.2\"",
+        "Min": "20.4\"",
+        "1 Hr": "-0.9\"",
+        "6 Hr": "1.8\"",
+        "12 Hr": "6.0\"",
+        "24 Hr": "9.4\""
+      },
+      "season_total_in": 47.9
     },
     "webcams": {
       "Base Area": {
