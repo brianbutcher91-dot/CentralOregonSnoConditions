@@ -1,19 +1,11 @@
 {
-  "generated_at": "2026-12-22T23:00:45.646529+00:00",
+  "generated_at": "2026-12-22T23:16:00.728668+00:00",
   "forecast": {
-    "error": "502 Server Error: Bad Gateway for url: https://api.weather.gov/gridpoints/PDT/26,45/forecast"
+    "error": "500 Server Error: Internal Server Error for url: https://api.weather.gov/gridpoints/PDT/26,24"
   },
   "wind_roses": {},
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-21T15:00:00.000Z",
-        "temp_f": 11.52,
-        "wind_speed_mph": 10.01,
-        "wind_direction_deg": 239.4,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-21T16:00:00.000Z",
         "temp_f": 12.02,
@@ -199,12 +191,12 @@
         "period": "historical"
       },
       {
-        "time": "2026-12-22T15:00:00+00:00",
-        "temp_f": 12.0,
-        "wind_speed_mph": 13.8,
-        "wind_direction_deg": 290,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2026-12-22T15:00:00.000Z",
+        "temp_f": 15.19,
+        "wind_speed_mph": 7.338,
+        "wind_direction_deg": 241.8,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2026-12-22T16:00:00+00:00",
@@ -1244,10 +1236,10 @@
           "weather_icon": "dor-snow",
           "id": 1797969600,
           "day": "Tuesday",
-          "temperature_high": 25,
+          "temperature_high": 24,
           "temperature_low": 10,
-          "precipitation_high": 75,
-          "precipitation_low": 75,
+          "precipitation_high": 71,
+          "precipitation_low": 71,
           "wind_speed": 8,
           "wind_direction": "WNW"
         },
@@ -1482,14 +1474,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-22T14:00:00.000Z"
+            "timestamp": "2026-12-22T15:00:00.000Z"
           },
-          "temperature": "13.93",
+          "temperature": "13.98",
           "wind": {
-            "low": "12.1",
-            "high": "26.17",
+            "low": "11.2",
+            "high": "21.7",
             "current": null,
-            "average": "12.1",
+            "average": "11.2",
             "direction": "NNW"
           },
           "humidity": null,
@@ -1553,8 +1545,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "23 &#176F",
-      "Wind": "WSW @ 16 MPH",
-      "Snow depth": "33.6\"",
+      "Wind": "WSW @ 14 MPH",
+      "Snow depth": "33.8\"",
       "Humidity": "100 %",
       "Barometer": "29.91\" Hg"
     },
@@ -1562,11 +1554,11 @@
       "trend": {
         "Max": "35.4\"",
         "Min": "20.4\"",
-        "1 Hr": "-1.1\"",
-        "3 Hr": "-0.4\"",
-        "6 Hr": "-1.0\"",
-        "12 Hr": "-1.2\"",
-        "24 Hr": "4.3\""
+        "1 Hr": "-1.3\"",
+        "3 Hr": "-1.2\"",
+        "6 Hr": "-1.4\"",
+        "12 Hr": "-1.4\"",
+        "24 Hr": "3.1\""
       },
       "season_total_in": 58.0
     },
@@ -1608,10 +1600,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 22, 2026, 2:49 pm",
-      "time": 1797979756000,
+      "date": "December 22, 2026, 3:10 pm",
+      "time": 1797981020000,
       "current_weather": "Mostly Cloudy",
-      "current_temperature": "34",
+      "current_temperature": "30",
       "forecast": [
         {
           "day": "Tuesday",
@@ -1777,15 +1769,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Tue, 22 Dec 2026 22:31:37 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:01:19 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Tue, 22 Dec 2026 22:31:20 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:01:33 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Tue, 22 Dec 2026 22:30:59 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:01:05 GMT"
     }
   },
   "gfs_snowfall": {
