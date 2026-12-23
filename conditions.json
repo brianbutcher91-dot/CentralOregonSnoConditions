@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T04:00:50.222983+00:00",
+  "generated_at": "2026-12-23T04:15:32.476183+00:00",
   "forecast": {
-    "error": "500 Server Error: Internal Server Error for url: https://api.weather.gov/gridpoints/PDT/34,24/forecast"
+    "error": "503 Server Error: Service Unavailable for url: https://api.weather.gov/gridpoints/PDT/23,40/forecast"
   },
   "wind_roses": {},
   "bachelor_timeseries": {
@@ -1486,14 +1486,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-22T19:00:00.000Z"
+            "timestamp": "2026-12-22T20:00:00.000Z"
           },
-          "temperature": "11.11",
+          "temperature": "10.74",
           "wind": {
-            "low": "9.47",
-            "high": "20.13",
+            "low": "10.01",
+            "high": "19.69",
             "current": null,
-            "average": "9.47",
+            "average": "10.01",
             "direction": "NNW"
           },
           "humidity": null,
@@ -1555,24 +1555,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "21 &#176F",
-      "Wind": "WSW @ 15 MPH",
-      "Snow depth": "33.9\"",
-      "Humidity": "100 %",
-      "Barometer": "29.97\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "35.4\"",
-        "Min": "22.7\"",
-        "1 Hr": "-0.2\"",
-        "3 Hr": "1.4\"",
-        "6 Hr": "-1.1\"",
-        "12 Hr": "0.5\"",
-        "24 Hr": "0.1\""
-      },
-      "season_total_in": 58.0
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -1612,10 +1598,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 22, 2026, 7:49 pm",
-      "time": 1797997764000,
+      "date": "December 22, 2026, 8:10 pm",
+      "time": 1797999021000,
       "current_weather": "Mostly Cloudy",
-      "current_temperature": "21",
+      "current_temperature": "20",
       "forecast": [
         {
           "day": "Tuesday",
@@ -1784,15 +1770,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Wed, 23 Dec 2026 03:32:08 GMT"
+      "last_modified": "Wed, 23 Dec 2026 04:01:44 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Wed, 23 Dec 2026 03:32:37 GMT"
+      "last_modified": "Wed, 23 Dec 2026 04:01:55 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Wed, 23 Dec 2026 03:31:40 GMT"
+      "last_modified": "Wed, 23 Dec 2026 04:01:31 GMT"
     }
   },
   "gfs_snowfall": {
@@ -1828,21 +1814,21 @@
   },
   "avalanche": {
     "Central Cascades": {
-      "id": 187857,
-      "published_time": "2026-12-22T05:30:00+00:00",
-      "expires_time": "2026-12-23T05:00:00+00:00",
-      "created_at": "2026-12-22T05:27:54+00:00",
-      "updated_at": "2026-12-22T05:30:18+00:00",
+      "id": 187936,
+      "published_time": "2026-12-23T04:04:00+00:00",
+      "expires_time": "2026-12-24T04:00:00+00:00",
+      "created_at": "2026-12-23T03:23:49+00:00",
+      "updated_at": "2026-12-23T04:05:07+00:00",
       "author": "Gabriel Coler",
       "product_type": "forecast",
-      "bottom_line": "<p>Avalanche danger will remain elevated on Tuesday with continued cold temperatures and light snowfall.&nbsp; Steep slopes that catch wind blown snow will be the most dangerous and large slab avalanches are possible on these slopes.&nbsp; Unstable snow may also exist in sheltered terrain; while these avalanches would be comparatively small, they could be large enough to injure a rider.&nbsp;</p>",
-      "hazard_discussion": "<p>Keep it coming!&nbsp; My face was cold as I was leaving the field on Monday!&nbsp; We had received around a foot of new snow and it continued to snow later in the afternoon.&nbsp; Observations from the day waxed poetic about the light, dry nature of this snow.&nbsp; And it is finally starting to pile up.&nbsp; I measured almost 4 ft (125 cm) at 7,000 ft on Monday.</p>",
+      "bottom_line": "<p>Although we have seen limited instabilities in the most recent snow, keep in mind that it snowed almost 2 feet in some places.&nbsp; This new snow is still settling, and avalanches that are triggered could easily be large enough to bury or injure a rider.&nbsp; Large avalanches are most likely in wind blown snow at higher elevations.&nbsp; Avalanches below treeline will be limited to very steep and poorly supported slopes.</p>",
+      "hazard_discussion": "<p>We have had beautiful winter weather and fantastic riding conditions.&nbsp; Weather stations at 6,300 ft. are recording a meter or more of snow.&nbsp; I was surprised at how little avalanche activity wea observed during the most recent storm.&nbsp; The next round of snowfall begins on Wednesday night.</p>",
       "weather_discussion": null,
       "announcement": null,
       "status": "published",
       "media": [],
       "weather_data": {
-        "weather_product_id": 187856
+        "weather_product_id": 187934
       },
       "json_data": null,
       "avalanche_center": {
@@ -1854,12 +1840,12 @@
       },
       "forecast_avalanche_problems": [
         {
-          "id": 3208302,
-          "forecast_id": 187857,
+          "id": 3216283,
+          "forecast_id": 187936,
           "avalanche_problem_id": 3,
           "rank": 1,
-          "likelihood": "likely",
-          "discussion": "<p>On Monday I observed significantly less Wind Slab activity than I expected near treeline.&nbsp; Stormy weather kept me out of the alpine elevations.&nbsp; The new snow that was on the surface was often light and unconsolidated.&nbsp; In the usual spots I could find shallow wind slabs from early in the storm buried beneath this powder, but they were stubborn or unreactive.</p>\n<p>What does this mean for Tuesday?&nbsp; There is still a lot of soft snow out there that the wind can move around.&nbsp; It's hard for me to imagine a day of powder skiing in the Cascades when it's not a good idea to consider wind slab avalanches at the upper elevations (maybe we got lucky on Monday!).&nbsp; &nbsp;Once again be suspiscious of steep, lee slopes.&nbsp; Be patient and do any assessment on safe slopes that are either small or less than 30 degrees.</p>",
+          "likelihood": "possible",
+          "discussion": "<p>Again on Tuesday there seemed to be less blowing snow than we are used to.&nbsp; As a result wind slabs near treeline are more isolated than we usually see with so much new snow, although I expect avalanches that are large enough to bury a rider are still possible.&nbsp; At higher elevations it is likely a different story.&nbsp; Riders will find more wind slabs and they could be larger.</p>\n<p>As folks venture higher on Wednesday, continue to use your snowpack assessment skills.&nbsp; Look for variable depths of the new snow.&nbsp; If you are walking along a ridge or climbing a west facing slope that is firm or shallow, take time to think where that almost 2 feet of new snow went to.&nbsp; If you are venturing onto lee slopes to assess the problem, keep yourself safe by choosing small slopes or slopes that are less than 30 degrees.</p>",
           "media": {
             "url": "",
             "type": "",
@@ -1868,48 +1854,48 @@
           "location": [
             "north middle",
             "north upper",
-            "south middle",
             "south upper",
+            "south middle",
             "southeast middle",
             "southeast upper",
-            "east upper",
             "east middle",
             "northeast middle",
-            "northeast upper"
+            "northeast upper",
+            "east upper"
           ],
           "size": [
             "1",
-            "2"
+            "2.5"
           ],
           "name": "Wind Slab",
           "problem_description": "Wind Slab avalanches are the release of a cohesive layer of snow (a slab) formed by the wind. Wind typically transports snow from the upwind sides of terrain features and deposits snow on the downwind side. Wind slabs are often smooth and rounded and sometimes sound hollow, and can range from soft to hard. Wind slabs that form over a persistent weak layer (surface hoar, depth hoar, or near-surface facets) may be termed Persistent Slabs or may develop into Persistent Slabs.",
           "icon": "http://api.avalanche.org/img/avalanche_problems/WindSlab.png"
         },
         {
-          "id": 3208303,
-          "forecast_id": 187857,
+          "id": 3216284,
+          "forecast_id": 187936,
           "avalanche_problem_id": 1,
           "rank": 2,
-          "likelihood": "likely",
-          "discussion": "<p>On Monday I observed small Loose Dry avalanches.&nbsp; Continuing snowfall and cold temperatures will keep this latest snow from settling.&nbsp; Small test slopes are the best assesment tool for ensuring these avalanches are loose snow avalanches and don't propogate across the slope.</p>",
+          "likelihood": "possible",
+          "discussion": "<p>Avalanches below treeline will be limited to the steepest, and most poorly supported terrain.&nbsp; Still, with a lot of new snow in our recent history, I am not quite ready to drop the hazard to Low.&nbsp; During most of this storm cycle the surface snow has remained uncohesive.&nbsp; By later this afternoon it was feeling a bit slabbier, but I was unable to find reactive test slopes.</p>",
           "media": {
             "url": "",
             "type": "",
             "caption": ""
           },
           "location": [
+            "northwest lower",
             "west lower",
             "southwest lower",
             "south lower",
             "southeast lower",
             "east lower",
             "northeast lower",
-            "north lower",
-            "northwest lower"
+            "north lower"
           ],
           "size": [
             "1",
-            "1"
+            "1.5"
           ],
           "name": "Dry Loose",
           "problem_description": "Dry Loose avalanches are the release of dry unconsolidated snow and typically occur within layers of soft snow near the surface of the snowpack. These avalanches start at a point and entrain snow as they move downhill, forming a fan-shaped avalanche. Other names for loose-dry avalanches include point-release avalanches or sluffs.",
@@ -1920,13 +1906,13 @@
         {
           "lower": 2,
           "upper": 3,
-          "middle": 3,
+          "middle": 2,
           "valid_day": "current"
         },
         {
-          "lower": 1,
-          "upper": 2,
-          "middle": 2,
+          "lower": 2,
+          "upper": 3,
+          "middle": 3,
           "valid_day": "tomorrow"
         }
       ],
