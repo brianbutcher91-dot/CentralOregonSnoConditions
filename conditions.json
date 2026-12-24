@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T20:15:28.440929+00:00",
+  "generated_at": "2026-12-24T20:30:23.553552+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
       "periods": [
         {
           "number": 1,
-          "name": "This Afternoon",
-          "startTime": "2026-12-24T12:00:00-08:00",
+          "name": "Today",
+          "startTime": "2026-12-24T11:00:00-08:00",
           "endTime": "2026-12-24T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 29,
@@ -19,10 +19,10 @@
           },
           "windSpeed": "24 to 28 mph",
           "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
+          "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,90?size=medium",
           "shortForecast": "Snow",
           "detailedForecast": "Snow. Cloudy. High near 29, with temperatures falling to around 26 in the afternoon. Southwest wind 24 to 28 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
-          "precipitationAmountIn": 0.22,
+          "precipitationAmountIn": 0.27,
           "snowLevelFt": 4830
         },
         {
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 26.0,
+        "wind_speed_mph": 29.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 4567,
         "temp_f": 33
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 33,
-      "wind_speed_mph": 26.0,
+      "wind_speed_mph": 29.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 4567,
       "precip_chance_today": 98,
-      "snowfall_12h_in": 0.3,
-      "snowfall_24h_in": 0.0,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4219,7 +4219,7 @@
       "snow_depth_in_date": "2026-12-23",
       "swe_in": 9.8,
       "swe_in_date": "2026-12-23",
-      "change_12h_in": 0,
+      "change_12h_in": -1,
       "change_24h_in": -1
     },
     "Ochocos (Ochoco Meadows)": {
@@ -4348,10 +4348,10 @@
           "id": 1798142400,
           "day": "Thursday",
           "temperature_high": 30,
-          "temperature_low": 22,
-          "precipitation_high": 61,
-          "precipitation_low": 61,
-          "wind_speed": 17,
+          "temperature_low": 24,
+          "precipitation_high": 62,
+          "precipitation_low": 62,
+          "wind_speed": 18,
           "wind_direction": "SW"
         },
         {
@@ -4362,11 +4362,11 @@
           "weather_icon": "dor-snow",
           "id": 1798228800,
           "day": "Friday",
-          "temperature_high": 32,
-          "temperature_low": 19,
-          "precipitation_high": 97,
-          "precipitation_low": 97,
-          "wind_speed": 10,
+          "temperature_high": 31,
+          "temperature_low": 20,
+          "precipitation_high": 96,
+          "precipitation_low": 96,
+          "wind_speed": 11,
           "wind_direction": "SSE"
         },
         {
@@ -4655,20 +4655,17 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "29 &#176F",
-      "Wind": "SSW @ 26 MPH",
-      "Snow depth": "32.9\"",
+      "Temperature": "30 &#176F",
+      "Wind": "SSW @ 29 MPH",
+      "Snow depth": "33.1\"",
       "Humidity": "100 %",
-      "Barometer": "29.62\" Hg"
+      "Barometer": "29.62\" Hg",
+      "Rain Gauge": "0.10\""
     },
     "snow_totals": {
       "trend": {
-        "Max": "35.3\"",
-        "Min": "30.4\"",
-        "3 Hr": "1.0\"",
-        "6 Hr": "0.6\"",
-        "12 Hr": "0.3\"",
-        "24 Hr": "0.0\""
+        "Max": "35.1\"",
+        "Min": "30.4\""
       },
       "season_total_in": 58.0
     },
@@ -4710,8 +4707,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 24, 2026, 12:04 pm",
-      "time": 1798142663000,
+      "date": "December 24, 2026, 12:13 pm",
+      "time": 1798143206000,
       "current_weather": "Snow and Breezy",
       "current_temperature": "31",
       "forecast": [
@@ -4887,7 +4884,7 @@
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Thu, 24 Dec 2026 20:01:26 GMT"
+      "last_modified": "Thu, 24 Dec 2026 20:31:42 GMT"
     }
   },
   "gfs_snowfall": {
