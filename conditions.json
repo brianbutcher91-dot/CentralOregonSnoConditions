@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:30:45.711551+00:00",
+  "generated_at": "2026-12-25T12:45:25.686461+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 8,
-        "wind_direction_deg": 260,
+        "wind_speed_mph": 19.0,
+        "wind_direction_deg": 202.5,
         "snow_level_ft": 2940,
         "temp_f": 28
       },
@@ -2155,8 +2155,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-24T23:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-25T01:00:00-08:00",
           "endTime": "2026-12-25T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 28,
@@ -2172,7 +2172,7 @@
           "shortForecast": "Partly Cloudy",
           "detailedForecast": "Partly cloudy, with a low around 28. Southwest wind around 6 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3307
+          "snowLevelFt": 2887
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 28,
-      "wind_speed_mph": 8,
-      "wind_direction_deg": 260,
+      "wind_speed_mph": 19.0,
+      "wind_direction_deg": 202.5,
       "snow_level_ft": 2940,
       "precip_chance_today": 67,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": 2.4,
+      "snowfall_24h_in": 4.1,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4646,10 +4646,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "25 &#176F",
+      "Wind": "SSW @ 19 MPH",
+      "Snow depth": "36.6\"",
+      "Humidity": "100 %",
+      "Barometer": "29.82\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "37.0\"",
+        "Min": "30.4\"",
+        "1 Hr": "0.0\"",
+        "3 Hr": "0.4\"",
+        "6 Hr": "0.0\"",
+        "12 Hr": "2.4\"",
+        "24 Hr": "4.1\""
+      },
+      "season_total_in": 62.0
     },
     "webcams": {
       "Base Area": {
@@ -4689,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 25, 2026, 4:22 am",
-      "time": 1798201339000,
+      "date": "December 25, 2026, 4:34 am",
+      "time": 1798202062000,
       "current_weather": "Chance Snow",
       "current_temperature": "25",
       "forecast": [
@@ -4857,15 +4871,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Fri, 25 Dec 2026 12:01:46 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:32:01 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Fri, 25 Dec 2026 12:02:16 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:32:24 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Fri, 25 Dec 2026 12:01:32 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:31:30 GMT"
     }
   },
   "gfs_snowfall": {
