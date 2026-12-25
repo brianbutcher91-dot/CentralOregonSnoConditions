@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:15:31.666023+00:00",
+  "generated_at": "2026-12-25T23:30:27.466142+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Christmas Day",
-          "startTime": "2026-12-25T14:00:00-08:00",
+          "startTime": "2026-12-25T15:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 25,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 3,
-        "wind_direction_deg": 230,
+        "wind_speed_mph": 18.0,
+        "wind_direction_deg": 225,
         "snow_level_ft": 3753,
         "temp_f": 32
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Christmas Day",
-          "startTime": "2026-12-25T13:00:00-08:00",
+          "startTime": "2026-12-25T15:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 41,
@@ -2166,11 +2166,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "7 mph",
+          "windSpeed": "6 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 41, with temperatures falling to around 35 in the afternoon. South wind around 7 mph.",
+          "detailedForecast": "Sunny. High near 41, with temperatures falling to around 35 in the afternoon. South wind around 6 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3832
         },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 3,
-      "wind_direction_deg": 230,
+      "wind_speed_mph": 18.0,
+      "wind_direction_deg": 225,
       "snow_level_ft": 3753,
       "precip_chance_today": 0,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.2,
+      "snowfall_24h_in": 0.6,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-24T15:00:00.000Z",
-        "temp_f": 23.85,
-        "wind_speed_mph": 9.23,
-        "wind_direction_deg": 120.4,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-24T16:00:00.000Z",
         "temp_f": 24.27,
@@ -3298,6 +3290,14 @@
         "temp_f": 21.53,
         "wind_speed_mph": 13.11,
         "wind_direction_deg": 181.8,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-25T15:00:00.000Z",
+        "temp_f": 20.75,
+        "wind_speed_mph": 15.74,
+        "wind_direction_deg": 169.4,
         "precip_in": null,
         "period": "historical"
       },
@@ -4178,6 +4178,10 @@
       {
         "time": "2026-12-25T22:30:21.350092+00:00",
         "precip_in": 4
+      },
+      {
+        "time": "2026-12-25T23:30:28.026480+00:00",
+        "precip_in": 4
       }
     ]
   },
@@ -4195,7 +4199,7 @@
       "snow_depth_in_date": "2026-12-24",
       "swe_in": 2.8,
       "swe_in_date": "2026-12-24",
-      "change_12h_in": -2,
+      "change_12h_in": -1,
       "change_24h_in": 0
     },
     "Santiam / Hoodoo (Hogg Pass)": {
@@ -4203,8 +4207,8 @@
       "snow_depth_in_date": "2026-12-24",
       "swe_in": 10.5,
       "swe_in_date": "2026-12-24",
-      "change_12h_in": 0,
-      "change_24h_in": 2
+      "change_12h_in": -2,
+      "change_24h_in": 0
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 2,
@@ -4319,7 +4323,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 28,
+        "temperature": 27,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4453,10 +4457,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "37.38",
-            "timestamp": "2026-12-25T14:00:00.000Z"
+            "depth": "37.58",
+            "timestamp": "2026-12-25T15:00:00.000Z"
           },
-          "temperature": "27.5",
+          "temperature": "27.13",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4500,14 +4504,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-25T14:00:00.000Z"
+            "timestamp": "2026-12-25T15:00:00.000Z"
           },
-          "temperature": "22.01",
+          "temperature": "21.63",
           "wind": {
-            "low": "13.98",
-            "high": "27.74",
+            "low": "18.24",
+            "high": "31.54",
             "current": null,
-            "average": "13.98",
+            "average": "18.24",
             "direction": "SW"
           },
           "humidity": "0",
@@ -4523,14 +4527,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-25T14:00:00.000Z"
+            "timestamp": "2026-12-25T15:00:00.000Z"
           },
-          "temperature": "21.53",
+          "temperature": "20.75",
           "wind": {
-            "low": "13.11",
-            "high": "22.15",
+            "low": "15.74",
+            "high": "25.5",
             "current": null,
-            "average": "13.11",
+            "average": "15.74",
             "direction": "S"
           },
           "humidity": null,
@@ -4546,14 +4550,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-25T14:00:00.000Z"
+            "timestamp": "2026-12-25T15:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "8.61",
-            "high": "16.11",
+            "low": "8.14",
+            "high": "14.99",
             "current": null,
-            "average": "8.61",
+            "average": "8.14",
             "direction": "SSE"
           },
           "humidity": null,
@@ -4638,10 +4642,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "28 &#176F",
+      "Wind": "SW @ 18 MPH",
+      "Snow depth": "36.2\"",
+      "Humidity": "100 %",
+      "Barometer": "29.99\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "37.0\"",
+        "Min": "30.4\"",
+        "1 Hr": "-0.1\"",
+        "3 Hr": "-0.3\"",
+        "6 Hr": "0.3\"",
+        "12 Hr": "-0.2\"",
+        "24 Hr": "0.6\""
+      },
+      "season_total_in": 62.0
     },
     "webcams": {
       "Base Area": {
@@ -4681,15 +4699,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 25, 2026, 3:04 pm",
-      "time": 1798239860000,
-      "current_weather": "Mostly Sunny",
+      "date": "December 25, 2026, 3:25 pm",
+      "time": 1798241126000,
+      "current_weather": "Mostly Cloudy then Chance Snow and Breezy",
       "current_temperature": "33",
       "forecast": [
         {
           "day": "Friday",
-          "day_forecast": "Mostly sunny, with a high near 33. South southeast wind around 9 mph. ",
-          "night_forecast": "A 50 percent chance of snow, mainly after 2am.  Mostly cloudy, with a low around 26. Breezy, with a south southeast wind 16 to 22 mph, with gusts as high as 33 mph.  New snow accumulation of 1 to 3 inches possible. "
+          "night_forecast": "A 50 percent chance of snow, mainly after 2am.  Mostly cloudy, with a low around 26. Breezy, with a south southeast wind 14 to 22 mph, with gusts as high as 33 mph.  Total nighttime snow accumulation of 1 to 3 inches possible. "
         },
         {
           "day": "Saturday",
@@ -4699,12 +4716,12 @@
         {
           "day": "Sunday",
           "day_forecast": "Partly sunny, with a high near 33. Southeast wind 5 to 8 mph, with gusts as high as 21 mph. ",
-          "night_forecast": "A 30 percent chance of snow after 4am.  Mostly cloudy, with a low around 27. New snow accumulation of less than a half inch possible. "
+          "night_forecast": "A 30 percent chance of snow after 4am.  Mostly cloudy, with a low around 27. East southeast wind around 15 mph, with gusts as high as 33 mph.  New snow accumulation of less than a half inch possible. "
         },
         {
           "day": "Monday",
           "day_forecast": "Snow likely, mainly after 10am.  Mostly cloudy, with a high near 35. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible. ",
-          "night_forecast": "Snow likely, mainly before 10pm.  Mostly cloudy, with a low around 25."
+          "night_forecast": "Snow likely, mainly before 10pm.  Mostly cloudy, with a low around 25. Chance of precipitation is 60%. New snow accumulation of less than a half inch possible. "
         },
         {
           "day": "Tuesday",
@@ -4715,18 +4732,17 @@
           "day": "Wednesday",
           "day_forecast": "Snow.  Cloudy, with a high near 34.",
           "night_forecast": "Snow.  Cloudy, with a low around 26."
+        },
+        {
+          "day": "Thursday",
+          "day_forecast": "Snow.  Mostly cloudy, with a high near 33."
         }
       ],
       "wind": "NA",
-      "icon": "0100-sunny.svg",
-      "max_temp": "33",
+      "icon": "0101-cloudy.svg",
+      "max_temp": "32",
       "min_temp": "26",
       "hourly": [
-        {
-          "time": "2p",
-          "temp": "32",
-          "details": ""
-        },
         {
           "time": "4p",
           "temp": "32",
@@ -4745,6 +4761,11 @@
         {
           "time": "10p",
           "temp": "27",
+          "details": ""
+        },
+        {
+          "time": "12a",
+          "temp": "28",
           "details": ""
         }
       ],
