@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:01:22.401000+00:00",
+  "generated_at": "2026-12-25T18:15:21.025583+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 9,
-        "wind_direction_deg": 240,
+        "wind_speed_mph": 20.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 3176,
         "temp_f": 29
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Christmas Day",
-          "startTime": "2026-12-25T09:00:00-08:00",
+          "startTime": "2026-12-25T10:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 41,
@@ -2164,7 +2164,7 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 11
+            "value": 4
           },
           "windSpeed": "5 to 8 mph",
           "windDirection": "S",
@@ -2172,7 +2172,7 @@
           "shortForecast": "Sunny",
           "detailedForecast": "Sunny. High near 41, with temperatures falling to around 35 in the afternoon. South wind 5 to 8 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2755
+          "snowLevelFt": 3570
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 29,
-      "wind_speed_mph": 9,
-      "wind_direction_deg": 240,
+      "wind_speed_mph": 20.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 3176,
       "precip_chance_today": 25,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.6,
+      "snowfall_24h_in": 4.8,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4190,7 +4190,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7f4a895a8620>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 28,
+      "snow_depth_in_date": "2026-12-24",
+      "swe_in": 7.6,
+      "swe_in_date": "2026-12-24",
+      "change_12h_in": -1,
+      "change_24h_in": 1
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 11,
+      "snow_depth_in_date": "2026-12-24",
+      "swe_in": 2.8,
+      "swe_in_date": "2026-12-24",
+      "change_12h_in": 0,
+      "change_24h_in": 2
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 37,
+      "snow_depth_in_date": "2026-12-24",
+      "swe_in": 10.5,
+      "swe_in_date": "2026-12-24",
+      "change_12h_in": -1,
+      "change_24h_in": 4
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 2,
+      "snow_depth_in_date": "2026-12-24",
+      "swe_in": 0.8,
+      "swe_in_date": "2026-12-24",
+      "change_12h_in": 0,
+      "change_24h_in": -1
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4308,10 +4339,10 @@
           "weather_icon": "dor-snow",
           "id": 1798228800,
           "day": "Friday",
-          "temperature_high": 31,
+          "temperature_high": 30,
           "temperature_low": 19,
-          "precipitation_high": 91,
-          "precipitation_low": 91,
+          "precipitation_high": 86,
+          "precipitation_low": 86,
           "wind_speed": 13,
           "wind_direction": "SSE"
         },
@@ -4454,15 +4485,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-25T09:00:00.000Z"
+            "timestamp": "2026-12-25T10:00:00.000Z"
           },
-          "temperature": "20",
+          "temperature": "21.54",
           "wind": {
-            "low": "15.96",
-            "high": "33.33",
+            "low": "9.72",
+            "high": "31.54",
             "current": null,
-            "average": "15.96",
-            "direction": "SW"
+            "average": "9.72",
+            "direction": "WSW"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4546,14 +4577,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-25T09:00:00.000Z"
+            "timestamp": "2026-12-25T10:00:00.000Z"
           },
-          "temperature": "14.39",
+          "temperature": "15.09",
           "wind": {
-            "low": "13.71",
-            "high": "25.05",
+            "low": "11.81",
+            "high": "21.7",
             "current": null,
-            "average": "13.71",
+            "average": "11.81",
             "direction": "N"
           },
           "humidity": null,
@@ -4615,10 +4646,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "26 &#176F",
+      "Wind": "WSW @ 20 MPH",
+      "Snow depth": "36.1\"",
+      "Humidity": "100 %",
+      "Barometer": "29.95\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "37.0\"",
+        "Min": "30.4\"",
+        "1 Hr": "-0.3\"",
+        "3 Hr": "-0.2\"",
+        "6 Hr": "-0.6\"",
+        "12 Hr": "-0.6\"",
+        "24 Hr": "4.8\""
+      },
+      "season_total_in": 62.0
     },
     "webcams": {
       "Base Area": {
@@ -4658,14 +4703,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 25, 2026, 9:46 am",
-      "time": 1798220780000,
-      "current_weather": "Chance Snow then Mostly Sunny",
+      "date": "December 25, 2026, 10:07 am",
+      "time": 1798222042000,
+      "current_weather": "Mostly Sunny",
       "current_temperature": "28",
       "forecast": [
         {
           "day": "Friday",
-          "day_forecast": "A 50 percent chance of snow before 10am.  Mostly cloudy, then gradually becoming sunny, with a high near 33. West wind 7 to 9 mph becoming south southeast in the afternoon.  Total daytime snow accumulation of less than one inch possible. ",
+          "day_forecast": "Mostly sunny, with a high near 33. West southwest wind around 9 mph becoming south southeast in the afternoon. ",
           "night_forecast": "Snow, mainly after 4am.  Steady temperature around 28. Breezy, with a south southeast wind 16 to 22 mph, with gusts as high as 33 mph.  Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible. "
         },
         {
@@ -4803,7 +4848,12 @@
       "Lifts Open": "5/6",
       "Trails Open": "26/30"
     },
-    "webcams": {}
+    "webcams": {
+      "Base Area": {
+        "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+        "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+      }
+    }
   },
   "snow_stake_cams": {
     "Mt. Bachelor (Snow Stake)": {
@@ -4814,7 +4864,10 @@
       "src": "https://santiampsp.org/wx/weather16.jpg",
       "link": "https://hoodoo.com/the-mountain/webcams/"
     },
-    "Willamette Pass (Base Area)": null
+    "Willamette Pass (Base Area)": {
+      "src": "https://www.youtube.com/embed/sNVA6oC7vcM",
+      "link": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+    }
   },
   "satellite": {
     "Pacific Northwest": {
