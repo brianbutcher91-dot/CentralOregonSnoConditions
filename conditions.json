@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:15:21.841320+00:00",
+  "generated_at": "2026-12-26T13:30:25.414502+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 45.0,
+        "wind_speed_mph": 54.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 4619,
         "temp_f": 30
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-26T05:00:00-08:00",
+          "startTime": "2026-12-26T04:00:00-08:00",
           "endTime": "2026-12-26T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 30,
@@ -2171,7 +2171,7 @@
           "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium",
           "shortForecast": "Rain And Snow",
           "detailedForecast": "Rain and snow. Cloudy. Low around 30, with temperatures rising to around 37 overnight. South wind around 18 mph, with gusts as high as 43 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
-          "precipitationAmountIn": 0.01,
+          "precipitationAmountIn": 0.03,
           "snowLevelFt": 4068
         },
         {
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-26T05:00:00-08:00",
+          "startTime": "2026-12-26T04:00:00-08:00",
           "endTime": "2026-12-26T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 25,
@@ -2784,8 +2784,8 @@
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium",
           "shortForecast": "Light Snow",
-          "detailedForecast": "Snow. Cloudy. Low around 25, with temperatures rising to around 31 overnight. South wind around 14 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
-          "precipitationAmountIn": 0.02,
+          "detailedForecast": "Snow. Cloudy. Low around 25, with temperatures rising to around 31 overnight. South wind around 14 mph, with gusts as high as 36 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
+          "precipitationAmountIn": 0.05,
           "snowLevelFt": 4068
         },
         {
@@ -3087,11 +3087,11 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 30,
-      "wind_speed_mph": 45.0,
+      "wind_speed_mph": 54.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 4619,
       "precip_chance_today": 76,
-      "snowfall_12h_in": -0.4,
+      "snowfall_12h_in": -0.7,
       "snowfall_24h_in": -0.7,
       "snowfall_48h_in": null
     },
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-23T13:15:35.552711+00:00",
-        "precip_in": 9
-      },
-      {
         "time": "2026-12-23T14:15:57.018084+00:00",
         "precip_in": 9
       },
@@ -4186,6 +4182,10 @@
       {
         "time": "2026-12-26T12:30:21.608199+00:00",
         "precip_in": 4
+      },
+      {
+        "time": "2026-12-26T13:30:25.911209+00:00",
+        "precip_in": 4
       }
     ]
   },
@@ -4195,7 +4195,7 @@
       "snow_depth_in_date": "2026-12-25",
       "swe_in": 7.6,
       "swe_in_date": "2026-12-25",
-      "change_12h_in": 0,
+      "change_12h_in": -1,
       "change_24h_in": -1
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
@@ -4211,8 +4211,8 @@
       "snow_depth_in_date": "2026-12-25",
       "swe_in": 10.6,
       "swe_in_date": "2026-12-25",
-      "change_12h_in": 0,
-      "change_24h_in": -2
+      "change_12h_in": -1,
+      "change_24h_in": -3
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 2,
@@ -4333,8 +4333,8 @@
       "forecast": [
         {
           "date": "2026-12-26",
-          "description_long": "rain and snow",
-          "description_short": "rain and snow",
+          "description_long": "snow",
+          "description_short": "snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1798315200,
@@ -4348,17 +4348,17 @@
         },
         {
           "date": "2026-12-27",
-          "description_long": "light snow",
-          "description_short": "light snow",
-          "details": "Snow",
-          "weather_icon": "dor-snow",
+          "description_long": "overcast clouds",
+          "description_short": "overcast clouds",
+          "details": "Clouds",
+          "weather_icon": "dor-mostlycloudy",
           "id": 1798401600,
           "day": "Sunday",
           "temperature_high": 30,
           "temperature_low": 20,
-          "precipitation_high": 91,
-          "precipitation_low": 91,
-          "wind_speed": 11,
+          "precipitation_high": 92,
+          "precipitation_low": 92,
+          "wind_speed": 13,
           "wind_direction": "WSW"
         },
         {
@@ -4461,8 +4461,8 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "36.67",
-            "timestamp": "2026-12-26T04:00:00.000Z"
+            "depth": "37.57",
+            "timestamp": "2026-12-26T05:00:00.000Z"
           },
           "temperature": "24.17",
           "wind": {
@@ -4508,15 +4508,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-26T04:00:00.000Z"
+            "timestamp": "2026-12-26T05:00:00.000Z"
           },
-          "temperature": "19.62",
+          "temperature": "20.24",
           "wind": {
-            "low": "27.63",
-            "high": "61.29",
+            "low": "30.6",
+            "high": "61.07",
             "current": null,
-            "average": "27.63",
-            "direction": "SE"
+            "average": "30.6",
+            "direction": "SSE"
           },
           "humidity": "0",
           "display_name": "Pine Marten",
@@ -4531,14 +4531,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-26T04:00:00.000Z"
+            "timestamp": "2026-12-26T05:00:00.000Z"
           },
-          "temperature": "18.81",
+          "temperature": "19.39",
           "wind": {
-            "low": "25.5",
-            "high": "51.67",
+            "low": "26.04",
+            "high": "50.11",
             "current": null,
-            "average": "25.5",
+            "average": "26.04",
             "direction": "ESE"
           },
           "humidity": null,
@@ -4554,14 +4554,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-26T04:00:00.000Z"
+            "timestamp": "2026-12-26T05:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "26.23",
-            "high": "47.87",
+            "low": "21.23",
+            "high": "48.99",
             "current": null,
-            "average": "26.23",
+            "average": "21.23",
             "direction": "SSE"
           },
           "humidity": null,
@@ -4648,19 +4648,19 @@
   "hoodoo": {
     "weather": {
       "Temperature": "30 &#176F",
-      "Wind": "SSW @ 45 MPH",
-      "Snow depth": "35.9\"",
+      "Wind": "SSW @ 54 MPH",
+      "Snow depth": "35.4\"",
       "Humidity": "100 %",
-      "Barometer": "29.59\" Hg"
+      "Barometer": "29.58\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "37.0\"",
         "Min": "30.5\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "0.0\"",
-        "6 Hr": "0.1\"",
-        "12 Hr": "-0.4\"",
+        "1 Hr": "-0.3\"",
+        "3 Hr": "-0.2\"",
+        "6 Hr": "-0.5\"",
+        "12 Hr": "-0.7\"",
         "24 Hr": "-0.7\""
       },
       "season_total_in": 62.0
@@ -4703,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 26, 2026, 5:10 am",
-      "time": 1798290626000,
+      "date": "December 26, 2026, 5:19 am",
+      "time": 1798291165000,
       "current_weather": "Snow and Breezy",
       "current_temperature": "29",
       "forecast": [
@@ -4770,15 +4770,15 @@
         }
       ],
       "attribution": "",
-      "trails_updated": "December 25, 2026 12:04 pm",
-      "lifts_trails_page_updated": "December 24, 2026 6:28 am",
-      "conditions_table_updated": "December 25, 2026 6:43 am",
+      "trails_updated": "December 26, 2026 5:12 am",
+      "lifts_trails_page_updated": "December 26, 2026 5:12 am",
+      "conditions_table_updated": "December 26, 2026 5:12 am",
       "conditions_table": {
         "headline": "Snow Totals",
         "conditions_table_live": true,
         "table": [
           {
-            "value": "2.5\u201d",
+            "value": "1\u201d",
             "field_type": "24 Hour",
             "label": "24 Hr",
             "use_in_main_header": false,
@@ -4786,7 +4786,7 @@
             "header_label": "24 Hr"
           },
           {
-            "value": "0\u201d",
+            "value": "2.5\u201d",
             "field_type": "48 Hour",
             "label": "48 Hr",
             "use_in_main_header": false,
@@ -4794,7 +4794,7 @@
             "header_label": "48 Hr"
           },
           {
-            "value": "24.5\u201d",
+            "value": "25.5\u201d",
             "field_type": "1 Week",
             "label": "7 Day",
             "use_in_main_header": false,
@@ -4810,7 +4810,7 @@
             "header_label": "Base Depth"
           },
           {
-            "value": "49.6\u201d",
+            "value": "50.6\u201d",
             "field_type": "Season Total",
             "label": "Season Total",
             "use_in_main_header": false,
@@ -4834,9 +4834,9 @@
             "header_label": "Trails Open"
           }
         ],
-        "conditions_table_updated_at": "December 25, 2026 6:43 am"
+        "conditions_table_updated_at": "December 26, 2026 5:12 am"
       },
-      "todays_report_updated": "December 25, 2026 12:04 pm"
+      "todays_report_updated": "December 26, 2026 5:12 am"
     },
     "snow_totals": {
       "24 Hr": "1\u201d",
