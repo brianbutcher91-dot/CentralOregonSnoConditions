@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:30:37.760124+00:00",
+  "generated_at": "2026-12-26T23:45:26.530453+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 18.0,
-        "wind_direction_deg": 225,
+        "wind_speed_mph": 20.0,
+        "wind_direction_deg": 247.5,
         "snow_level_ft": 3307,
         "temp_f": 30
       },
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-26T14:00:00-08:00",
+          "startTime": "2026-12-26T15:00:00-08:00",
           "endTime": "2026-12-26T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 33,
@@ -1243,15 +1243,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 83
+            "value": 57
           },
           "windSpeed": "10 mph",
           "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium",
-          "shortForecast": "Snow",
-          "detailedForecast": "Snow. Mostly cloudy. High near 33, with temperatures falling to around 28 in the afternoon. West wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 5 inches possible.",
-          "precipitationAmountIn": 0.11,
-          "snowLevelFt": 4273
+          "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium",
+          "shortForecast": "Light Snow Likely",
+          "detailedForecast": "Snow likely. Partly sunny. High near 33, with temperatures falling to around 28 in the afternoon. West wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 60%. New snow accumulation of 3 to 5 inches possible.",
+          "precipitationAmountIn": 0.07,
+          "snowLevelFt": 3818
         },
         {
           "number": 2,
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-26T14:00:00-08:00",
+          "startTime": "2026-12-26T15:00:00-08:00",
           "endTime": "2026-12-26T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 40,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 30,
-      "wind_speed_mph": 18.0,
-      "wind_direction_deg": 225,
+      "wind_speed_mph": 20.0,
+      "wind_direction_deg": 247.5,
       "snow_level_ft": 3307,
       "precip_chance_today": 67,
       "snowfall_12h_in": 5.5,
-      "snowfall_24h_in": 5.1,
+      "snowfall_24h_in": 5.0,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3101,7 +3101,7 @@
       "wind_speed_mph": 10,
       "wind_direction_deg": 260,
       "snow_level_ft": 3818,
-      "precip_chance_today": 83,
+      "precip_chance_today": 57,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 1.0,
       "snowfall_48h_in": 2.5
@@ -4182,7 +4182,38 @@
     ]
   },
   "snotel": {
-    "error": "HTTPSConnectionPool(host='wcc.sc.egov.usda.gov', port=443): Max retries exceeded with url: /awdbRestApi/services/v1/data?stationTriplets=545%3AOR%3ASNTL&elements=SNWD%2CWTEQ&duration=DAILY&getFlags=false&beginDate=-1&endDate=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wcc.sc.egov.usda.gov', port=443) at 0x7fea986fda00>, 'Connection to wcc.sc.egov.usda.gov timed out. (connect timeout=None)'))"
+    "Mt Bachelor area (Irish Taylor)": {
+      "snow_depth_in": 27,
+      "snow_depth_in_date": "2026-12-25",
+      "swe_in": 7.6,
+      "swe_in_date": "2026-12-25",
+      "change_12h_in": 5,
+      "change_24h_in": 5
+    },
+    "Three Creek / Tam McArthur (Three Creeks Meadow)": {
+      "snow_depth_in": 10,
+      "snow_depth_in_date": "2026-12-25",
+      "swe_in": 2.8,
+      "swe_in_date": "2026-12-25",
+      "change_12h_in": 2,
+      "change_24h_in": 1
+    },
+    "Santiam / Hoodoo (Hogg Pass)": {
+      "snow_depth_in": 35,
+      "snow_depth_in_date": "2026-12-25",
+      "swe_in": 10.6,
+      "swe_in_date": "2026-12-25",
+      "change_12h_in": 3,
+      "change_24h_in": 3
+    },
+    "Ochocos (Ochoco Meadows)": {
+      "snow_depth_in": 2,
+      "snow_depth_in_date": "2026-12-25",
+      "swe_in": 1.0,
+      "swe_in_date": "2026-12-25",
+      "change_12h_in": 0,
+      "change_24h_in": 0
+    }
   },
   "odot_cams": {
     "Century Drive": [
@@ -4300,7 +4331,7 @@
           "weather_icon": "dor-snow",
           "id": 1798315200,
           "day": "Saturday",
-          "temperature_high": 31,
+          "temperature_high": 32,
           "temperature_low": 24,
           "precipitation_high": 80,
           "precipitation_low": 80,
@@ -4609,8 +4640,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "25 &#176F",
-      "Wind": "SW @ 18 MPH",
-      "Snow depth": "41.3\"",
+      "Wind": "WSW @ 20 MPH",
+      "Snow depth": "41.0\"",
       "Humidity": "100 %",
       "Barometer": "29.82\" Hg"
     },
@@ -4618,10 +4649,11 @@
       "trend": {
         "Max": "41.7\"",
         "Min": "33.7\"",
-        "1 Hr": "0.7\"",
-        "6 Hr": "3.5\"",
+        "1 Hr": "-0.1\"",
+        "3 Hr": "1.3\"",
+        "6 Hr": "3.4\"",
         "12 Hr": "5.5\"",
-        "24 Hr": "5.1\""
+        "24 Hr": "5.0\""
       },
       "season_total_in": 62.0
     },
@@ -4663,14 +4695,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 26, 2026, 3:10 pm",
-      "time": 1798326623000,
-      "current_weather": "Snow",
+      "date": "December 26, 2026, 3:37 pm",
+      "time": 1798328241000,
+      "current_weather": "Snow Likely",
       "current_temperature": "33",
       "forecast": [
         {
           "day": "Saturday",
-          "day_forecast": "Snow, mainly before 4pm.  High near 33. West wind around 10 mph, with gusts as high as 25 mph.  Chance of precipitation is 80%. Total daytime snow accumulation of 4 to 6 inches possible. ",
+          "day_forecast": "Snow likely, mainly before 4pm.  Partly sunny, with a steady temperature around 29. West wind around 10 mph, with gusts as high as 25 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of 4 to 6 inches possible. ",
           "night_forecast": "Snow, mainly before 9pm.  Low around 23. West southwest wind 5 to 9 mph, with gusts as high as 24 mph.  Chance of precipitation is 80%. New snow accumulation of around an inch possible. "
         },
         {
@@ -4701,14 +4733,9 @@
       ],
       "wind": "NA",
       "icon": "0499-snow.svg",
-      "max_temp": "33",
+      "max_temp": "29",
       "min_temp": "23",
       "hourly": [
-        {
-          "time": "2p",
-          "temp": "32",
-          "details": "snow "
-        },
         {
           "time": "4p",
           "temp": "29",
@@ -4728,6 +4755,11 @@
           "time": "10p",
           "temp": "28",
           "details": "slight chance of snow"
+        },
+        {
+          "time": "12a",
+          "temp": "27",
+          "details": ""
         }
       ],
       "attribution": "",
