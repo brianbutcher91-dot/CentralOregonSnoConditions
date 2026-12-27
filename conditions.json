@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:34:14.431571+00:00",
+  "generated_at": "2026-12-27T23:45:19.456469+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 6,
-        "wind_direction_deg": 110,
+        "wind_speed_mph": 16.0,
+        "wind_direction_deg": 90,
         "snow_level_ft": 4015,
         "temp_f": 34
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "This Afternoon",
-          "startTime": "2026-12-27T12:00:00-08:00",
+          "startTime": "2026-12-27T15:00:00-08:00",
           "endTime": "2026-12-27T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 42,
@@ -2166,13 +2166,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "9 mph",
+          "windSpeed": "8 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. South wind around 9 mph, with gusts as high as 18 mph.",
+          "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. South wind around 8 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 3648
+          "snowLevelFt": 4383
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 34,
-      "wind_speed_mph": 6,
-      "wind_direction_deg": 110,
+      "wind_speed_mph": 16.0,
+      "wind_direction_deg": 90,
       "snow_level_ft": 4015,
       "precip_chance_today": 0,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -1.2,
+      "snowfall_24h_in": 0.4,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4638,10 +4638,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "26 &#176F",
+      "Wind": "East @ 16 MPH",
+      "Snow depth": "41.8\"",
+      "Humidity": "100 %",
+      "Barometer": "30.01\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "43.5\"",
+        "Min": "33.7\"",
+        "1 Hr": "-0.1\"",
+        "3 Hr": "-0.3\"",
+        "6 Hr": "-0.1\"",
+        "12 Hr": "-1.2\"",
+        "24 Hr": "0.4\""
+      },
+      "season_total_in": 69.6
     },
     "webcams": {
       "Base Area": {
@@ -4681,8 +4695,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 27, 2026, 3:28 pm",
-      "time": 1798414102000,
+      "date": "December 27, 2026, 3:43 pm",
+      "time": 1798415005000,
       "current_weather": "Mostly Cloudy then Mostly Cloudy and Breezy",
       "current_temperature": "32",
       "forecast": [
