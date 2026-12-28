@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:15:30.498329+00:00",
+  "generated_at": "2026-12-28T07:30:23.758068+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-27T22:00:00-08:00",
+          "startTime": "2026-12-27T23:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 22,
@@ -17,11 +17,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "25 to 30 mph",
+          "windSpeed": "26 to 30 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. South wind 25 to 30 mph, with gusts as high as 35 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. South wind 26 to 30 mph, with gusts as high as 35 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 4069
         },
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-27T22:00:00-08:00",
+          "startTime": "2026-12-27T23:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 25,
@@ -324,11 +324,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "18 to 24 mph",
+          "windSpeed": "20 to 24 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. South wind 18 to 24 mph, with gusts as high as 47 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. South wind 20 to 24 mph, with gusts as high as 47 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 4200
         },
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-27T22:00:00-08:00",
+          "startTime": "2026-12-27T23:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 23,
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2026-12-27T22:00:00-08:00",
+          "startTime": "2026-12-27T23:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 27,
@@ -1251,7 +1251,7 @@
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy, with a low around 27. Southeast wind 18 to 22 mph, with gusts as high as 33 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 4253
+          "snowLevelFt": 4279
         },
         {
           "number": 2,
@@ -3092,7 +3092,7 @@
       "snow_level_ft": 3938,
       "precip_chance_today": 0,
       "snowfall_12h_in": -1.0,
-      "snowfall_24h_in": -2.3,
+      "snowfall_24h_in": -2.1,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-26T23:00:00.000Z",
-        "temp_f": 17.93,
-        "wind_speed_mph": 11.95,
-        "wind_direction_deg": 232.5,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-27T00:00:00.000Z",
         "temp_f": 17.68,
@@ -3298,6 +3290,14 @@
         "temp_f": 20.73,
         "wind_speed_mph": 14.46,
         "wind_direction_deg": 103.3,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-27T23:00:00.000Z",
+        "temp_f": 20.85,
+        "wind_speed_mph": 12.51,
+        "wind_direction_deg": 87.3,
         "precip_in": null,
         "period": "historical"
       },
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-25T07:15:59.263578+00:00",
-        "precip_in": 0
-      },
-      {
         "time": "2026-12-25T08:30:31.502798+00:00",
         "precip_in": 0
       },
@@ -4208,15 +4204,15 @@
       "swe_in": 3.0,
       "swe_in_date": "2026-12-26",
       "change_12h_in": 0,
-      "change_24h_in": 0
+      "change_24h_in": 1
     },
     "Santiam / Hoodoo (Hogg Pass)": {
       "snow_depth_in": 43,
       "snow_depth_in_date": "2026-12-26",
       "swe_in": 11.5,
       "swe_in_date": "2026-12-26",
-      "change_12h_in": -2,
-      "change_24h_in": -3
+      "change_12h_in": -1,
+      "change_24h_in": -2
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 2,
@@ -4331,7 +4327,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 28,
+        "temperature": 27,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4465,10 +4461,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "40.35",
-            "timestamp": "2026-12-27T22:00:00.000Z"
+            "depth": "40.36",
+            "timestamp": "2026-12-27T23:00:00.000Z"
           },
-          "temperature": "28.22",
+          "temperature": "26.84",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4512,15 +4508,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-27T22:00:00.000Z"
+            "timestamp": "2026-12-27T23:00:00.000Z"
           },
-          "temperature": "28.72",
+          "temperature": "30.17",
           "wind": {
-            "low": "27.64",
-            "high": "61.96",
+            "low": "32.62",
+            "high": "64.43",
             "current": null,
-            "average": "27.64",
-            "direction": "S"
+            "average": "32.62",
+            "direction": "SSE"
           },
           "humidity": "0",
           "display_name": "Pine Marten",
@@ -4535,15 +4531,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-27T22:00:00.000Z"
+            "timestamp": "2026-12-27T23:00:00.000Z"
           },
-          "temperature": "20.73",
+          "temperature": "20.85",
           "wind": {
-            "low": "14.46",
-            "high": "34",
+            "low": "12.51",
+            "high": "28.86",
             "current": null,
-            "average": "14.46",
-            "direction": "ESE"
+            "average": "12.51",
+            "direction": "E"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4558,14 +4554,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-27T22:00:00.000Z"
+            "timestamp": "2026-12-27T23:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "22.08",
-            "high": "42.28",
+            "low": "24.75",
+            "high": "48.32",
             "current": null,
-            "average": "22.08",
+            "average": "24.75",
             "direction": "SSE"
           },
           "humidity": null,
@@ -4651,21 +4647,21 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "29 &#176F",
+      "Temperature": "28 &#176F",
       "Wind": "ESE @ 14 MPH",
-      "Snow depth": "40.9\"",
+      "Snow depth": "41.0\"",
       "Humidity": "75 %",
-      "Barometer": "29.88\" Hg"
+      "Barometer": "29.87\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "43.5\"",
         "Min": "33.7\"",
-        "1 Hr": "-0.2\"",
+        "1 Hr": "-0.3\"",
         "3 Hr": "-0.3\"",
-        "6 Hr": "-0.7\"",
+        "6 Hr": "-0.6\"",
         "12 Hr": "-1.0\"",
-        "24 Hr": "-2.3\""
+        "24 Hr": "-2.1\""
       },
       "season_total_in": 69.6
     },
@@ -4707,9 +4703,9 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 27, 2026, 10:58 pm",
-      "time": 1798441103000,
-      "current_weather": "Mostly Cloudy then Mostly Cloudy and Breezy",
+      "date": "December 27, 2026, 11:10 pm",
+      "time": 1798441822000,
+      "current_weather": "Mostly Cloudy and Breezy",
       "current_temperature": "30",
       "forecast": [
         {
@@ -4752,11 +4748,6 @@
       "min_temp": "27",
       "hourly": [
         {
-          "time": "10p",
-          "temp": "30",
-          "details": ""
-        },
-        {
           "time": "12a",
           "temp": "30",
           "details": ""
@@ -4774,6 +4765,11 @@
         {
           "time": "5a",
           "temp": "28",
+          "details": ""
+        },
+        {
+          "time": "8a",
+          "temp": "30",
           "details": ""
         }
       ],
