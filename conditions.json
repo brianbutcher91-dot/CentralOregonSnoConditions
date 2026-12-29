@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:45:32.967344+00:00",
+  "generated_at": "2026-12-29T20:00:23.300707+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -300,10 +300,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 30,
+        "wind_speed_mph": 29,
         "wind_direction_deg": 200,
         "snow_level_ft": 4331,
-        "temp_f": 25
+        "temp_f": 24
       },
       "lat": 43.9792,
       "lon": -121.6886
@@ -914,9 +914,9 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 22.0,
-        "wind_direction_deg": 180,
-        "snow_level_ft": 4146,
+        "wind_speed_mph": 18.0,
+        "wind_direction_deg": 157.5,
+        "snow_level_ft": 4514,
         "temp_f": 31
       },
       "lat": 44.409,
@@ -1221,7 +1221,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 28,
+        "wind_speed_mph": 26,
         "wind_direction_deg": 180,
         "snow_level_ft": 4331,
         "temp_f": 23
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-29T10:00:00-08:00",
+          "startTime": "2026-12-29T11:00:00-08:00",
           "endTime": "2026-12-29T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 33,
@@ -1250,8 +1250,8 @@
           "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,100?size=medium",
           "shortForecast": "Light Snow",
           "detailedForecast": "Snow. Cloudy, with a high near 33. South southeast wind 18 to 25 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
-          "precipitationAmountIn": 0.26,
-          "snowLevelFt": 4173
+          "precipitationAmountIn": 0.23,
+          "snowLevelFt": 4305
         },
         {
           "number": 2,
@@ -1530,7 +1530,7 @@
       "current": {
         "wind_speed_mph": 18,
         "wind_direction_deg": 150,
-        "snow_level_ft": 4305,
+        "snow_level_ft": 4436,
         "temp_f": 31
       },
       "lat": 43.5975,
@@ -1835,10 +1835,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 20,
+        "wind_speed_mph": 17,
         "wind_direction_deg": 150,
-        "snow_level_ft": 4041,
-        "temp_f": 31
+        "snow_level_ft": 4251,
+        "temp_f": 32
       },
       "lat": 44.39548,
       "lon": -122.14151
@@ -2449,8 +2449,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 20,
-        "wind_direction_deg": 180,
+        "wind_speed_mph": 21,
+        "wind_direction_deg": 190,
         "snow_level_ft": 4278,
         "temp_f": 39
       },
@@ -2756,10 +2756,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 10,
-        "wind_direction_deg": 140,
+        "wind_speed_mph": 12,
+        "wind_direction_deg": 150,
         "snow_level_ft": 4200,
-        "temp_f": 37
+        "temp_f": 39
       },
       "lat": 44.2909,
       "lon": -121.549
@@ -3063,8 +3063,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 16,
-        "wind_direction_deg": 160,
+        "wind_speed_mph": 15,
+        "wind_direction_deg": 170,
         "snow_level_ft": 4279,
         "temp_f": 36
       },
@@ -3075,8 +3075,8 @@
   "wind_roses": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
-      "temp_f": 25,
-      "wind_speed_mph": 30,
+      "temp_f": 24,
+      "wind_speed_mph": 29,
       "wind_direction_deg": 200,
       "snow_level_ft": 4331,
       "precip_chance_today": 93,
@@ -3087,9 +3087,9 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 31,
-      "wind_speed_mph": 22.0,
-      "wind_direction_deg": 180,
-      "snow_level_ft": 4146,
+      "wind_speed_mph": 18.0,
+      "wind_direction_deg": 157.5,
+      "snow_level_ft": 4514,
       "precip_chance_today": 87,
       "snowfall_12h_in": null,
       "snowfall_24h_in": null,
@@ -3100,7 +3100,7 @@
       "temp_f": 31,
       "wind_speed_mph": 18,
       "wind_direction_deg": 150,
-      "snow_level_ft": 4305,
+      "snow_level_ft": 4436,
       "precip_chance_today": 96,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 0.0,
@@ -3932,13 +3932,17 @@
         "wind_direction_deg": 70,
         "precip_in": 0.01,
         "period": "forecast"
+      },
+      {
+        "time": "2027-01-01T19:00:00+00:00",
+        "temp_f": 22.0,
+        "wind_speed_mph": 11.5,
+        "wind_direction_deg": 70,
+        "precip_in": 0.01,
+        "period": "forecast"
       }
     ],
     "historical_precip_snapshots": [
-      {
-        "time": "2026-12-26T20:00:20.580515+00:00",
-        "precip_in": 3
-      },
       {
         "time": "2026-12-26T21:01:35.695895+00:00",
         "precip_in": 3
@@ -4341,8 +4345,8 @@
           "day": "Tuesday",
           "temperature_high": 31,
           "temperature_low": 25,
-          "precipitation_high": 80,
-          "precipitation_low": 80,
+          "precipitation_high": 79,
+          "precipitation_low": 79,
           "wind_speed": 16,
           "wind_direction": "S"
         },
@@ -4647,11 +4651,11 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "31 &#176F",
-      "Wind": "South @ 22 MPH",
+      "Temperature": "30 &#176F",
+      "Wind": "SSE @ 18 MPH",
       "Snow depth": "38.4\"",
-      "Humidity": "90 %",
-      "Barometer": "29.25\" Hg"
+      "Humidity": "93 %",
+      "Barometer": "29.24\" Hg"
     },
     "snow_totals": {
       "trend": {
