@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:45:21.341015+00:00",
+  "generated_at": "2026-12-29T17:47:17.209713+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-29T09:00:00-08:00",
+          "startTime": "2026-12-29T07:00:00-08:00",
           "endTime": "2026-12-29T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 26,
@@ -17,11 +17,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 86
           },
-          "windSpeed": "28 to 31 mph",
+          "windSpeed": "25 to 31 mph",
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium",
           "shortForecast": "Light Snow",
-          "detailedForecast": "Snow after 10am. Mostly cloudy, with a high near 26. Southwest wind 28 to 31 mph, with gusts as high as 52 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
+          "detailedForecast": "Snow after 10am. Mostly cloudy, with a high near 26. Southwest wind 25 to 31 mph, with gusts as high as 52 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
           "precipitationAmountIn": 0.18,
           "snowLevelFt": 3884
         },
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 29.0,
-        "wind_direction_deg": 180,
+        "wind_speed_mph": 8,
+        "wind_direction_deg": 130,
         "snow_level_ft": 3491,
         "temp_f": 30
       },
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "Today",
-          "startTime": "2026-12-29T09:00:00-08:00",
+          "startTime": "2026-12-29T08:00:00-08:00",
           "endTime": "2026-12-29T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 42,
@@ -2166,11 +2166,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 66
           },
-          "windSpeed": "14 to 21 mph",
+          "windSpeed": "13 to 21 mph",
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium",
           "shortForecast": "Rain And Snow Likely",
-          "detailedForecast": "Rain and snow likely after 10am. Mostly cloudy, with a high near 42. South wind 14 to 21 mph, with gusts as high as 48 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+          "detailedForecast": "Rain and snow likely after 10am. Mostly cloudy, with a high near 42. South wind 13 to 21 mph, with gusts as high as 48 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
           "precipitationAmountIn": 0.01,
           "snowLevelFt": 3779
         },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 30,
-      "wind_speed_mph": 29.0,
-      "wind_direction_deg": 180,
+      "wind_speed_mph": 8,
+      "wind_direction_deg": 130,
       "snow_level_ft": 3491,
       "precip_chance_today": 84,
-      "snowfall_12h_in": -0.7,
-      "snowfall_24h_in": -1.4,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-26T17:45:26.194215+00:00",
-        "precip_in": 3
-      },
-      {
         "time": "2026-12-26T18:45:31.115438+00:00",
         "precip_in": 3
       },
@@ -4224,105 +4220,7 @@
     }
   },
   "odot_cams": {
-    "Century Drive": [
-      {
-        "device-id": 768,
-        "device-name": "Century Dr at MP 21.11 E",
-        "latitude": 43.99178,
-        "longitude": -121.65663,
-        "hwy-id": "",
-        "route-id": "CITY",
-        "milepoint": 21.11,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/Century Dr at MP 21.11 E_pid3545.JPG",
-        "cctv-other": "Century Drive at MP 21.11",
-        "last-update-time": "2026-12-29T03:44:06.59-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=3545"
-      },
-      {
-        "device-id": 771,
-        "device-name": "Century Dr at MP 21.11 W",
-        "latitude": 43.99178,
-        "longitude": -121.65663,
-        "hwy-id": "",
-        "route-id": "CITY",
-        "milepoint": 21.11,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/Century Dr at MP 21.11 W_pid3557.JPG",
-        "cctv-other": "Century Drive at MP 21.11",
-        "last-update-time": "2026-12-29T03:44:06.653-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=3557"
-      }
-    ],
-    "Santiam Pass": [
-      {
-        "device-id": 567,
-        "device-name": "Santiam Pass EB",
-        "latitude": 44.422,
-        "longitude": -121.85731,
-        "hwy-id": "016",
-        "route-id": "US20",
-        "milepoint": 80.14,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/Santiam Pass_pid2728.JPG",
-        "cctv-other": "US20 at Santiam Pass",
-        "last-update-time": "2026-12-29T03:43:59.293-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=2728"
-      },
-      {
-        "device-id": 1443,
-        "device-name": "Santiam Pass WB",
-        "latitude": 44.422,
-        "longitude": -121.8573,
-        "hwy-id": "016",
-        "route-id": "US20",
-        "milepoint": 80.14,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/Santiam Pass WB_pid5258.jpg",
-        "cctv-other": "US20 at Santiam Pass",
-        "last-update-time": "2026-12-29T03:43:59.247-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=5258"
-      }
-    ],
-    "Tombstone Pass": [
-      {
-        "device-id": 332,
-        "device-name": "US20 at Tombstone",
-        "latitude": 44.39548,
-        "longitude": -122.14151,
-        "hwy-id": "016",
-        "route-id": "US20",
-        "milepoint": 63.64,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/US20atTombstone_pid1354.jpg",
-        "cctv-other": "US20 at Tombstone",
-        "last-update-time": "2026-12-29T03:43:54.47-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=1354"
-      }
-    ],
-    "Willamette Pass": [
-      {
-        "device-id": 207,
-        "device-name": "OR58 at Willamette Pass",
-        "latitude": 43.59702,
-        "longitude": -122.03383,
-        "hwy-id": "018",
-        "route-id": "OR58",
-        "milepoint": 62.0,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/WillamettePass_pid658.jpg",
-        "cctv-other": "OR58 at Willamette Pass",
-        "last-update-time": "2026-12-29T03:44:06.2-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=658"
-      },
-      {
-        "device-id": 721,
-        "device-name": "OR58 at Willamette Pass W",
-        "latitude": 43.59702,
-        "longitude": -122.03386,
-        "hwy-id": "018",
-        "route-id": "OR58",
-        "milepoint": 62.0,
-        "cctv-url": "http://www.TripCheck.com/roadcams/cams/Willamette Pass_pid3351.JPG",
-        "cctv-other": "OR58 at Willamette Pass",
-        "last-update-time": "2026-12-29T03:44:05.193-08:00",
-        "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=3351"
-      }
-    ]
+    "error": "403 Client Error: Forbidden for url: https://api.odot.state.or.us/tripcheck/Cctv/Inventory?DeviceName=Century+Dr"
   },
   "mtbachelor": {
     "weather": {
@@ -4646,24 +4544,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "28 &#176F",
-      "Wind": "South @ 29 MPH",
-      "Snow depth": "38.7\"",
-      "Humidity": "100 %",
-      "Barometer": "29.30\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "42.6\"",
-        "Min": "37.5\"",
-        "1 Hr": "-0.8\"",
-        "3 Hr": "-1.3\"",
-        "6 Hr": "-1.0\"",
-        "12 Hr": "-0.7\"",
-        "24 Hr": "-1.4\""
-      },
-      "season_total_in": 69.6
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
