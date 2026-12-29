@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:45:26.885335+00:00",
+  "generated_at": "2026-12-29T22:00:23.457474+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -300,8 +300,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 28,
-        "wind_direction_deg": 190,
+        "wind_speed_mph": 29,
+        "wind_direction_deg": 200,
         "snow_level_ft": 4541,
         "temp_f": 24
       },
@@ -914,9 +914,9 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 34.0,
+        "wind_speed_mph": 31.0,
         "wind_direction_deg": 180,
-        "snow_level_ft": 4698,
+        "snow_level_ft": 4751,
         "temp_f": 32
       },
       "lat": 44.409,
@@ -1221,7 +1221,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 25,
+        "wind_speed_mph": 26,
         "wind_direction_deg": 180,
         "snow_level_ft": 4619,
         "temp_f": 24
@@ -1530,8 +1530,8 @@
       "current": {
         "wind_speed_mph": 25,
         "wind_direction_deg": 150,
-        "snow_level_ft": 4279,
-        "temp_f": 31
+        "snow_level_ft": 4376,
+        "temp_f": 33
       },
       "lat": 43.5975,
       "lon": -122.0339
@@ -1835,9 +1835,9 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 16,
-        "wind_direction_deg": 150,
-        "snow_level_ft": 4410,
+        "wind_speed_mph": 15,
+        "wind_direction_deg": 160,
+        "snow_level_ft": 4488,
         "temp_f": 32
       },
       "lat": 44.39548,
@@ -2142,10 +2142,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15,
+        "wind_speed_mph": 16,
         "wind_direction_deg": 160,
         "snow_level_ft": 4462,
-        "temp_f": 31
+        "temp_f": 32
       },
       "lat": 44.4333,
       "lon": -120.3333
@@ -2757,9 +2757,9 @@
       ],
       "current": {
         "wind_speed_mph": 14,
-        "wind_direction_deg": 150,
+        "wind_direction_deg": 140,
         "snow_level_ft": 4436,
-        "temp_f": 39
+        "temp_f": 40
       },
       "lat": 44.2909,
       "lon": -121.549
@@ -3063,10 +3063,10 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15,
+        "wind_speed_mph": 14,
         "wind_direction_deg": 170,
         "snow_level_ft": 4514,
-        "temp_f": 37
+        "temp_f": 38
       },
       "lat": 43.6716,
       "lon": -121.504
@@ -3076,8 +3076,8 @@
     "Mt Bachelor": {
       "elevation_ft": 7638,
       "temp_f": 24,
-      "wind_speed_mph": 28,
-      "wind_direction_deg": 190,
+      "wind_speed_mph": 29,
+      "wind_direction_deg": 200,
       "snow_level_ft": 4541,
       "precip_chance_today": 93,
       "snowfall_12h_in": null,
@@ -3087,20 +3087,20 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 32,
-      "wind_speed_mph": 34.0,
+      "wind_speed_mph": 31.0,
       "wind_direction_deg": 180,
-      "snow_level_ft": 4698,
+      "snow_level_ft": 4751,
       "precip_chance_today": 85,
       "snowfall_12h_in": null,
-      "snowfall_24h_in": -0.3,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
       "elevation_ft": 5538,
-      "temp_f": 31,
+      "temp_f": 33,
       "wind_speed_mph": 25,
       "wind_direction_deg": 150,
-      "snow_level_ft": 4279,
+      "snow_level_ft": 4376,
       "precip_chance_today": 96,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 0.0,
@@ -3932,6 +3932,14 @@
         "wind_direction_deg": 70,
         "precip_in": 0.01,
         "period": "forecast"
+      },
+      {
+        "time": "2027-01-01T21:00:00+00:00",
+        "temp_f": 23.0,
+        "wind_speed_mph": 11.5,
+        "wind_direction_deg": 70,
+        "precip_in": 0.01,
+        "period": "forecast"
       }
     ],
     "historical_precip_snapshots": [
@@ -4333,13 +4341,13 @@
       "forecast": [
         {
           "date": "2026-12-29",
-          "description_long": "heavy snow",
-          "description_short": "heavy snow",
+          "description_long": "snow",
+          "description_short": "snow",
           "details": "Snow",
           "weather_icon": "dor-snow",
           "id": 1798574400,
           "day": "Tuesday",
-          "temperature_high": 30,
+          "temperature_high": 31,
           "temperature_low": 25,
           "precipitation_high": 79,
           "precipitation_low": 79,
@@ -4648,7 +4656,7 @@
   "hoodoo": {
     "weather": {
       "Temperature": "30 &#176F",
-      "Wind": "South @ 34 MPH",
+      "Wind": "South @ 31 MPH",
       "Snow depth": "39.8\"",
       "Humidity": "100 %",
       "Barometer": "29.20\" Hg"
@@ -4656,10 +4664,7 @@
     "snow_totals": {
       "trend": {
         "Max": "42.0\"",
-        "Min": "37.5\"",
-        "3 Hr": "1.2\"",
-        "6 Hr": "-0.1\"",
-        "24 Hr": "-0.3\""
+        "Min": "37.5\""
       },
       "season_total_in": 69.6
     },
@@ -4701,8 +4706,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 29, 2026, 1:37 pm",
-      "time": 1798580242000,
+      "date": "December 29, 2026, 1:49 pm",
+      "time": 1798580963000,
       "current_weather": "Snow and Breezy",
       "current_temperature": "32",
       "forecast": [
