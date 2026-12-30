@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:45:26.286808+00:00",
+  "generated_at": "2026-12-30T13:52:29.707235+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-30T04:00:00-08:00",
+          "startTime": "2026-12-30T05:00:00-08:00",
           "endTime": "2026-12-30T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 21,
@@ -22,7 +22,7 @@
           "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium",
           "shortForecast": "Chance Light Snow",
           "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. Southwest wind around 17 mph. Chance of precipitation is 30%. New snow accumulation of 2 to 4 inches possible.",
-          "precipitationAmountIn": 0.08,
+          "precipitationAmountIn": 0.04,
           "snowLevelFt": 3386
         },
         {
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 25.0,
-        "wind_direction_deg": 180,
+        "wind_speed_mph": 26.0,
+        "wind_direction_deg": 157.5,
         "snow_level_ft": 2861,
         "temp_f": 27
       },
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2026-12-30T04:00:00-08:00",
+          "startTime": "2026-12-30T05:00:00-08:00",
           "endTime": "2026-12-30T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 23,
@@ -943,7 +943,7 @@
           "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
           "shortForecast": "Slight Chance Light Snow",
           "detailedForecast": "A slight chance of snow. Mostly cloudy, with a low around 23. South wind around 17 mph, with gusts as high as 28 mph. Chance of precipitation is 20%. New snow accumulation of 1 to 3 inches possible.",
-          "precipitationAmountIn": 0.05,
+          "precipitationAmountIn": 0.03,
           "snowLevelFt": 3674
         },
         {
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 27,
-      "wind_speed_mph": 25.0,
-      "wind_direction_deg": 180,
+      "wind_speed_mph": 26.0,
+      "wind_direction_deg": 157.5,
       "snow_level_ft": 2861,
       "precip_chance_today": 5,
-      "snowfall_12h_in": 0.2,
-      "snowfall_24h_in": -0.3,
+      "snowfall_12h_in": -0.4,
+      "snowfall_24h_in": -0.1,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4647,20 +4647,20 @@
   },
   "hoodoo": {
     "weather": {
-      "Temperature": "27 &#176F",
-      "Wind": "South @ 25 MPH",
-      "Snow depth": "39.3\"",
-      "Humidity": "89 %",
-      "Barometer": "29.19\" Hg"
+      "Temperature": "28 &#176F",
+      "Wind": "SSE @ 26 MPH",
+      "Snow depth": "39.4\"",
+      "Humidity": "86 %",
+      "Barometer": "29.18\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "40.8\"",
         "Min": "37.5\"",
-        "1 Hr": "0.5\"",
-        "6 Hr": "0.1\"",
-        "12 Hr": "0.2\"",
-        "24 Hr": "-0.3\""
+        "1 Hr": "-0.1\"",
+        "6 Hr": "-0.3\"",
+        "12 Hr": "-0.4\"",
+        "24 Hr": "-0.1\""
       },
       "season_total_in": 69.6
     },
@@ -4702,8 +4702,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 30, 2026, 5:22 am",
-      "time": 1798636940000,
+      "date": "December 30, 2026, 5:46 am",
+      "time": 1798638382000,
       "current_weather": "Slight Chance Snow",
       "current_temperature": "28",
       "forecast": [
@@ -4743,11 +4743,6 @@
       "min_temp": "27",
       "hourly": [
         {
-          "time": "4a",
-          "temp": "27",
-          "details": ""
-        },
-        {
           "time": "5a",
           "temp": "27",
           "details": "slight chance of snow"
@@ -4766,18 +4761,23 @@
           "time": "12p",
           "temp": "29",
           "details": "snow likely"
+        },
+        {
+          "time": "2p",
+          "temp": "29",
+          "details": "snow likely"
         }
       ],
       "attribution": "",
-      "trails_updated": "December 29, 2026 8:59 am",
+      "trails_updated": "December 30, 2026 5:46 am",
       "lifts_trails_page_updated": "December 29, 2026 8:59 am",
-      "conditions_table_updated": "December 29, 2026 8:59 am",
+      "conditions_table_updated": "December 30, 2026 5:46 am",
       "conditions_table": {
         "headline": "Snow Totals",
         "conditions_table_live": true,
         "table": [
           {
-            "value": "0\u201d",
+            "value": "9\u201d",
             "field_type": "24 Hour",
             "label": "24 Hr",
             "use_in_main_header": false,
@@ -4785,7 +4785,7 @@
             "header_label": "24 Hr"
           },
           {
-            "value": "0\u201d",
+            "value": "9\u201d",
             "field_type": "48 Hour",
             "label": "48 Hr",
             "use_in_main_header": false,
@@ -4793,7 +4793,7 @@
             "header_label": "48 Hr"
           },
           {
-            "value": "14.5\u201d",
+            "value": "23.5\u201d",
             "field_type": "1 Week",
             "label": "7 Day",
             "use_in_main_header": false,
@@ -4809,7 +4809,7 @@
             "header_label": "Base Depth"
           },
           {
-            "value": "61.6\u201d",
+            "value": "70.6\u201d",
             "field_type": "Season Total",
             "label": "Season Total",
             "use_in_main_header": false,
@@ -4833,9 +4833,9 @@
             "header_label": "Trails Open"
           }
         ],
-        "conditions_table_updated_at": "December 29, 2026 8:59 am"
+        "conditions_table_updated_at": "December 30, 2026 5:46 am"
       },
-      "todays_report_updated": "December 29, 2026 5:17 am"
+      "todays_report_updated": "December 30, 2026 5:46 am"
     },
     "snow_totals": {
       "24 Hr": "0\u201d",
