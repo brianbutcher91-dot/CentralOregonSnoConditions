@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:15:22.882730+00:00",
+  "generated_at": "2026-12-31T07:30:27.049779+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 44.0,
-        "wind_direction_deg": 180,
+        "wind_speed_mph": 46.0,
+        "wind_direction_deg": 202.5,
         "snow_level_ft": 1943,
         "temp_f": 25
       },
@@ -3087,11 +3087,11 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 25,
-      "wind_speed_mph": 44.0,
-      "wind_direction_deg": 180,
+      "wind_speed_mph": 46.0,
+      "wind_direction_deg": 202.5,
       "snow_level_ft": 1943,
       "precip_chance_today": 55,
-      "snowfall_12h_in": 2.8,
+      "snowfall_12h_in": 3.2,
       "snowfall_24h_in": 2.4,
       "snowfall_48h_in": null
     },
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-29T23:00:00.000Z",
-        "temp_f": 22.14,
-        "wind_speed_mph": 8.74,
-        "wind_direction_deg": 85.8,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-30T00:00:00.000Z",
         "temp_f": 22.28,
@@ -3298,6 +3290,14 @@
         "temp_f": 15.64,
         "wind_speed_mph": 14.21,
         "wind_direction_deg": 89.6,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2026-12-30T23:00:00.000Z",
+        "temp_f": 15.62,
+        "wind_speed_mph": 16.9,
+        "wind_direction_deg": 92.1,
         "precip_in": null,
         "period": "historical"
       },
@@ -4182,6 +4182,10 @@
       {
         "time": "2026-12-31T06:15:25.672345+00:00",
         "precip_in": 3
+      },
+      {
+        "time": "2026-12-31T07:30:27.512784+00:00",
+        "precip_in": 3
       }
     ]
   },
@@ -4199,8 +4203,8 @@
       "snow_depth_in_date": "2026-12-29",
       "swe_in": 3.1,
       "swe_in_date": "2026-12-29",
-      "change_12h_in": 3,
-      "change_24h_in": 2
+      "change_12h_in": 1,
+      "change_24h_in": 1
     },
     "Santiam / Hoodoo (Hogg Pass)": {
       "snow_depth_in": 40,
@@ -4208,7 +4212,7 @@
       "swe_in": 11.8,
       "swe_in_date": "2026-12-29",
       "change_12h_in": 3,
-      "change_24h_in": 3
+      "change_24h_in": 2
     },
     "Ochocos (Ochoco Meadows)": {
       "snow_depth_in": 5,
@@ -4457,10 +4461,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "46.49",
-            "timestamp": "2026-12-30T22:00:00.000Z"
+            "depth": "46.51",
+            "timestamp": "2026-12-30T23:00:00.000Z"
           },
-          "temperature": "20.81",
+          "temperature": "20.95",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4504,15 +4508,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-30T22:00:00.000Z"
+            "timestamp": "2026-12-30T23:00:00.000Z"
           },
-          "temperature": "15.92",
+          "temperature": "15.99",
           "wind": {
-            "low": "12.83",
-            "high": "47.2",
+            "low": "20.13",
+            "high": "55.93",
             "current": null,
-            "average": "12.83",
-            "direction": "ESE"
+            "average": "20.13",
+            "direction": "SSE"
           },
           "humidity": "0",
           "display_name": "Pine Marten",
@@ -4527,14 +4531,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-30T22:00:00.000Z"
+            "timestamp": "2026-12-30T23:00:00.000Z"
           },
-          "temperature": "15.64",
+          "temperature": "15.62",
           "wind": {
-            "low": "14.21",
+            "low": "16.9",
             "high": "34.67",
             "current": null,
-            "average": "14.21",
+            "average": "16.9",
             "direction": "E"
           },
           "humidity": null,
@@ -4550,15 +4554,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-30T22:00:00.000Z"
+            "timestamp": "2026-12-30T23:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "7.072",
-            "high": "17.22",
+            "low": "8.19",
+            "high": "19.69",
             "current": null,
-            "average": "7.072",
-            "direction": "S"
+            "average": "8.19",
+            "direction": "SSE"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4644,19 +4648,19 @@
   "hoodoo": {
     "weather": {
       "Temperature": "23 &#176F",
-      "Wind": "South @ 44 MPH",
-      "Snow depth": "42.4\"",
+      "Wind": "SSW @ 46 MPH",
+      "Snow depth": "42.2\"",
       "Humidity": "100 %",
-      "Barometer": "29.47\" Hg"
+      "Barometer": "29.46\" Hg"
     },
     "snow_totals": {
       "trend": {
-        "Max": "42.4\"",
+        "Max": "42.6\"",
         "Min": "37.6\"",
-        "1 Hr": "1.8\"",
-        "3 Hr": "0.9\"",
-        "6 Hr": "1.3\"",
-        "12 Hr": "2.8\"",
+        "1 Hr": "0.0\"",
+        "3 Hr": "1.0\"",
+        "6 Hr": "0.9\"",
+        "12 Hr": "3.2\"",
         "24 Hr": "2.4\""
       },
       "season_total_in": 69.6
@@ -4699,73 +4703,73 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 30, 2026, 10:55 pm",
-      "time": 1798700126000,
-      "current_weather": "Chance Snow then Snow Likely",
-      "current_temperature": "25",
+      "date": "December 30, 2026, 11:10 pm",
+      "time": 1798701021000,
+      "current_weather": "Snow Likely",
+      "current_temperature": "26",
       "forecast": [
         {
           "day": "Wednesday",
-          "night_forecast": "Snow likely, mainly between 2am and 5am.  Mostly cloudy, with a low around 21. South wind around 8 mph, with gusts as high as 21 mph.  Chance of precipitation is 60%. Total nighttime snow accumulation of 1 to 3 inches possible. "
+          "night_forecast": "Snow likely, mainly before 4am.  Mostly cloudy, with a low around 22. South southeast wind around 13 mph, with gusts as high as 20 mph.  Chance of precipitation is 60%. Total nighttime snow accumulation of 1 to 3 inches possible. "
         },
         {
           "day": "Thursday",
-          "day_forecast": "A 50 percent chance of snow, mainly between 2pm and 5pm.  Partly sunny, with a high near 31. South wind 6 to 8 mph, with gusts as high as 20 mph.  New snow accumulation of less than one inch possible. ",
-          "night_forecast": "Snow likely, mainly before 8pm.  Mostly cloudy, with a low around 19. South southeast wind 5 to 7 mph.  Chance of precipitation is 60%. New snow accumulation of less than a half inch possible. "
+          "day_forecast": "A 30 percent chance of snow, mainly before 1pm.  Partly sunny, with a high near 31. Southeast wind 8 to 10 mph.  New snow accumulation of less than a half inch possible. ",
+          "night_forecast": "A chance of snow between 7pm and 8pm.  Partly cloudy, with a low around 19. South southeast wind 7 to 10 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected. "
         },
         {
           "day": "Friday",
-          "day_forecast": "A 30 percent chance of snow after 4pm.  Partly sunny, with a high near 30. East southeast wind around 6 mph.  Little or no snow accumulation expected. ",
-          "night_forecast": "A 30 percent chance of snow, mainly before 10pm.  Mostly cloudy, with a low around 20. Calm wind.  New snow accumulation of less than a half inch possible. "
+          "day_forecast": "Partly sunny, with a high near 30. East wind around 8 mph. ",
+          "night_forecast": "Mostly cloudy, with a low around 19. North wind around 6 mph becoming west after midnight. "
         },
         {
           "day": "Saturday",
-          "day_forecast": "A 30 percent chance of snow after 4pm.  Partly sunny, with a high near 30. New snow accumulation of less than a half inch possible. ",
-          "night_forecast": "Snow, mainly after 10pm.  Low around 24. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible. "
+          "day_forecast": "A 30 percent chance of snow after 4pm.  Mostly sunny, with a high near 30. New snow accumulation of less than a half inch possible. ",
+          "night_forecast": "Snow, mainly after 10pm.  Low around 24. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible. "
         },
         {
           "day": "Sunday",
           "day_forecast": "Snow.  Cloudy, with a high near 31.",
-          "night_forecast": "Snow.  Mostly cloudy, with a low around 24."
+          "night_forecast": "Snow likely, mainly before 10pm.  Mostly cloudy, with a low around 24."
         },
         {
           "day": "Monday",
-          "day_forecast": "Snow likely.  Mostly cloudy, with a high near 32.",
-          "night_forecast": "Snow likely.  Mostly cloudy, with a low around 28."
+          "day_forecast": "Snow likely.  Mostly cloudy, with a high near 33.",
+          "night_forecast": "Rain and snow.  Cloudy, with a low around 30."
         },
         {
           "day": "Tuesday",
-          "day_forecast": "Rain and snow.  Mostly cloudy, with a high near 37."
+          "day_forecast": "Rain and snow.  Snow level 5900 feet rising to 7000 feet in the afternoon. Cloudy, with a high near 38."
         }
       ],
       "wind": "NA",
       "icon": "0499-snow.svg",
       "max_temp": "31",
-      "min_temp": "21",
+      "min_temp": "22",
       "hourly": [
         {
           "time": "10p",
-          "temp": "24",
-          "details": "chance of snow"
+          "temp": "25",
+          "details": "snow likely"
         },
         {
           "time": "12a",
-          "temp": "23",
+          "temp": "25",
           "details": "chance of snow"
         },
         {
           "time": "2a",
-          "temp": "23",
+          "temp": "24",
           "details": "chance of snow"
         },
         {
           "time": "4a",
-          "temp": "23",
-          "details": "snow likely"
+          "temp": "25",
+          "details": "chance of snow"
         },
         {
           "time": "5a",
-          "temp": "22",
+          "temp": "23",
           "details": "chance of snow"
         }
       ],
