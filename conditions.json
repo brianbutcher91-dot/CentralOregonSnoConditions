@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:01:48.678319+00:00",
+  "generated_at": "2027-01-01T02:15:21.779335+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 15.0,
+        "wind_speed_mph": 13.0,
         "wind_direction_deg": 202.5,
         "snow_level_ft": 2389,
         "temp_f": 26
@@ -2769,6 +2769,27 @@
       "periods": [
         {
           "number": 1,
+          "name": "This Afternoon",
+          "startTime": "2026-12-31T17:00:00-08:00",
+          "endTime": "2026-12-31T18:00:00-08:00",
+          "isDaytime": true,
+          "temperature": 37,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 18
+          },
+          "windSpeed": "5 mph",
+          "windDirection": "S",
+          "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium",
+          "shortForecast": "Slight Chance Light Snow",
+          "detailedForecast": "A slight chance of snow. Mostly sunny. High near 37, with temperatures falling to around 31 in the afternoon. South wind around 5 mph. Chance of precipitation is 20%.",
+          "precipitationAmountIn": 0.0,
+          "snowLevelFt": 3097
+        },
+        {
+          "number": 2,
           "name": "Tonight",
           "startTime": "2026-12-31T18:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
@@ -2789,7 +2810,7 @@
           "snowLevelFt": 3097
         },
         {
-          "number": 2,
+          "number": 3,
           "name": "New Year's Day",
           "startTime": "2027-01-01T06:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
@@ -2810,7 +2831,7 @@
           "snowLevelFt": 1732
         },
         {
-          "number": 3,
+          "number": 4,
           "name": "Friday Night",
           "startTime": "2027-01-01T18:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
@@ -2826,12 +2847,12 @@
           "windDirection": "N",
           "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
           "shortForecast": "Patchy Freezing Fog",
-          "detailedForecast": "Patchy freezing fog between 10pm and 4am. Mostly cloudy. Low around 14, with temperatures rising to around 16 overnight. North wind around 2 mph.",
+          "detailedForecast": "Patchy freezing fog between 10pm and 4am. Mostly cloudy, with a low around 14. North wind around 2 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 3018
         },
         {
-          "number": 4,
+          "number": 5,
           "name": "Saturday",
           "startTime": "2027-01-02T06:00:00-08:00",
           "endTime": "2027-01-02T18:00:00-08:00",
@@ -2852,7 +2873,7 @@
           "snowLevelFt": 1470
         },
         {
-          "number": 5,
+          "number": 6,
           "name": "Saturday Night",
           "startTime": "2027-01-02T18:00:00-08:00",
           "endTime": "2027-01-03T06:00:00-08:00",
@@ -2868,12 +2889,12 @@
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,90?size=medium",
           "shortForecast": "Light Snow",
-          "detailedForecast": "Snow. Mostly cloudy, with a low around 21. South wind 5 to 8 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+          "detailedForecast": "Snow. Mostly cloudy, with a low around 21. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
           "precipitationAmountIn": 0.18,
           "snowLevelFt": 2257
         },
         {
-          "number": 6,
+          "number": 7,
           "name": "Sunday",
           "startTime": "2027-01-03T06:00:00-08:00",
           "endTime": "2027-01-03T18:00:00-08:00",
@@ -2894,7 +2915,7 @@
           "snowLevelFt": 2730
         },
         {
-          "number": 7,
+          "number": 8,
           "name": "Sunday Night",
           "startTime": "2027-01-03T18:00:00-08:00",
           "endTime": "2027-01-04T06:00:00-08:00",
@@ -2915,7 +2936,7 @@
           "snowLevelFt": 3045
         },
         {
-          "number": 8,
+          "number": 9,
           "name": "Monday",
           "startTime": "2027-01-04T06:00:00-08:00",
           "endTime": "2027-01-04T18:00:00-08:00",
@@ -2931,12 +2952,12 @@
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium",
           "shortForecast": "Light Snow Likely",
-          "detailedForecast": "Snow likely before 1pm, then rain and snow likely. Mostly cloudy, with a high near 41. Chance of precipitation is 70%. Little or no snow accumulation expected.",
+          "detailedForecast": "Snow likely before 1pm, then rain and snow likely. Mostly cloudy, with a high near 41. Little or no snow accumulation expected.",
           "precipitationAmountIn": 0.05,
           "snowLevelFt": 2703
         },
         {
-          "number": 9,
+          "number": 10,
           "name": "Monday Night",
           "startTime": "2027-01-04T18:00:00-08:00",
           "endTime": "2027-01-05T06:00:00-08:00",
@@ -2957,7 +2978,7 @@
           "snowLevelFt": 4672
         },
         {
-          "number": 10,
+          "number": 11,
           "name": "Tuesday",
           "startTime": "2027-01-05T06:00:00-08:00",
           "endTime": "2027-01-05T18:00:00-08:00",
@@ -2978,7 +2999,7 @@
           "snowLevelFt": 5248
         },
         {
-          "number": 11,
+          "number": 12,
           "name": "Tuesday Night",
           "startTime": "2027-01-05T18:00:00-08:00",
           "endTime": "2027-01-06T06:00:00-08:00",
@@ -2999,7 +3020,7 @@
           "snowLevelFt": 7165
         },
         {
-          "number": 12,
+          "number": 13,
           "name": "Wednesday",
           "startTime": "2027-01-06T06:00:00-08:00",
           "endTime": "2027-01-06T18:00:00-08:00",
@@ -3020,7 +3041,7 @@
           "snowLevelFt": 6640
         },
         {
-          "number": 13,
+          "number": 14,
           "name": "Wednesday Night",
           "startTime": "2027-01-06T18:00:00-08:00",
           "endTime": "2027-01-07T06:00:00-08:00",
@@ -3039,27 +3060,6 @@
           "detailedForecast": "Rain and snow likely. Mostly cloudy, with a low around 33.",
           "precipitationAmountIn": 0.07,
           "snowLevelFt": 5957
-        },
-        {
-          "number": 14,
-          "name": "Thursday",
-          "startTime": "2027-01-07T06:00:00-08:00",
-          "endTime": "2027-01-07T18:00:00-08:00",
-          "isDaytime": true,
-          "temperature": 46,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 80
-          },
-          "windSpeed": "8 to 13 mph",
-          "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium",
-          "shortForecast": "Rain And Snow",
-          "detailedForecast": "Rain likely before 10am, then rain and snow between 10am and 1pm, then rain and snow. Mostly cloudy, with a high near 46.",
-          "precipitationAmountIn": 0.11,
-          "snowLevelFt": 5642
         }
       ],
       "current": {
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 26,
-      "wind_speed_mph": 15.0,
+      "wind_speed_mph": 13.0,
       "wind_direction_deg": 202.5,
       "snow_level_ft": 2389,
       "precip_chance_today": 5,
-      "snowfall_12h_in": 2.4,
-      "snowfall_24h_in": 1.2,
+      "snowfall_12h_in": 1.3,
+      "snowfall_24h_in": 2.3,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4335,7 +4335,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 21,
+        "temperature": 22,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4469,10 +4469,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "49.91",
-            "timestamp": "2026-12-31T17:00:00.000Z"
+            "depth": "49.61",
+            "timestamp": "2026-12-31T18:00:00.000Z"
           },
-          "temperature": "21.17",
+          "temperature": "22.22",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4493,15 +4493,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-31T17:00:00.000Z"
+            "timestamp": "2026-12-31T18:00:00.000Z"
           },
-          "temperature": "18.36",
+          "temperature": "18.34",
           "wind": {
-            "low": "9.7",
-            "high": "23.04",
+            "low": "6.622",
+            "high": "17.9",
             "current": null,
-            "average": "9.7",
-            "direction": "SSW"
+            "average": "6.622",
+            "direction": "S"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4516,15 +4516,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-31T17:00:00.000Z"
+            "timestamp": "2026-12-31T18:00:00.000Z"
           },
-          "temperature": "18.11",
+          "temperature": "17.41",
           "wind": {
-            "low": "20.26",
-            "high": "30.42",
+            "low": "19.99",
+            "high": "33.11",
             "current": null,
-            "average": "20.26",
-            "direction": "SW"
+            "average": "19.99",
+            "direction": "SSW"
           },
           "humidity": "0",
           "display_name": "Pine Marten",
@@ -4539,15 +4539,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-31T17:00:00.000Z"
+            "timestamp": "2026-12-31T18:00:00.000Z"
           },
-          "temperature": "16.95",
+          "temperature": "16.4",
           "wind": {
-            "low": "6.537",
-            "high": "16.11",
+            "low": "6.527",
+            "high": "15.66",
             "current": null,
-            "average": "6.537",
-            "direction": "SE"
+            "average": "6.527",
+            "direction": "ESE"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4585,15 +4585,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2026-12-31T17:00:00.000Z"
+            "timestamp": "2026-12-31T18:00:00.000Z"
           },
-          "temperature": "17.17",
+          "temperature": "16.56",
           "wind": {
-            "low": "11.7",
-            "high": "21.48",
+            "low": "12.81",
+            "high": "22.82",
             "current": null,
-            "average": "11.7",
-            "direction": "WNW"
+            "average": "12.81",
+            "direction": "NW"
           },
           "humidity": null,
           "display_name": "Summit",
@@ -4656,8 +4656,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "24 &#176F",
-      "Wind": "SSW @ 15 MPH",
-      "Snow depth": "42.5\"",
+      "Wind": "SSW @ 13 MPH",
+      "Snow depth": "42.1\"",
       "Humidity": "100 %",
       "Barometer": "29.63\" Hg"
     },
@@ -4665,11 +4665,11 @@
       "trend": {
         "Max": "42.8\"",
         "Min": "37.6\"",
-        "1 Hr": "-0.1\"",
-        "3 Hr": "0.3\"",
-        "6 Hr": "0.9\"",
-        "12 Hr": "2.4\"",
-        "24 Hr": "1.2\""
+        "1 Hr": "-0.3\"",
+        "3 Hr": "0.1\"",
+        "6 Hr": "0.0\"",
+        "12 Hr": "1.3\"",
+        "24 Hr": "2.3\""
       },
       "season_total_in": 72.1
     },
@@ -4711,10 +4711,10 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "December 31, 2026, 5:40 pm",
-      "time": 1798767619000,
+      "date": "December 31, 2026, 6:10 pm",
+      "time": 1798769418000,
       "current_weather": "Partly Cloudy",
-      "current_temperature": "28",
+      "current_temperature": "27",
       "forecast": [
         {
           "day": "Thursday",
