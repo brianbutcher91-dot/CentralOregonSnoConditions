@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:30:21.746669+00:00",
+  "generated_at": "2027-01-01T20:45:39.087596+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 29.0,
+        "wind_speed_mph": 6,
         "wind_direction_deg": 90,
         "snow_level_ft": 2363,
         "temp_f": 29
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T11:00:00-08:00",
+          "startTime": "2027-01-01T12:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 29,
-      "wind_speed_mph": 29.0,
+      "wind_speed_mph": 6,
       "wind_direction_deg": 90,
       "snow_level_ft": 2363,
       "precip_chance_today": 1,
-      "snowfall_12h_in": -1.0,
-      "snowfall_24h_in": -0.7,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3936,10 +3936,6 @@
     ],
     "historical_precip_snapshots": [
       {
-        "time": "2026-12-29T20:30:25.522508+00:00",
-        "precip_in": 2
-      },
-      {
         "time": "2026-12-29T21:30:25.953738+00:00",
         "precip_in": 2
       },
@@ -4343,10 +4339,10 @@
           "weather_icon": "dor-snow",
           "id": 1798833600,
           "day": "Friday",
-          "temperature_high": 23,
+          "temperature_high": 24,
           "temperature_low": 13,
-          "precipitation_high": 76,
-          "precipitation_low": 76,
+          "precipitation_high": 78,
+          "precipitation_low": 78,
           "wind_speed": 5,
           "wind_direction": "ESE"
         },
@@ -4360,8 +4356,8 @@
           "day": "Saturday",
           "temperature_high": 27,
           "temperature_low": 8,
-          "precipitation_high": 88,
-          "precipitation_low": 88,
+          "precipitation_high": 89,
+          "precipitation_low": 89,
           "wind_speed": 9,
           "wind_direction": "S"
         },
@@ -4650,24 +4646,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "22 &#176F",
-      "Wind": "East @ 29 MPH",
-      "Snow depth": "41.3\"",
-      "Humidity": "100 %",
-      "Barometer": "29.57\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "43.0\"",
-        "Min": "38.7\"",
-        "1 Hr": "-0.2\"",
-        "3 Hr": "-0.1\"",
-        "6 Hr": "-0.6\"",
-        "12 Hr": "-1.0\"",
-        "24 Hr": "-0.7\""
-      },
-      "season_total_in": 72.1
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4707,8 +4689,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 1, 2027, 12:28 pm",
-      "time": 1798835301000,
+      "date": "January 1, 2027, 12:40 pm",
+      "time": 1798836023000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "30",
       "forecast": [
@@ -4876,15 +4858,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Fri, 01 Jan 2027 20:02:20 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:32:23 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Fri, 01 Jan 2027 20:02:43 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:32:51 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Fri, 01 Jan 2027 20:01:51 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:32:11 GMT"
     }
   },
   "gfs_snowfall": {
