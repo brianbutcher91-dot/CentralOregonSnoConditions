@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:15:32.459525+00:00",
+  "generated_at": "2027-01-01T13:30:22.844163+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2027-01-01T05:00:00-08:00",
+          "startTime": "2027-01-01T04:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 11,
@@ -17,11 +17,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
-          "windSpeed": "9 mph",
+          "windSpeed": "10 mph",
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 11, with temperatures rising to around 13 overnight. Southwest wind around 9 mph.",
+          "detailedForecast": "Partly cloudy. Low around 11, with temperatures rising to around 13 overnight. Wind chill values as low as 0. Southwest wind around 10 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 2073
         },
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 3,
-        "wind_direction_deg": 90,
+        "wind_speed_mph": 12.0,
+        "wind_direction_deg": 135,
         "snow_level_ft": 1601,
         "temp_f": 21
       },
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2027-01-01T05:00:00-08:00",
+          "startTime": "2027-01-01T04:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 13,
@@ -1849,7 +1849,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2027-01-01T05:00:00-08:00",
+          "startTime": "2027-01-01T04:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "Overnight",
-          "startTime": "2027-01-01T05:00:00-08:00",
+          "startTime": "2027-01-01T04:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 17,
@@ -2473,11 +2473,11 @@
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
-          "windSpeed": "0 mph",
-          "windDirection": "",
+          "windSpeed": "1 mph",
+          "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear. Low around 17, with temperatures rising to around 19 overnight. Wind around 0 mph.",
+          "detailedForecast": "Mostly clear. Low around 17, with temperatures rising to around 19 overnight. Northwest wind around 1 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 1601
         },
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 21,
-      "wind_speed_mph": 3,
-      "wind_direction_deg": 90,
+      "wind_speed_mph": 12.0,
+      "wind_direction_deg": 135,
       "snow_level_ft": 1601,
       "precip_chance_today": 1,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.7,
+      "snowfall_24h_in": 2.0,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3103,20 +3103,12 @@
       "snow_level_ft": 1827,
       "precip_chance_today": 1,
       "snowfall_12h_in": null,
-      "snowfall_24h_in": 6.0,
-      "snowfall_48h_in": 15.0
+      "snowfall_24h_in": 5.0,
+      "snowfall_48h_in": 11.0
     }
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-31T05:00:00.000Z",
-        "temp_f": 16.63,
-        "wind_speed_mph": 12.1,
-        "wind_direction_deg": 95.7,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-31T06:00:00.000Z",
         "temp_f": 16.95,
@@ -3298,6 +3290,14 @@
         "temp_f": 15.73,
         "wind_speed_mph": 9.83,
         "wind_direction_deg": 185.6,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2027-01-01T05:00:00.000Z",
+        "temp_f": 15.47,
+        "wind_speed_mph": 8.75,
+        "wind_direction_deg": 188.0,
         "precip_in": null,
         "period": "historical"
       },
@@ -4323,7 +4323,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 17,
+        "temperature": 16,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4339,7 +4339,7 @@
           "temperature_low": 14,
           "precipitation_high": 85,
           "precipitation_low": 85,
-          "wind_speed": 6,
+          "wind_speed": 5,
           "wind_direction": "ESE"
         },
         {
@@ -4350,10 +4350,10 @@
           "weather_icon": "dor-snow",
           "id": 1798920000,
           "day": "Saturday",
-          "temperature_high": 25,
+          "temperature_high": 26,
           "temperature_low": 9,
-          "precipitation_high": 89,
-          "precipitation_low": 89,
+          "precipitation_high": 88,
+          "precipitation_low": 88,
           "wind_speed": 9,
           "wind_direction": "S"
         },
@@ -4458,9 +4458,9 @@
           "primary": true,
           "nonstandardizedDataPoints": {
             "depth": "48.55",
-            "timestamp": "2027-01-01T04:00:00.000Z"
+            "timestamp": "2027-01-01T05:00:00.000Z"
           },
-          "temperature": "17.43",
+          "temperature": "15.9",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4504,14 +4504,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T04:00:00.000Z"
+            "timestamp": "2027-01-01T05:00:00.000Z"
           },
-          "temperature": "16.99",
+          "temperature": "17.18",
           "wind": {
-            "low": "20.59",
-            "high": "29.75",
+            "low": "18.81",
+            "high": "29.53",
             "current": null,
-            "average": "20.59",
+            "average": "18.81",
             "direction": "SW"
           },
           "humidity": "0",
@@ -4527,14 +4527,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T04:00:00.000Z"
+            "timestamp": "2027-01-01T05:00:00.000Z"
           },
-          "temperature": "15.73",
+          "temperature": "15.47",
           "wind": {
-            "low": "9.83",
-            "high": "17.67",
+            "low": "8.75",
+            "high": "14.54",
             "current": null,
-            "average": "9.83",
+            "average": "8.75",
             "direction": "S"
           },
           "humidity": null,
@@ -4550,14 +4550,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T04:00:00.000Z"
+            "timestamp": "2027-01-01T05:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "7.966",
-            "high": "13.2",
+            "low": "7.369",
+            "high": "12.3",
             "current": null,
-            "average": "7.966",
+            "average": "7.369",
             "direction": "SSW"
           },
           "humidity": null,
@@ -4642,10 +4642,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "25 &#176F",
+      "Wind": "SE @ 12 MPH",
+      "Snow depth": "41.9\"",
+      "Humidity": "78 %",
+      "Barometer": "29.69\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "43.0\"",
+        "Min": "37.6\"",
+        "1 Hr": "0.2\"",
+        "3 Hr": "-0.1\"",
+        "6 Hr": "-0.3\"",
+        "12 Hr": "-0.7\"",
+        "24 Hr": "2.0\""
+      },
+      "season_total_in": 72.1
     },
     "webcams": {
       "Base Area": {
@@ -4685,8 +4699,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 1, 2027, 5:10 am",
-      "time": 1798809026000,
+      "date": "January 1, 2027, 5:19 am",
+      "time": 1798809568000,
       "current_weather": "Partly Sunny",
       "current_temperature": "23",
       "forecast": [
@@ -4753,15 +4767,15 @@
         }
       ],
       "attribution": "",
-      "trails_updated": "December 31, 2026 5:11 am",
+      "trails_updated": "January 1, 2027 5:15 am",
       "lifts_trails_page_updated": "December 31, 2026 5:11 am",
-      "conditions_table_updated": "December 31, 2026 5:11 am",
+      "conditions_table_updated": "January 1, 2027 5:15 am",
       "conditions_table": {
         "headline": "Snow Totals",
         "conditions_table_live": true,
         "table": [
           {
-            "value": "6\u201d",
+            "value": "5\u201d",
             "field_type": "24 Hour",
             "label": "24 Hr",
             "use_in_main_header": false,
@@ -4769,7 +4783,7 @@
             "header_label": "24 Hr"
           },
           {
-            "value": "15\u201d",
+            "value": "11\u201d",
             "field_type": "48 Hour",
             "label": "48 Hr",
             "use_in_main_header": false,
@@ -4777,7 +4791,7 @@
             "header_label": "48 Hr"
           },
           {
-            "value": "29.5\u201d",
+            "value": "32\u201d",
             "field_type": "1 Week",
             "label": "7 Day",
             "use_in_main_header": false,
@@ -4793,7 +4807,7 @@
             "header_label": "Base Depth"
           },
           {
-            "value": "76.6\u201d",
+            "value": "81.6\u201d",
             "field_type": "Season Total",
             "label": "Season Total",
             "use_in_main_header": false,
@@ -4817,16 +4831,16 @@
             "header_label": "Trails Open"
           }
         ],
-        "conditions_table_updated_at": "December 31, 2026 5:11 am"
+        "conditions_table_updated_at": "January 1, 2027 5:15 am"
       },
-      "todays_report_updated": "December 31, 2026 5:10 am"
+      "todays_report_updated": "January 1, 2027 5:15 am"
     },
     "snow_totals": {
-      "24 Hr": "6\u201d",
-      "48 Hr": "15\u201d",
-      "7 Day": "29.5\u201d",
+      "24 Hr": "5\u201d",
+      "48 Hr": "11\u201d",
+      "7 Day": "32\u201d",
       "Base Depth": "30\u201d",
-      "Season Total": "76.6\u201d",
+      "Season Total": "81.6\u201d",
       "Lifts Open": "5/6",
       "Trails Open": "27/30"
     },
