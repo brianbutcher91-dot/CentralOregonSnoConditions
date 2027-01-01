@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:15:20.869509+00:00",
+  "generated_at": "2027-01-01T20:30:21.746669+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T12:00:00-08:00",
+          "startTime": "2027-01-01T11:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 25,
@@ -2156,7 +2156,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T12:00:00-08:00",
+          "startTime": "2027-01-01T11:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 38,
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T12:00:00-08:00",
+          "startTime": "2027-01-01T11:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -3092,7 +3092,7 @@
       "snow_level_ft": 2363,
       "precip_chance_today": 1,
       "snowfall_12h_in": -1.0,
-      "snowfall_24h_in": -1.0,
+      "snowfall_24h_in": -0.7,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-31T12:00:00.000Z",
-        "temp_f": 20.34,
-        "wind_speed_mph": 6.786,
-        "wind_direction_deg": 107.3,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-31T13:00:00.000Z",
         "temp_f": 20.97,
@@ -3298,6 +3290,14 @@
         "temp_f": 18.94,
         "wind_speed_mph": 9.39,
         "wind_direction_deg": 96.0,
+        "precip_in": null,
+        "period": "historical"
+      },
+      {
+        "time": "2027-01-01T12:00:00.000Z",
+        "temp_f": 19.59,
+        "wind_speed_mph": 9.94,
+        "wind_direction_deg": 93.9,
         "precip_in": null,
         "period": "historical"
       },
@@ -4186,6 +4186,10 @@
       {
         "time": "2027-01-01T19:15:26.487858+00:00",
         "precip_in": 4
+      },
+      {
+        "time": "2027-01-01T20:30:22.251447+00:00",
+        "precip_in": 4
       }
     ]
   },
@@ -4196,7 +4200,7 @@
       "swe_in": 9.4,
       "swe_in_date": "2026-12-31",
       "change_12h_in": -2,
-      "change_24h_in": 0
+      "change_24h_in": -2
     },
     "Three Creek / Tam McArthur (Three Creeks Meadow)": {
       "snow_depth_in": 14,
@@ -4327,7 +4331,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 24,
+        "temperature": 25,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4341,8 +4345,8 @@
           "day": "Friday",
           "temperature_high": 23,
           "temperature_low": 13,
-          "precipitation_high": 77,
-          "precipitation_low": 77,
+          "precipitation_high": 76,
+          "precipitation_low": 76,
           "wind_speed": 5,
           "wind_direction": "ESE"
         },
@@ -4354,8 +4358,8 @@
           "weather_icon": "dor-snow",
           "id": 1798920000,
           "day": "Saturday",
-          "temperature_high": 26,
-          "temperature_low": 9,
+          "temperature_high": 27,
+          "temperature_low": 8,
           "precipitation_high": 88,
           "precipitation_low": 88,
           "wind_speed": 9,
@@ -4369,7 +4373,7 @@
           "weather_icon": "dor-snow",
           "id": 1799006400,
           "day": "Sunday",
-          "temperature_high": 23,
+          "temperature_high": 27,
           "temperature_low": 16,
           "precipitation_high": 96,
           "precipitation_low": 96,
@@ -4461,10 +4465,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "48.36",
-            "timestamp": "2027-01-01T11:00:00.000Z"
+            "depth": "48.27",
+            "timestamp": "2027-01-01T12:00:00.000Z"
           },
-          "temperature": "23.52",
+          "temperature": "25.18",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4508,14 +4512,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T11:00:00.000Z"
+            "timestamp": "2027-01-01T12:00:00.000Z"
           },
-          "temperature": "17.26",
+          "temperature": "17.2",
           "wind": {
-            "low": "26.55",
-            "high": "36.24",
+            "low": "28.39",
+            "high": "36.46",
             "current": null,
-            "average": "26.55",
+            "average": "28.39",
             "direction": "ESE"
           },
           "humidity": "0",
@@ -4531,14 +4535,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T11:00:00.000Z"
+            "timestamp": "2027-01-01T12:00:00.000Z"
           },
-          "temperature": "18.94",
+          "temperature": "19.59",
           "wind": {
-            "low": "9.39",
-            "high": "16.11",
+            "low": "9.94",
+            "high": "18.79",
             "current": null,
-            "average": "9.39",
+            "average": "9.94",
             "direction": "E"
           },
           "humidity": null,
@@ -4554,14 +4558,14 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T11:00:00.000Z"
+            "timestamp": "2027-01-01T12:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "22.35",
-            "high": "36.69",
+            "low": "25.17",
+            "high": "38.48",
             "current": null,
-            "average": "22.35",
+            "average": "25.17",
             "direction": "ESE"
           },
           "humidity": null,
@@ -4649,19 +4653,19 @@
     "weather": {
       "Temperature": "22 &#176F",
       "Wind": "East @ 29 MPH",
-      "Snow depth": "41.1\"",
+      "Snow depth": "41.3\"",
       "Humidity": "100 %",
-      "Barometer": "29.58\" Hg"
+      "Barometer": "29.57\" Hg"
     },
     "snow_totals": {
       "trend": {
         "Max": "43.0\"",
         "Min": "38.7\"",
-        "1 Hr": "-0.3\"",
-        "3 Hr": "-0.4\"",
+        "1 Hr": "-0.2\"",
+        "3 Hr": "-0.1\"",
         "6 Hr": "-0.6\"",
         "12 Hr": "-1.0\"",
-        "24 Hr": "-1.0\""
+        "24 Hr": "-0.7\""
       },
       "season_total_in": 72.1
     },
@@ -4703,14 +4707,14 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 1, 2027, 12:04 pm",
-      "time": 1798833864000,
+      "date": "January 1, 2027, 12:28 pm",
+      "time": 1798835301000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "30",
       "forecast": [
         {
           "day": "Friday",
-          "day_forecast": "Mostly cloudy, with a high near 30. East wind 3 to 7 mph. ",
+          "day_forecast": "Mostly cloudy, with a temperature falling to around 26 by 5pm. East wind 3 to 7 mph. ",
           "night_forecast": "Mostly cloudy, with a low around 18. Light north wind. "
         },
         {
