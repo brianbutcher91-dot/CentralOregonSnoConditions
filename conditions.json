@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:15:22.090938+00:00",
+  "generated_at": "2027-01-01T15:30:48.547811+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 14.0,
-        "wind_direction_deg": 112.5,
+        "wind_speed_mph": 3,
+        "wind_direction_deg": 100,
         "snow_level_ft": 1575,
         "temp_f": 19
       },
@@ -928,7 +928,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T06:00:00-08:00",
+          "startTime": "2027-01-01T07:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 22,
@@ -944,7 +944,7 @@
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny. High near 22, with temperatures falling to around 19 in the afternoon. East wind 5 to 9 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2230
+          "snowLevelFt": 2100
         },
         {
           "number": 2,
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T07:00:00-08:00",
+          "startTime": "2027-01-01T06:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -2471,7 +2471,7 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 0
+            "value": 1
           },
           "windSpeed": "1 mph",
           "windDirection": "N",
@@ -2479,7 +2479,7 @@
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny. High near 36, with temperatures falling to around 30 in the afternoon. North wind around 1 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1391
+          "snowLevelFt": 1601
         },
         {
           "number": 2,
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T07:00:00-08:00",
+          "startTime": "2027-01-01T06:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -2786,7 +2786,7 @@
           "shortForecast": "Patchy Freezing Fog then Partly Sunny",
           "detailedForecast": "Patchy freezing fog before 10am. Partly sunny. High near 36, with temperatures falling to around 30 in the afternoon. Northeast wind around 3 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1653
+          "snowLevelFt": 1942
         },
         {
           "number": 2,
@@ -3081,18 +3081,18 @@
       "snow_level_ft": 2152,
       "precip_chance_today": 1,
       "snowfall_12h_in": null,
-      "snowfall_24h_in": 4,
-      "snowfall_48h_in": 8
+      "snowfall_24h_in": 8,
+      "snowfall_48h_in": 11
     },
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 19,
-      "wind_speed_mph": 14.0,
-      "wind_direction_deg": 112.5,
+      "wind_speed_mph": 3,
+      "wind_direction_deg": 100,
       "snow_level_ft": 1575,
       "precip_chance_today": 1,
-      "snowfall_12h_in": -0.7,
-      "snowfall_24h_in": -0.5,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -3109,14 +3109,6 @@
   },
   "bachelor_timeseries": {
     "hourly": [
-      {
-        "time": "2026-12-31T07:00:00.000Z",
-        "temp_f": 17.03,
-        "wind_speed_mph": 9.22,
-        "wind_direction_deg": 91.2,
-        "precip_in": null,
-        "period": "historical"
-      },
       {
         "time": "2026-12-31T08:00:00.000Z",
         "temp_f": 17.17,
@@ -3302,12 +3294,12 @@
         "period": "historical"
       },
       {
-        "time": "2027-01-01T07:00:00+00:00",
-        "temp_f": 17.0,
-        "wind_speed_mph": 11.5,
-        "wind_direction_deg": 200,
-        "precip_in": 0.0,
-        "period": "forecast"
+        "time": "2027-01-01T07:00:00.000Z",
+        "temp_f": 15.42,
+        "wind_speed_mph": 8.87,
+        "wind_direction_deg": 160.9,
+        "precip_in": null,
+        "period": "historical"
       },
       {
         "time": "2027-01-01T08:00:00+00:00",
@@ -4335,7 +4327,7 @@
   "mtbachelor": {
     "weather": {
       "current": {
-        "temperature": 17,
+        "temperature": 19,
         "weather_icon": "dor-mostlycloudy"
       },
       "forecast": [
@@ -4348,7 +4340,7 @@
           "id": 1798833600,
           "day": "Friday",
           "temperature_high": 24,
-          "temperature_low": 13,
+          "temperature_low": 12,
           "precipitation_high": 85,
           "precipitation_low": 85,
           "wind_speed": 5,
@@ -4469,10 +4461,10 @@
           "active": true,
           "primary": true,
           "nonstandardizedDataPoints": {
-            "depth": "48.45",
-            "timestamp": "2027-01-01T06:00:00.000Z"
+            "depth": "48.49",
+            "timestamp": "2027-01-01T07:00:00.000Z"
           },
-          "temperature": "16.77",
+          "temperature": "18.88",
           "wind": {
             "low": "0",
             "high": "0",
@@ -4516,15 +4508,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T06:00:00.000Z"
+            "timestamp": "2027-01-01T07:00:00.000Z"
           },
-          "temperature": "17.32",
+          "temperature": "17.53",
           "wind": {
-            "low": "17.04",
-            "high": "23.49",
+            "low": "12.52",
+            "high": "19.24",
             "current": null,
-            "average": "17.04",
-            "direction": "SW"
+            "average": "12.52",
+            "direction": "SSW"
           },
           "humidity": "0",
           "display_name": "Pine Marten",
@@ -4539,15 +4531,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T06:00:00.000Z"
+            "timestamp": "2027-01-01T07:00:00.000Z"
           },
-          "temperature": "15.48",
+          "temperature": "15.42",
           "wind": {
-            "low": "8.21",
-            "high": "11.86",
+            "low": "8.87",
+            "high": "14.99",
             "current": null,
-            "average": "8.21",
-            "direction": "S"
+            "average": "8.87",
+            "direction": "SSE"
           },
           "humidity": null,
           "display_name": "Cloud Chaser",
@@ -4562,15 +4554,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T06:00:00.000Z"
+            "timestamp": "2027-01-01T07:00:00.000Z"
           },
           "temperature": null,
           "wind": {
-            "low": "5.759",
-            "high": "10.07",
+            "low": "8.17",
+            "high": "12.53",
             "current": null,
-            "average": "5.759",
-            "direction": "S"
+            "average": "8.17",
+            "direction": "SE"
           },
           "humidity": null,
           "display_name": "Northwest",
@@ -4602,32 +4594,32 @@
       }
     },
     "latest_report": {
-      "id": "20d3bd50-07ba-4bb4-bd98-21249533cc59",
-      "name": "Snow Report 2027-01-01 07:00:00",
-      "date": "2027-01-01 07:00:00",
+      "id": "b9688d9a-a304-4971-80c2-9d9178faab52",
+      "name": "Snow Report 2027-01-01 07:30:00",
+      "date": "2027-01-01 07:30:00",
       "location": {
-        "uuid": "d23b232c-529b-4408-9a10-602ab79c548a",
-        "name": "Primary"
+        "uuid": "b834f870-b754-4c97-8518-46ca350d9ae7",
+        "name": "Nordic"
       },
-      "report": "<p lang=\"EN-US\"><strong>7:00 AM Update: </strong>Happy New Year! Today's forecast calls for a beatiful start to the year, with mainly clear skies, light winds and temps in the twenties all day. We are wishing everyone a wonderful start to 2027. See you out there!</p><p lang=\"EN-US\">Lava Tube carpet is open to the public and located at Sunrise Lodge, while Chipmunk carpet in West Village is for Ski School use only.&nbsp;</p><p lang=\"EN-US\">Ski area boundaries are now East Bowls &gt; East Catchline &gt; Wanoga on the east and Kangaroo on the west. <strong>Do not enter closed terrain. </strong>The Cone Uphill Route and Common Corridor are open 24/7 unless otherwise noted. The Pine Marten Uphill Route is open 9am-3:30pm unless otherwise noted. Please review our new <a href=\"https://www.mtbachelor.com/the-mountain/resort-policies-safety/uphill-travel/\"><strong><u>Uphill Travel &amp; Common Corridor Policy</u></strong></a> before accessing the mountain.&nbsp; &nbsp;&nbsp;</p><p lang=\"EN-US\"><strong>Be Advised: </strong>Early season conditions exist across the mountain. Expect marked and unmarked obstacles.<strong> </strong>With snow stacking up, keep in mind that snow immersion suffocation (SIS) and tree well risk can be present. Educate yourself on deep snow safety <a href=\"https://nsaa.org/NSAA/NSAA/Safety/Tree_Well_Deep_Snow_Safety.aspx\"><strong><u>here</u></strong></a>.&nbsp;&nbsp;</p><p lang=\"EN-US\"><strong>Amenities:</strong>&nbsp;<a href=\"https://www.mtbachelor.com/the-mountain/getting-to-around-mt-bachelor/shuttle/interlodge-shuttle/\"><strong><u>Interlodge shuttle services</u></strong></a> run throughout the day from Sunrise to Skyliner to West Village. The CET shuttle schedule can be found <a href=\"https://cascadeseasttransit.com/ride/mt-bachelor-winter/\"><strong><u>here</u></strong></a>. <a href=\"https://www.mtbachelor.com/events-activities/snow-tubing/\"><strong><u>Snow Tubing</u></strong></a><strong> </strong>is open daily through January 3 and can be booked online. <strong>Mt. Bachelor does not allow personal sleds or sledding anywhere in its base areas or on its ski trails.</strong>&nbsp;</p><p lang=\"EN-US\"><strong>Terrain Expansion Update: </strong>We are targeting January 10 for Northwest's opening, conditions permitting. The grooming team has started building the access road to Summit, which is the first step to opening that lift. We will provide updates as&nbsp;progress continues.</p>",
+      "report": "<p>Friday, January 1st,&nbsp;7:30 a.m.</p><p>Happy New Year from the Mt. Bachelor Nordic Center! And what a fine start to 2027 we have in store as we approach 100% of our trail network being open! From the farthest reaches of the Lowers (Black/Advanced) to our trusty Uppers (Green/Beginner-friendly), and all the sweet skiing in between (Blue/Intermediate), we've got you covered with refreshed skate cord and crisp classic tracks. Rich's Range remains the lone holdout, but it's standing by, patiently awaiting its invitation to join the party. We're reading a frosty 17* at the lodge to kick things off, with temperatures expected to climb into the mid-20's as we glide into the new year. We received 4\" of new snow overnight, bringing our base depth to 48\" with systems set to stack that total in the coming week. The snow temp is clocking a stone-cold -10*C/14*F to start the early morning and is squeaky cold and supple. Here's to breaking out the hard wax and staying that way for winter! For those seeking a snowshoeing stroll, Yellow, Orange, and Red trails are open and ready for a snowy adventure.</p><p>\ud83d\udc49To kick off the new year, Mt. Bachelor Nordic is excited to host the New Year's Relay starting at 10am! This annual, family-friendly event, brought to you by MBSEF and partners, is all about fun, costumes, and a little friendly competition. Think less time trials and more T-Rex and Tiaras! Teams will tackle a short relay-style loop through the Upper Trails, making this a great way to start 2027 with a little wintertime fun!</p><p>\ud83d\udc49Join us tonight for our 3rd Sunset snowshoe tour hosted by local author and historian Glenn Voelz. This hour-and-half interpretive tour begins at 4pm and discusses Mount Bachelor's natural and cultural history while exploring the spectacular alpine scenery. The tour covers a two-mile route that gently climbs to a stunning high point for sunset, traverses to capture breathtaking views of the Three Sisters Wilderness, pauses for a trailside hot chocolate break, and returns to the Nordic Lodge as dusk descends upon the snowy landscape. See the Mt. Bachelor Nordic events page for more details on this and future events! <a href=\"https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.mtbachelor.com%2Fnordic%2Fevents%2F&amp;data=05%7C02%7Cmolderbak%40mtbachelor.com%7Cc1d76ade10eb40b2bd4108df681aa21a%7C5ed1ad7bc5e748f3aa87306ee04cfb2a%7C0%7C0%7C639344135732630744%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=XV524HKGEc8Zjk3XemuEb8ttjXQ5lmV4adnjQ1Vqi5E%3D&amp;reserved=0\"><u>https://www.mtbachelor.com/nordic/events/</u></a></p><p><br>&nbsp;</p><p>\u2744\ufe0f\ud83c\udf7e\ud83c\udf8a\u2744\ufe0fHAPPY NEW YEAR FROM ALL OF US AT MT. BACHELOR NORDIC! \u2744\ufe0f\ud83c\udf8a\ud83c\udf7e\u2744\ufe0f</p><p>As we welcome a new year doing what we love, we'd like to take a moment to thank our wonderful guests, our dedicated mountain team, and everyone who makes this Nordic community such a special place. It's the people who share these trails, lend a helping hand, offer a friendly smile, and return season after season who make this more than just a place to ski. Thank you for being part of it<strong>.</strong> All of us at the Mt. Bachelor Nordic Center wish you a very happy New Year!</p>",
       "amount": 4,
       "overnight_amount": 0,
       "base_depth": 48,
       "unit_of_measurement": "in",
       "author": {
-        "name": "Marshall",
-        "image": "https://cms.mtbachelor.com/sites/default/files/pictures/2026-12/Marshall.jpg"
+        "name": "Presley",
+        "image": "https://cms.mtbachelor.com/sites/default/files/pictures/2026-12/Presley_100x100.jpg"
       },
-      "created": 1798815287,
-      "updated": 1798815287,
+      "created": 1798816851,
+      "updated": 1798816851,
       "computed": {
-        "24_hour": 4,
-        "48_hour": 8,
-        "72_hour": 11,
+        "24_hour": 8,
+        "48_hour": 11,
+        "72_hour": 13,
         "7_day": 24,
-        "30_day": 78,
+        "30_day": 77,
         "month": 4,
-        "total": 107
+        "total": 77
       }
     },
     "webcams": {
@@ -4654,24 +4646,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "26 &#176F",
-      "Wind": "ESE @ 14 MPH",
-      "Snow depth": "41.7\"",
-      "Humidity": "77 %",
-      "Barometer": "29.68\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "43.0\"",
-        "Min": "37.6\"",
-        "1 Hr": "0.0\"",
-        "3 Hr": "-0.2\"",
-        "6 Hr": "-0.4\"",
-        "12 Hr": "-0.7\"",
-        "24 Hr": "-0.5\""
-      },
-      "season_total_in": 72.1
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4711,8 +4689,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 1, 2027, 7:10 am",
-      "time": 1798816223000,
+      "date": "January 1, 2027, 7:19 am",
+      "time": 1798816762000,
       "current_weather": "Partly Sunny",
       "current_temperature": "25",
       "forecast": [
