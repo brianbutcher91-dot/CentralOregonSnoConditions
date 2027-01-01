@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:30:36.138966+00:00",
+  "generated_at": "2027-01-01T16:45:22.746648+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -7,7 +7,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T07:00:00-08:00",
+          "startTime": "2027-01-01T08:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 25,
@@ -21,7 +21,7 @@
           "windDirection": "SE",
           "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny. High near 25, with temperatures falling to around 18 in the afternoon. Wind chill values as low as 0. Southeast wind 5 to 9 mph.",
+          "detailedForecast": "Partly sunny. High near 25, with temperatures falling to around 18 in the afternoon. Southeast wind 5 to 9 mph.",
           "precipitationAmountIn": 0.0,
           "snowLevelFt": 2152
         },
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T08:00:00-08:00",
+          "startTime": "2027-01-01T07:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 27,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 3,
-        "wind_direction_deg": 90,
+        "wind_speed_mph": 17.0,
+        "wind_direction_deg": 112.5,
         "snow_level_ft": 1523,
         "temp_f": 19
       },
@@ -1849,7 +1849,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T08:00:00-08:00",
+          "startTime": "2027-01-01T07:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 32,
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "New Year's Day",
-          "startTime": "2027-01-01T06:00:00-08:00",
+          "startTime": "2027-01-01T08:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 36,
@@ -2471,7 +2471,7 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 1
+            "value": 0
           },
           "windSpeed": "1 mph",
           "windDirection": "N",
@@ -2479,7 +2479,7 @@
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny. High near 36, with temperatures falling to around 30 in the afternoon. North wind around 1 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1601
+          "snowLevelFt": 1391
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 19,
-      "wind_speed_mph": 3,
-      "wind_direction_deg": 90,
+      "wind_speed_mph": 17.0,
+      "wind_direction_deg": 112.5,
       "snow_level_ft": 1523,
       "precip_chance_today": 1,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.6,
+      "snowfall_24h_in": 1.2,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4220,7 +4220,7 @@
       "swe_in": 2.2,
       "swe_in_date": "2026-12-31",
       "change_12h_in": -1,
-      "change_24h_in": 1
+      "change_24h_in": 0
     }
   },
   "odot_cams": {
@@ -4340,9 +4340,9 @@
           "id": 1798833600,
           "day": "Friday",
           "temperature_high": 24,
-          "temperature_low": 14,
-          "precipitation_high": 85,
-          "precipitation_low": 85,
+          "temperature_low": 15,
+          "precipitation_high": 87,
+          "precipitation_low": 87,
           "wind_speed": 5,
           "wind_direction": "ESE"
         },
@@ -4646,10 +4646,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "26 &#176F",
+      "Wind": "ESE @ 17 MPH",
+      "Snow depth": "41.6\"",
+      "Humidity": "75 %",
+      "Barometer": "29.66\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "43.0\"",
+        "Min": "37.6\"",
+        "1 Hr": "-0.1\"",
+        "3 Hr": "0.0\"",
+        "6 Hr": "-0.2\"",
+        "12 Hr": "-0.6\"",
+        "24 Hr": "1.2\""
+      },
+      "season_total_in": 72.1
     },
     "webcams": {
       "Base Area": {
@@ -4689,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 1, 2027, 8:16 am",
-      "time": 1798820186000,
+      "date": "January 1, 2027, 8:40 am",
+      "time": 1798821620000,
       "current_weather": "Partly Sunny",
       "current_temperature": "25",
       "forecast": [
@@ -4757,9 +4771,9 @@
         }
       ],
       "attribution": "",
-      "trails_updated": "January 1, 2027 6:54 am",
+      "trails_updated": "January 1, 2027 8:39 am",
       "lifts_trails_page_updated": "January 1, 2027 5:33 am",
-      "conditions_table_updated": "January 1, 2027 6:54 am",
+      "conditions_table_updated": "January 1, 2027 8:39 am",
       "conditions_table": {
         "headline": "Snow Totals",
         "conditions_table_live": true,
@@ -4789,7 +4803,7 @@
             "header_label": "7 Day"
           },
           {
-            "value": "32\u201d",
+            "value": "34\u201d",
             "field_type": "Base",
             "label": "Base Depth",
             "use_in_main_header": false,
@@ -4821,7 +4835,7 @@
             "header_label": "Trails Open"
           }
         ],
-        "conditions_table_updated_at": "January 1, 2027 6:54 am"
+        "conditions_table_updated_at": "January 1, 2027 8:39 am"
       },
       "todays_report_updated": "January 1, 2027 6:54 am"
     },
@@ -4858,15 +4872,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Fri, 01 Jan 2027 16:02:01 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:32:26 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Fri, 01 Jan 2027 16:02:36 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:32:30 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Fri, 01 Jan 2027 16:02:17 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:31:58 GMT"
     }
   },
   "gfs_snowfall": {
