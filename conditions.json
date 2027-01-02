@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-02T11:30:23.095562+00:00",
+  "generated_at": "2027-01-02T11:45:18.740115+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2027-01-02T03:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2027-01-01T23:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 9,
@@ -15,15 +15,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 5
+            "value": 9
           },
-          "windSpeed": "7 to 10 mph",
+          "windSpeed": "6 to 10 mph",
           "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 9, with temperatures rising to around 11 overnight. Wind chill values as low as -2. Northwest wind 7 to 10 mph.",
+          "detailedForecast": "Partly cloudy. Low around 9, with temperatures rising to around 11 overnight. Wind chill values as low as -2. Northwest wind 6 to 10 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1811
+          "snowLevelFt": 2151
         },
         {
           "number": 2,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 14.0,
+        "wind_speed_mph": 12.0,
         "wind_direction_deg": 225,
         "snow_level_ft": 1470,
         "temp_f": 18
@@ -2155,8 +2155,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2027-01-02T03:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2027-01-01T23:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 21,
@@ -2164,15 +2164,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 10
+            "value": 19
           },
           "windSpeed": "2 mph",
           "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
           "shortForecast": "Patchy Freezing Fog",
-          "detailedForecast": "Patchy freezing fog. Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. West wind around 2 mph.",
+          "detailedForecast": "Patchy freezing fog and a slight chance of snow. Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. West wind around 2 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1627
+          "snowLevelFt": 1811
         },
         {
           "number": 2,
@@ -2769,8 +2769,8 @@
       "periods": [
         {
           "number": 1,
-          "name": "Overnight",
-          "startTime": "2027-01-02T03:00:00-08:00",
+          "name": "Tonight",
+          "startTime": "2027-01-01T23:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 13,
@@ -2778,15 +2778,15 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 6
+            "value": 15
           },
-          "windSpeed": "1 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
+          "windSpeed": "2 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
           "shortForecast": "Patchy Freezing Fog",
-          "detailedForecast": "Patchy freezing fog. Partly cloudy. Low around 13, with temperatures rising to around 15 overnight. West wind around 1 mph.",
+          "detailedForecast": "Patchy freezing fog and a slight chance of snow. Mostly cloudy. Low around 13, with temperatures rising to around 15 overnight. Northwest wind around 2 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1732
+          "snowLevelFt": 2021
         },
         {
           "number": 2,
@@ -3079,7 +3079,7 @@
       "wind_speed_mph": 7,
       "wind_direction_deg": 310,
       "snow_level_ft": 1811,
-      "precip_chance_today": 5,
+      "precip_chance_today": 9,
       "snowfall_12h_in": null,
       "snowfall_24h_in": 4,
       "snowfall_48h_in": 8
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 18,
-      "wind_speed_mph": 14.0,
+      "wind_speed_mph": 12.0,
       "wind_direction_deg": 225,
       "snow_level_ft": 1470,
       "precip_chance_today": 5,
       "snowfall_12h_in": -0.9,
-      "snowfall_24h_in": -1.8,
+      "snowfall_24h_in": -1.5,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4182,6 +4182,10 @@
       {
         "time": "2027-01-02T10:30:38.219797+00:00",
         "precip_in": 4
+      },
+      {
+        "time": "2027-01-02T11:45:19.017321+00:00",
+        "precip_in": 4
       }
     ]
   },
@@ -4231,7 +4235,7 @@
         "milepoint": 21.11,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/Century Dr at MP 21.11 E_pid3545.JPG",
         "cctv-other": "Century Drive at MP 21.11",
-        "last-update-time": "2027-01-01T03:44:21.697-08:00",
+        "last-update-time": "2027-01-02T03:44:31.27-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=3545"
       },
       {
@@ -4244,7 +4248,7 @@
         "milepoint": 21.11,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/Century Dr at MP 21.11 W_pid3557.JPG",
         "cctv-other": "Century Drive at MP 21.11",
-        "last-update-time": "2027-01-01T03:44:21.553-08:00",
+        "last-update-time": "2027-01-02T03:44:31.317-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=3557"
       }
     ],
@@ -4259,7 +4263,7 @@
         "milepoint": 80.14,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/Santiam Pass_pid2728.JPG",
         "cctv-other": "US20 at Santiam Pass",
-        "last-update-time": "2027-01-01T03:44:13.637-08:00",
+        "last-update-time": "2027-01-02T03:44:23.183-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=2728"
       },
       {
@@ -4272,7 +4276,7 @@
         "milepoint": 80.14,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/Santiam Pass WB_pid5258.jpg",
         "cctv-other": "US20 at Santiam Pass",
-        "last-update-time": "2027-01-01T03:44:13.637-08:00",
+        "last-update-time": "2027-01-02T03:44:23.183-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=5258"
       }
     ],
@@ -4287,7 +4291,7 @@
         "milepoint": 63.64,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/US20atTombstone_pid1354.jpg",
         "cctv-other": "US20 at Tombstone",
-        "last-update-time": "2027-01-01T03:45:02.01-08:00",
+        "last-update-time": "2027-01-02T03:44:18.397-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=1354"
       }
     ],
@@ -4302,7 +4306,7 @@
         "milepoint": 62.0,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/WillamettePass_pid658.jpg",
         "cctv-other": "OR58 at Willamette Pass",
-        "last-update-time": "2027-01-01T03:44:20.73-08:00",
+        "last-update-time": "2027-01-02T03:44:30.673-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=658"
       },
       {
@@ -4315,7 +4319,7 @@
         "milepoint": 62.0,
         "cctv-url": "http://www.TripCheck.com/roadcams/cams/Willamette Pass_pid3351.JPG",
         "cctv-other": "OR58 at Willamette Pass",
-        "last-update-time": "2027-01-01T03:44:16.73-08:00",
+        "last-update-time": "2027-01-02T03:44:29.663-08:00",
         "tripcheck_link": "https://www.tripcheck.com/Pages/View-Custom-Cameras/?CamIds=3351"
       }
     ]
@@ -4324,7 +4328,7 @@
     "weather": {
       "current": {
         "temperature": 19,
-        "weather_icon": "dor-snow"
+        "weather_icon": "dor-cloudy"
       },
       "forecast": [
         {
@@ -4336,7 +4340,7 @@
           "id": 1798920000,
           "day": "Saturday",
           "temperature_high": 28,
-          "temperature_low": 12,
+          "temperature_low": 13,
           "precipitation_high": 91,
           "precipitation_low": 91,
           "wind_speed": 9,
@@ -4644,8 +4648,8 @@
   "hoodoo": {
     "weather": {
       "Temperature": "20 &#176F",
-      "Wind": "SW @ 14 MPH",
-      "Snow depth": "40.3\"",
+      "Wind": "SW @ 12 MPH",
+      "Snow depth": "40.4\"",
       "Humidity": "100 %",
       "Barometer": "29.38\" Hg"
     },
@@ -4654,10 +4658,10 @@
         "Max": "43.0\"",
         "Min": "39.6\"",
         "1 Hr": "-0.1\"",
-        "3 Hr": "-0.5\"",
-        "6 Hr": "-0.6\"",
+        "3 Hr": "-0.3\"",
+        "6 Hr": "-0.5\"",
         "12 Hr": "-0.9\"",
-        "24 Hr": "-1.8\""
+        "24 Hr": "-1.5\""
       },
       "season_total_in": 72.1
     },
@@ -4699,8 +4703,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 2, 2027, 2:55 am",
-      "time": 1798887317000,
+      "date": "January 2, 2027, 3:43 am",
+      "time": 1798890201000,
       "current_weather": "Partly Cloudy",
       "current_temperature": "23",
       "forecast": [
@@ -4737,13 +4741,8 @@
       "wind": "NA",
       "icon": "0103-partly-cloudy.svg",
       "max_temp": "29",
-      "min_temp": "21",
+      "min_temp": "18",
       "hourly": [
-        {
-          "time": "2a",
-          "temp": "21",
-          "details": ""
-        },
         {
           "time": "4a",
           "temp": "20",
@@ -4762,6 +4761,11 @@
         {
           "time": "10a",
           "temp": "24",
+          "details": ""
+        },
+        {
+          "time": "12p",
+          "temp": "27",
           "details": ""
         }
       ],
@@ -4867,15 +4871,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sat, 02 Jan 2027 11:01:36 GMT"
+      "last_modified": "Sat, 02 Jan 2027 11:32:49 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sat, 02 Jan 2027 11:03:03 GMT"
+      "last_modified": "Sat, 02 Jan 2027 11:33:11 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sat, 02 Jan 2027 11:02:16 GMT"
+      "last_modified": "Sat, 02 Jan 2027 11:32:19 GMT"
     }
   },
   "gfs_snowfall": {
