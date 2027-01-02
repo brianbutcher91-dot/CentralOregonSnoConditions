@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:27:16.173885+00:00",
+  "generated_at": "2027-01-02T05:30:17.496746+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -314,7 +314,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2027-01-01T21:00:00-08:00",
+          "startTime": "2027-01-01T20:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 12,
@@ -914,7 +914,7 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 3,
+        "wind_speed_mph": 18.0,
         "wind_direction_deg": 90,
         "snow_level_ft": 1759,
         "temp_f": 21
@@ -1235,7 +1235,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2027-01-01T21:00:00-08:00",
+          "startTime": "2027-01-01T20:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -1246,12 +1246,12 @@
             "value": 4
           },
           "windSpeed": "3 to 7 mph",
-          "windDirection": "N",
+          "windDirection": "NNE",
           "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. North wind 3 to 7 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. North northeast wind 3 to 7 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2205
+          "snowLevelFt": 2310
         },
         {
           "number": 2,
@@ -1542,7 +1542,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2027-01-01T21:00:00-08:00",
+          "startTime": "2027-01-01T20:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -1552,13 +1552,13 @@
             "unitCode": "wmoUnit:percent",
             "value": 9
           },
-          "windSpeed": "7 mph",
+          "windSpeed": "5 to 8 mph",
           "windDirection": "SE",
           "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. Southeast wind around 7 mph.",
+          "detailedForecast": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. Southeast wind 5 to 8 mph.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 1837
+          "snowLevelFt": 2021
         },
         {
           "number": 2,
@@ -1849,7 +1849,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2027-01-01T21:00:00-08:00",
+          "startTime": "2027-01-01T20:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 18,
@@ -2770,7 +2770,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2027-01-01T21:00:00-08:00",
+          "startTime": "2027-01-01T20:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 13,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 21,
-      "wind_speed_mph": 3,
+      "wind_speed_mph": 18.0,
       "wind_direction_deg": 90,
       "snow_level_ft": 1759,
       "precip_chance_today": 5,
-      "snowfall_12h_in": null,
-      "snowfall_24h_in": null,
+      "snowfall_12h_in": -0.4,
+      "snowfall_24h_in": -1.5,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4646,10 +4646,24 @@
     }
   },
   "hoodoo": {
-    "weather": {},
+    "weather": {
+      "Temperature": "21 &#176F",
+      "Wind": "East @ 18 MPH",
+      "Snow depth": "40.9\"",
+      "Humidity": "100 %",
+      "Barometer": "29.43\" Hg"
+    },
     "snow_totals": {
-      "trend": {},
-      "season_total_in": null
+      "trend": {
+        "Max": "43.0\"",
+        "Min": "39.6\"",
+        "1 Hr": "0.0\"",
+        "3 Hr": "-0.1\"",
+        "6 Hr": "-0.3\"",
+        "12 Hr": "-0.4\"",
+        "24 Hr": "-1.5\""
+      },
+      "season_total_in": 72.1
     },
     "webcams": {
       "Base Area": {
