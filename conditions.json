@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:00:20.668179+00:00",
+  "generated_at": "2027-01-02T03:15:34.354836+00:00",
   "forecast": {
     "Mt Bachelor": {
       "elevation_ft": 7638,
@@ -914,8 +914,8 @@
         }
       ],
       "current": {
-        "wind_speed_mph": 26.0,
-        "wind_direction_deg": 90,
+        "wind_speed_mph": 5,
+        "wind_direction_deg": 80,
         "snow_level_ft": 2047,
         "temp_f": 22
       },
@@ -2463,7 +2463,7 @@
         {
           "number": 1,
           "name": "Tonight",
-          "startTime": "2027-01-01T18:00:00-08:00",
+          "startTime": "2027-01-01T19:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
           "isDaytime": false,
           "temperature": 17,
@@ -2477,9 +2477,9 @@
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium",
           "shortForecast": "Patchy Freezing Fog",
-          "detailedForecast": "Patchy freezing fog between 7pm and 10pm, then patchy freezing fog and a slight chance of snow. Mostly cloudy. Low around 17, with temperatures rising to around 19 overnight. West wind around 1 mph. Chance of precipitation is 20%.",
+          "detailedForecast": "Patchy freezing fog before 10pm, then patchy freezing fog and a slight chance of snow. Mostly cloudy. Low around 17, with temperatures rising to around 19 overnight. West wind around 1 mph. Chance of precipitation is 20%.",
           "precipitationAmountIn": 0.0,
-          "snowLevelFt": 2625
+          "snowLevelFt": 2073
         },
         {
           "number": 2,
@@ -3087,12 +3087,12 @@
     "Hoodoo": {
       "elevation_ft": 4705,
       "temp_f": 22,
-      "wind_speed_mph": 26.0,
-      "wind_direction_deg": 90,
+      "wind_speed_mph": 5,
+      "wind_direction_deg": 80,
       "snow_level_ft": 2047,
       "precip_chance_today": 5,
-      "snowfall_12h_in": -0.6,
-      "snowfall_24h_in": -1.7,
+      "snowfall_12h_in": null,
+      "snowfall_24h_in": null,
       "snowfall_48h_in": null
     },
     "Willamette Pass": {
@@ -4194,6 +4194,10 @@
       {
         "time": "2027-01-02T02:15:26.149941+00:00",
         "precip_in": 4
+      },
+      {
+        "time": "2027-01-02T03:15:34.470047+00:00",
+        "precip_in": 4
       }
     ]
   },
@@ -4493,15 +4497,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T18:00:00.000Z"
+            "timestamp": "2027-01-01T19:00:00.000Z"
           },
-          "temperature": "20.05",
+          "temperature": "20.08",
           "wind": {
-            "low": "9.4",
-            "high": "17.9",
+            "low": "7.403",
+            "high": "16.55",
             "current": null,
-            "average": "9.4",
-            "direction": "ESE"
+            "average": "7.403",
+            "direction": "SE"
           },
           "humidity": null,
           "display_name": "Sunrise",
@@ -4585,15 +4589,15 @@
           "primary": false,
           "nonstandardizedDataPoints": {
             "depth": null,
-            "timestamp": "2027-01-01T18:00:00.000Z"
+            "timestamp": "2027-01-01T19:00:00.000Z"
           },
-          "temperature": "14.97",
+          "temperature": "15.09",
           "wind": {
-            "low": "4.794",
-            "high": "13.2",
+            "low": "3.977",
+            "high": "9.4",
             "current": null,
-            "average": "4.794",
-            "direction": "SSW"
+            "average": "3.977",
+            "direction": "S"
           },
           "humidity": null,
           "display_name": "Summit",
@@ -4654,24 +4658,10 @@
     }
   },
   "hoodoo": {
-    "weather": {
-      "Temperature": "21 &#176F",
-      "Wind": "East @ 26 MPH",
-      "Snow depth": "41.0\"",
-      "Humidity": "100 %",
-      "Barometer": "29.47\" Hg"
-    },
+    "weather": {},
     "snow_totals": {
-      "trend": {
-        "Max": "43.0\"",
-        "Min": "39.6\"",
-        "1 Hr": "0.0\"",
-        "3 Hr": "-0.3\"",
-        "6 Hr": "-0.1\"",
-        "12 Hr": "-0.6\"",
-        "24 Hr": "-1.7\""
-      },
-      "season_total_in": 72.1
+      "trend": {},
+      "season_total_in": null
     },
     "webcams": {
       "Base Area": {
@@ -4711,8 +4701,8 @@
   "willamette_pass": {
     "forecast": {
       "weather_provider": "NOAA",
-      "date": "January 1, 2027, 6:43 pm",
-      "time": 1798857807000,
+      "date": "January 1, 2027, 6:55 pm",
+      "time": 1798858518000,
       "current_weather": "Mostly Cloudy",
       "current_temperature": "25",
       "forecast": [
@@ -4883,15 +4873,15 @@
   "satellite": {
     "Pacific Northwest": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/13/GOES18-PNW-13-600x600.gif",
-      "last_modified": "Sat, 02 Jan 2027 02:32:35 GMT"
+      "last_modified": "Sat, 02 Jan 2027 03:02:07 GMT"
     },
     "North Pacific (macro)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/np/13/GOES18-NP-13-900x540.gif",
-      "last_modified": "Sat, 02 Jan 2027 02:32:16 GMT"
+      "last_modified": "Sat, 02 Jan 2027 03:03:06 GMT"
     },
     "Pacific US (PACUS)": {
       "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/13/GOES18-CONUS-13-625x375.gif",
-      "last_modified": "Sat, 02 Jan 2027 02:32:20 GMT"
+      "last_modified": "Sat, 02 Jan 2027 03:02:00 GMT"
     }
   },
   "gfs_snowfall": {
@@ -5032,20 +5022,50 @@
       ]
     },
     "Newberry": {
-      "id": 188361,
-      "published_time": "2026-12-28T02:29:00+00:00",
-      "expires_time": "2027-01-02T05:00:00+00:00",
-      "created_at": "2026-12-28T02:29:28+00:00",
-      "updated_at": "2026-12-28T02:29:39+00:00",
+      "id": 188768,
+      "published_time": "2027-01-02T03:00:00+00:00",
+      "expires_time": "2027-01-03T03:00:00+00:00",
+      "created_at": "2027-01-02T02:58:24+00:00",
+      "updated_at": "2027-01-02T03:08:26+00:00",
       "author": "Gabriel Coler",
-      "product_type": "summary",
-      "bottom_line": "<p>The Central Oregon Avalanche Center provides avalanche forecasts for the Newberry Crater National Monument each Saturday and Sunday through April.&nbsp; We also publish a professional observation mid-week.&nbsp; Often we receive public observations, so if you are looking for the latest snowpack info or avalanche observations, please check out our <a href=\"https://www.coavalanche.org/observations/#/view/observations?zone=[%22Newberry%22]\" target=\"_blank\" rel=\"noopener\">observations tab</a>.</p>\n<p>Also be sure to utilize our two weather stations that provide real time temperature, wind speed, and snow accumulation measurements.&nbsp; These can easily be accessed from our&nbsp;<a href=\"https://www.coavalanche.org/map/#/\" target=\"_blank\" rel=\"noopener\">weather station map</a>.</p>\n<p>Whenever you are considering traveling in avalanche terrain (on or beneath slopes steeper than 30 degrees), remember that signs of unstable snow include:&nbsp; recent avalanches, shooting cracks in the surface snow, or audible whumphs from a collapsing weak layer.&nbsp; Avalanche activity tends to increase during stormy periods when we receive a lot of new snow and wind.&nbsp; We also expect wet avalanche activity whenever a lot of snow is melting from rain or from very warm, sunny weather.</p>",
-      "hazard_discussion": null,
+      "product_type": "forecast",
+      "bottom_line": "<p>While avalanches large enough to bury or injure a rider aren't likely on Saturday, they aren't impossible.&nbsp; Watch out for pockets of wind drifted snow where small avalanches are possible.&nbsp; Observers have been finding buried weak layers of faceted snow at higher elevations in Newberry Monument (above 6,900 ft.).&nbsp; It's hard to tell whether these layers are weak enough to produce avalanches.&nbsp; If they did the resulting avalanches could be very large.&nbsp; I'll be a bit hesitant to ride or maybe even avoid the steepest, most convex (think steep rollovers) slopes high in the terrain.</p>",
+      "hazard_discussion": "<p>The riding was great today.&nbsp; There is around a foot of snow at Paulina Lake, and this shallowish snowpack definitely limits the off trail riding.&nbsp; Higher up in the terrain there is more snow, sometimes over three feet.&nbsp; Soft surface snow and cold temperatures made for a beautiful winter day, and easy travel.&nbsp; It was fun to see lot's of folks out enjoying it!</p>",
       "weather_discussion": null,
       "announcement": null,
       "status": "published",
-      "media": [],
-      "weather_data": null,
+      "media": [
+        {
+          "id": 1,
+          "url": {
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_1321_6b34416f284b1-large.jpg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_1321_6b34416f284b1-medium.jpg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_1321_6b34416f284b1.jpg",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/IMG_1321_6b34416f284b1-thumbnail.jpg"
+          },
+          "type": "image",
+          "title": "Weak Faceted snow",
+          "caption": "<p>This is a snow profile that Carson dug mid-week, showing some of the weaker layers.</p> Photo: Carson Byrne",
+          "favorite": false
+        },
+        {
+          "id": 2,
+          "url": {
+            "large": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/null_6b3866160fc37-large.jpg",
+            "medium": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/null_6b3866160fc37-medium.jpg",
+            "original": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/null_6b3866160fc37.jpg",
+            "video_id": "aoz0ascj18Y",
+            "thumbnail": "https://avalanche-org-media.s3.us-west-2.amazonaws.com/null_6b3866160fc37-thumbnail.jpg"
+          },
+          "type": "video",
+          "title": "January 1, 2027",
+          "caption": "(1/2/2027) <p>There are buried weak layers at higher elevations in Newberry Monument.&nbsp; It's hard to say if they are weak enough to produce avalanches.</p> Video: Central Oregon Avalanche Center",
+          "favorite": false
+        }
+      ],
+      "weather_data": {
+        "weather_product_id": 188767
+      },
       "json_data": null,
       "avalanche_center": {
         "id": "COAA",
@@ -5054,8 +5074,58 @@
         "city": "Bend",
         "state": "OR"
       },
-      "forecast_avalanche_problems": [],
-      "danger": [],
+      "forecast_avalanche_problems": [
+        {
+          "id": 3281940,
+          "forecast_id": 188768,
+          "avalanche_problem_id": 3,
+          "rank": 1,
+          "likelihood": "possible",
+          "discussion": "<p>Friday was pretty calm except at the highest elevations of the monument and I didn't observe any currently blowing snow.&nbsp;</p>\n<p>I did see signs of recent blowing snow like shallow, scoured south slopes, and then pillowy looking pockets of wind packed snow on north slopes.&nbsp; In the windier spots, the snow from midweek has been blown.&nbsp; On Saturday is will be possible to trigger small avalanches in this wind drifted snow.</p>",
+          "media": {
+            "url": "",
+            "type": "",
+            "caption": ""
+          },
+          "location": [
+            "north upper",
+            "northeast upper",
+            "east upper",
+            "southeast upper",
+            "southwest upper",
+            "west upper",
+            "northwest upper",
+            "north middle",
+            "northeast middle",
+            "east middle",
+            "southeast middle",
+            "southwest middle",
+            "west middle",
+            "northwest middle"
+          ],
+          "size": [
+            "1",
+            "1.5"
+          ],
+          "name": "Wind Slab",
+          "problem_description": "Wind Slab avalanches are the release of a cohesive layer of snow (a slab) formed by the wind. Wind typically transports snow from the upwind sides of terrain features and deposits snow on the downwind side. Wind slabs are often smooth and rounded and sometimes sound hollow, and can range from soft to hard. Wind slabs that form over a persistent weak layer (surface hoar, depth hoar, or near-surface facets) may be termed Persistent Slabs or may develop into Persistent Slabs.",
+          "icon": "http://api.avalanche.org/img/avalanche_problems/WindSlab.png"
+        }
+      ],
+      "danger": [
+        {
+          "lower": 1,
+          "upper": 2,
+          "middle": 2,
+          "valid_day": "current"
+        },
+        {
+          "lower": 1,
+          "upper": 2,
+          "middle": 2,
+          "valid_day": "tomorrow"
+        }
+      ],
       "forecast_zone": [
         {
           "id": 2471,
